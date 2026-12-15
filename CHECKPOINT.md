@@ -1,0 +1,41 @@
+# CHECKPOINT / 2026-12-15
+
+## Recorded state
+- Remote: https://github.com/laikarei/laikarei.git
+- Local path reported: `~/Desktop/F/web/2027/laikarei`.
+- Artist terminal confirmed clean main synchronized with origin/main, then created local `gestural-01`. VS Code screenshot confirms that branch. Current local state must be rechecked.
+- Remote main inspected: index.html, bio.html, funa.html, contact.html, css/styles.css, assets/, CNAME. Static site, no build system or own JS identified; external YouTube playlist. CNAME points to laikarei.com. Actual publishing settings not verified. Preserve all originals.
+- `prototype/index.html` is the canonical Gestural Study 01. Its documentation and audio placeholders are intentional. Original Kraken and Tráctaro images and audio excerpts are pending.
+- PROTOTYPE_001 confirmed the `gestural-01` branch, local HTTP preview and prototype index in Brave. No remote writes or deployments were performed.
+
+## WEB_002 · Return to Gesture 01
+
+- Applied lime-white `#F0EFE9`, text `#20201C` and fine static monochrome grain at 5% opacity across the prototype. The grain is drawn in CSS behind the content.
+- Retained the original composition, typography, scale, navigation and interaction. The intervention was limited to the prototype stylesheet and project documentation.
+- Verified the index and FUNA in Brave at `http://localhost:8000/prototype/` and returned to the index with Escape. Mobile and reduced-motion review remain pending.
+
+## WEB_003 · Information Architecture
+
+- Restored FUNA’s original night palette and plain background. The CSS changes are limited to that restoration.
+- Structured FUNA around Recorded work, Udine session and the link to Postballad. The index and FUNA both open the same standalone research view. Kraken and Tráctaro separate the work, process, institutional documentation and credits. About / Contact links the biography and chronology to the works and includes the public contact links.
+- Pending FUNA materials include the track selection, selection and export of the Udine studio render, and integration of the Udine photos and programme mentioned in the curatorial record. Original Kraken and Tráctaro materials and full credits await verification.
+- Checked the FUNA surface, both routes to Postballad, About / Contact, its links to Kraken and Tráctaro, browser Back and Escape in Brave on the local server.
+
+## WEB_003 · Implementation
+
+- `git apply --check` rejected `WEB_003_content.patch` at the original prototype markup. Merged the editorial changes manually into the current HTML and retained the linked chronology. The curated copy lists the release date, the Udine performance and the confirmed roles for Kraken and Tráctaro. Pending assets and credits are tracked in `CURATORIAL.md`.
+- Confirmed FUNA still uses its original night palette and plain background. The intended lime-white surface is the index. The current CSS also gives that surface to Kraken, Tráctaro, Postballad and About / Contact. The discrepancy remains open. The CSS and JavaScript blocks match their pre-edit bytes.
+- Verified all six local routes, 14 navigation controls and four chronology links against the actual markup and script with a simulated DOM, including history events and Escape. The post-edit Brave run was interrupted before the visual pass was complete.
+
+## CHECKPOINT_WEB_003
+
+- Reviewed Index, FUNA, Kraken, Tráctaro, Postballad and About / Contact in Brave at desktop size and at an emulated 320 CSS px. At 320 px, the six views fit horizontally. FUNA stacks the date above each entry, and Kraken and Tráctaro stack their content. Kraken switches from two columns at 651 px to a single column at 650 px.
+- Verified the index, both routes to Postballad, the return link to FUNA, the chronology links, browser Back and Forward, and Escape.
+- With Brave DevTools emulating `prefers-reduced-motion: reduce`, the reduced-motion rule applied during navigation and disabled CSS animation and transitions. The stylesheet still shifts controls on hover and press without interpolation.
+- FUNA displays its dark surface. Kraken, Tráctaro, Postballad and About / Contact display the lime-white index surface. Kraken and Tráctaro show empty bordered areas for pending materials. Brave requests `favicon.ico` and receives HTTP 404. These findings are recorded for later review.
+
+## Suggested local preview
+From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
+Original: http://127.0.0.1:8000/
+Prototype: http://127.0.0.1:8000/prototype/
+Stop server with Ctrl+C. If port 8000 is occupied, choose a free port.

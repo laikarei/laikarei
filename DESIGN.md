@@ -1,0 +1,37 @@
+# Gestural Study 01 / Design direction
+
+Status: initial working direction, not a finished visual identity.
+Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
+`prototype/index.html` is the canonical design for Gestural Study 01.
+
+## WEB_002 · Return to Gesture 01
+
+WEB_002 introduced a lime-white background (`#F0EFE9`), text in `#20201C` and fine static monochrome grain at 5% opacity.
+
+## WEB_003 · Information Architecture
+
+Gesture 01 is the design baseline. FUNA uses its original night palette and plain background. The lime-white surface is intended for the index. The current CSS also applies it to Kraken, Tráctaro, Postballad and About / Contact. This discrepancy is recorded for a separate visual correction.
+
+- FUNA groups Recorded work, Udine session and a link to the standalone Postballad research.
+- Kraken and Tráctaro each present the work, process, public documentation and documented credits. The curatorial record tracks original materials and full credits pending verification.
+- Postballad holds the research text in one view, reachable from the index and FUNA.
+- About / Contact groups the biography, a chronology linked to the work views and contact links from the public site.
+
+## Intent
+A website closer to manipulating an archive than browsing a promotional portfolio. Names of works form the index. Space is an interval; movement is a gesture. No hero statement, card grid or compulsory thumbnail system. Preserve the existing prototype before changing its vocabulary.
+
+## Surfaces
+- Index: near-empty, typographic, direct entrances to FUNA, Kraken, Tráctaro, and Postballad; About/Contact as secondary access.
+- FUNA: temporal, organized around listening and distinct states of the practice.
+- Kraken: material/documentary, body and signal.
+- Tráctaro: displaced, fragmented, asymmetrical.
+- Postballad: suspended, research in progress, primarily textual until evidence is ready.
+- About: concise factual identity, chronology and verified contact.
+
+The prototype uses system sans-serif, strong negative space, slight hover displacement, press resistance and brief transitions. Preserve minimal common navigation, provenance, accessibility, and typographic relationships.
+
+## Evaluation sequence
+1. Baseline local rendering and navigation (desktop and mobile, keyboard, back/forward, Escape, reduced motion).
+2. Critique one variable at a time: scale/spacing, gesture, work surfaces, listening, then editorial content.
+3. Prefer HTML/CSS/vanilla JS. Refactor only after baseline verification and authorization; no frameworks.
+4. Check for broken links, clipping, horizontal overflow, focus loss and excessive motion. Do not promise actual tactile feedback: this is perceptual/visual interaction.
