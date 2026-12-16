@@ -64,6 +64,13 @@ The web development session closed on 2026-12-16. The current local version on `
 - Passed 1,035 local WebKit checks at 320, 390, 650, 651, 768 and 1440 CSS px, including all 12 documents, pagination, both viewer modes, browser history, arrow keys and Escape using DOM events, focus restoration and horizontal fit. A test copy forced the existing reduced-motion rule and verified the resulting computed styles. No Computer Use was used.
 - Before publication, confirm photographic credits and obtain authorization for the front and reverse of the private session invitation. The proposed Udine studio/session render still awaits selection and export.
 
+## WEB_009 · Gesture 01.12 / Documentary Composition
+
+- Started from clean `gestural-01` at `7856afb`. Integrated only the Kraken material from `gesture_01.12_editorial.html`. The chronology links to separate NAVE and Espacios Resonantes views, with the supplied lead images, editorial grid, mobile sequence and technical preparation group. The festival programme and dossier confirm the 26 November 2022 performance at Quinta Bella. The archive has no sound recording.
+- Extracted eight NAVE and twelve Espacios Resonantes WebPs into `assets/kraken/nave/` and `assets/kraken/espacios-resonantes/`. Checked the bytes, source dimensions and asset uniqueness. Index, FUNA, About, Tráctaro and Nadan markup match HEAD, as does FUNA’s archive script.
+- Passed 1,909 local WebKit checks at 320, 390, 650, 651, 670, 768, 1024 and 1440 CSS px. Checked direct routes, chronology links, cross-links, browser Back and Forward, both editorial layouts, all 20 photographs, fitted and scrollable 1:1 viewing, Escape via DOM keyboard events and focus restoration. The checks ran without Computer Use.
+- Pending before publication. Confirm image-specific credits and publication permissions for both archives. The festival’s general photography credit is recorded in `CURATORIAL.md`.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

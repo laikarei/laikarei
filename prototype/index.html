@@ -135,7 +135,7 @@ html:has(body[data-page="funa"]) {
 .udine-viewing {
     overflow: hidden;
 }
-#udine-viewer {
+:is(#udine-viewer, #kraken-viewer) {
     position: fixed;
     inset: 0;
     width: 100%;
@@ -149,47 +149,47 @@ html:has(body[data-page="funa"]) {
     color: var(--fg);
     overflow: hidden;
 }
-#udine-viewer[open] {
+:is(#udine-viewer, #kraken-viewer)[open] {
     display: grid;
     grid-template-rows: auto minmax(0, 1fr) auto;
     gap: 12px;
 }
-#udine-viewer::backdrop {
+:is(#udine-viewer, #kraken-viewer)::backdrop {
     background: #161715;
 }
-#udine-viewer .viewer-top,
-#udine-viewer .viewer-actions {
+:is(#udine-viewer, #kraken-viewer) .viewer-top,
+:is(#udine-viewer, #kraken-viewer) .viewer-actions {
     display: flex;
     align-items: center;
     gap: 12px;
 }
-#udine-viewer .viewer-top {
+:is(#udine-viewer, #kraken-viewer) .viewer-top {
     justify-content: space-between;
     color: var(--soft);
     font-size: 12px;
 }
-#udine-viewer .viewer-actions {
+:is(#udine-viewer, #kraken-viewer) .viewer-actions {
     flex-shrink: 0;
 }
-#udine-viewer button {
+:is(#udine-viewer, #kraken-viewer) button {
     padding: 9px 5px;
     font-size: 12px;
     line-height: 1.3;
     text-decoration: underline;
     text-underline-offset: 4px;
 }
-#udine-viewer .viewer-stage {
+:is(#udine-viewer, #kraken-viewer) .viewer-stage {
     display: flex;
     min-width: 0;
     min-height: 0;
     overflow: auto;
     overscroll-behavior: contain;
 }
-#udine-viewer .viewer-stage:focus-visible {
+:is(#udine-viewer, #kraken-viewer) .viewer-stage:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;
 }
-#udine-viewer .viewer-image {
+:is(#udine-viewer, #kraken-viewer) .viewer-image {
     display: block;
     flex: none;
     width: auto;
@@ -199,11 +199,11 @@ html:has(body[data-page="funa"]) {
     object-fit: contain;
     margin: auto;
 }
-#udine-viewer.is-natural .viewer-image {
+:is(#udine-viewer, #kraken-viewer).is-natural .viewer-image {
     max-width: none;
     max-height: none;
 }
-#udine-viewer .viewer-caption {
+:is(#udine-viewer, #kraken-viewer) .viewer-caption {
     margin: 0;
     overflow-wrap: anywhere;
 }
@@ -228,6 +228,171 @@ html:has(body[data-page="funa"]) {
     }
     #funa .udine-pagination {
         margin-left: auto;
+    }
+}
+#kraken-viewer {
+    --bg: #161715;
+    --fg: #e5e3d7;
+    --soft: #aaa99e;
+}
+html:has(.kraken-archive.active) {
+    scrollbar-gutter: stable;
+}
+body.kraken-viewing {
+    overflow: hidden;
+}
+body:is([data-page="kraken"], [data-page="kraken-nave"], [data-page="kraken-resonantes"]) {
+    --line: #c4c2b9;
+}
+body:is([data-page="kraken"], [data-page="kraken-nave"], [data-page="kraken-resonantes"])::before {
+    content: none;
+}
+#kraken .kraken-layout {
+    display: block;
+}
+#kraken .kraken-layout .copy {
+    max-width: 54ch;
+}
+#kraken .chronology-title {
+    font: inherit;
+    text-decoration: none;
+}
+#kraken .chronology-title:hover {
+    text-decoration: underline;
+}
+#kraken .chronology-doc {
+    display: inline-block;
+    margin-top: 8px;
+}
+.kraken-archive.work {
+    --soft: #68685f;
+    max-width: 1180px;
+}
+.kraken-archive .back {
+    margin-bottom: 20px;
+    text-decoration: none;
+}
+.kraken-archive .back:hover {
+    text-decoration: underline;
+}
+.kraken-archive .archive-opening {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 8fr);
+    gap: clamp(24px, 5vw, 80px);
+    align-items: start;
+    margin-top: 8px;
+}
+.kraken-archive .archive-head h1 {
+    font-size: clamp(37px, 5vw, 76px);
+    letter-spacing: -.07em;
+    line-height: .98;
+    margin: 14px 0 20px;
+    overflow-wrap: break-word;
+}
+.kraken-archive .archive-head .sub {
+    margin-bottom: 23px;
+}
+.kraken-archive .archive-intro {
+    max-width: 40ch;
+    margin: 0 0 12px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+.kraken-archive .archive-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.5;
+}
+.kraken-archive figure {
+    min-width: 0;
+    margin: 0;
+}
+.kraken-archive img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.kraken-archive .kraken-open {
+    display: block;
+    width: 100%;
+    padding: 0;
+    cursor: zoom-in;
+    transform: none;
+}
+.kraken-archive figcaption {
+    margin-top: 8px;
+    color: var(--soft);
+    font-size: 11px;
+    line-height: 1.5;
+}
+#kraken-nave .archive-lead {
+    width: 72%;
+    justify-self: end;
+    margin-right: 8%;
+}
+.kraken-archive .archive-edition {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: clamp(8px, 2vw, 24px);
+    row-gap: clamp(48px, 8vw, 116px);
+    align-items: end;
+    margin-top: clamp(56px, 9vw, 132px);
+}
+.kraken-archive .archive-edition .kraken-frame {
+    grid-column: var(--c) / span var(--s);
+    grid-row: var(--r);
+}
+.kraken-archive .archive-setup-label {
+    grid-column: 1 / -1;
+    grid-row: 6;
+    align-self: start;
+    margin: 0 0 -35px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+}
+.kraken-archive .archive-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: clamp(45px, 9vw, 100px);
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+}
+@media (max-width: 650px) {
+    .kraken-archive .archive-opening {
+        display: block;
+    }
+    .kraken-archive .archive-head h1 {
+        font-size: clamp(40px, 10vw, 62px);
+    }
+    .kraken-archive .archive-lead {
+        margin-top: 28px;
+    }
+    #kraken-nave .archive-lead {
+        width: 78%;
+        margin-left: auto;
+        margin-right: 0;
+    }
+    .kraken-archive .archive-edition {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 38px;
+        margin-top: 48px;
+    }
+    .kraken-archive .archive-edition .kraken-frame:nth-child(even) {
+        width: 82%;
+        align-self: flex-end;
+    }
+    .kraken-archive .archive-setup-label {
+        margin: 0;
+    }
+    .kraken-archive .archive-bottom {
+        flex-wrap: wrap;
     }
 }
 </style>
@@ -351,14 +516,11 @@ html:has(body[data-page="funa"]) {
 <section id="kraken" class="page work" aria-labelledby="kraken-title">
     <button class="back" data-go="index">← index</button>
     <div class="kraken-layout">
-        <div class="material" aria-hidden="true"></div>
-        <div>
-            <h1 id="kraken-title">Kraken</h1>
-            <p class="sub">2018–2025 · Colectivo CKA · Santiago / Cuneo</p>
-            <div class="copy">
-                <section aria-label="Work and process"><p>An interdisciplinary performance in which physical repetition, amplification and real-time sound processing establish a continuous interaction between the body and its technological environment.</p></section>
-                <section aria-label="Credits"><p>Laika Rei — conceptual development, sonic device design and live sound performance.</p></section>
-            </div>
+        <h1 id="kraken-title" tabindex="-1">Kraken</h1>
+        <p class="sub">2018–2025 · Colectivo CKA · Santiago / Cuneo</p>
+        <div class="copy">
+            <section aria-label="Work and process"><p>An interdisciplinary performance in which physical repetition, sound and real-time processing establish a continuous interaction between the body and its technological environment.</p></section>
+            <section aria-label="Credits"><p>Laika Rei — conceptual development, sonic device design and live sound performance.</p></section>
         </div>
     </div>
     <section class="funa-sequence work-chronology" aria-labelledby="kraken-chronology">
@@ -373,10 +535,21 @@ html:has(body[data-page="funa"]) {
         <article class="entry">
             <time class="small" datetime="2022">2022</time>
             <div>
-                <h3>NAVE</h3>
+                <h3><a class="chronology-title" href="#kraken-nave">NAVE</a></h3>
                 <p>Technical residency in Santiago, Chile.</p>
                 <p><a href="https://nave.io/artista/pedro-tugas/" target="_blank" rel="noopener">Residency archive ↗</a><br>
                 <a href="https://nave.io/wp-content/uploads/2024/07/Dossier-actividades-NAVE-2.pdf#page=25" target="_blank" rel="noopener">Institutional programme ↗</a></p>
+                <a class="chronology-doc" href="#kraken-nave">08 documents ↗</a>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2022-11-26">26 NOV 2022</time>
+            <div>
+                <h3><a class="chronology-title" href="#kraken-resonantes">Espacios Resonantes</a></h3>
+                <p>I Festival of Architecture and Listening. Site-specific performance at the Quinta Bella underground water reservoir, Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation.</p>
+                <p><a href="https://mathiasklenner.com/i-festival-espacios-resonantes/" target="_blank" rel="noopener">Festival programme ↗</a><br>
+                <a href="https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11" target="_blank" rel="noopener">Festival dossier ↗</a></p>
+                <a class="chronology-doc" href="#kraken-resonantes">12 documents ↗</a>
             </div>
         </article>
         <article class="entry">
@@ -397,6 +570,168 @@ html:has(body[data-page="funa"]) {
             </div>
         </article>
     </section>
+</section>
+<section aria-labelledby="kraken-nave-title" class="page work kraken-archive" id="kraken-nave">
+    <a class="back" href="#kraken">← Kraken</a>
+    <div class="archive-opening">
+        <header class="archive-head">
+            <p class="small">KRAKEN / TECHNICAL RESIDENCY</p>
+            <h1 id="kraken-nave-title" tabindex="-1">NAVE</h1>
+            <p class="sub">2022 · Technical residency · Santiago, Chile</p>
+            <div class="archive-links">
+                <a href="https://nave.io/artista/pedro-tugas/" rel="noopener" target="_blank">Residency archive ↗</a>
+                <a href="https://nave.io/wp-content/uploads/2024/07/Dossier-actividades-NAVE-2.pdf#page=25" rel="noopener" target="_blank">Institutional programme ↗</a>
+            </div>
+        </header>
+        <figure class="kraken-frame archive-lead" data-caption="Modified paddle and electronic device" data-date="2022 / NAVE TECHNICAL RESIDENCY">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Modified paddle and electronic device" class="kraken-open" type="button">
+                <img alt="Modified paddle and electronic device" decoding="sync" height="2048" src="../assets/kraken/nave/IMG_0807.webp" width="1152"/>
+            </button>
+            <figcaption>Modified paddle and electronic device</figcaption>
+        </figure>
+    </div>
+    <div class="archive-field archive-edition">
+        <figure class="kraken-frame" data-caption="Graphic score · white to yellow" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:1;--s:4;--r:1">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Graphic score · white to yellow" class="kraken-open" type="button">
+                <img alt="Graphic score · white to yellow" decoding="async" loading="lazy" height="1600" src="../assets/kraken/nave/79e0ff65-027d-4977-9514-edf499508555.webp" width="900"/>
+            </button>
+            <figcaption>Graphic score · white to yellow</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Graphic score · purple and blue" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:5;--s:4;--r:1">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Graphic score · purple and blue" class="kraken-open" type="button">
+                <img alt="Graphic score · purple and blue" decoding="async" loading="lazy" height="1600" src="../assets/kraken/nave/ddeaf37e-32fc-4cd8-b01c-f7728ea40245.webp" width="900"/>
+            </button>
+            <figcaption>Graphic score · purple and blue</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Graphic score · ultraviolet and sea" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:9;--s:4;--r:1">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Graphic score · ultraviolet and sea" class="kraken-open" type="button">
+                <img alt="Graphic score · ultraviolet and sea" decoding="async" loading="lazy" height="2048" src="../assets/kraken/nave/IMG_0830.webp" width="1152"/>
+            </button>
+            <figcaption>Graphic score · ultraviolet and sea</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Working environment and projection" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:2;--s:5;--r:2">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Working environment and projection" class="kraken-open" type="button">
+                <img alt="Working environment and projection" decoding="async" loading="lazy" height="1599" src="../assets/kraken/nave/f1b4e30e-96b8-4a30-a432-a980c464dbf9.webp" width="899"/>
+            </button>
+            <figcaption>Working environment and projection</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Technical coordination and cues" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:9;--s:4;--r:2">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Technical coordination and cues" class="kraken-open" type="button">
+                <img alt="Technical coordination and cues" decoding="async" loading="lazy" height="1280" src="../assets/kraken/nave/d015dff8-7df9-4dfc-94bd-3a8b96c0042d.webp" width="718"/>
+            </button>
+            <figcaption>Technical coordination and cues</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Ultraviolet light and tennis balls" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:1;--s:6;--r:3">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Ultraviolet light and tennis balls" class="kraken-open" type="button">
+                <img alt="Ultraviolet light and tennis balls" decoding="async" loading="lazy" height="2048" src="../assets/kraken/nave/IMG_0883.webp" width="1152"/>
+            </button>
+            <figcaption>Ultraviolet light and tennis balls</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performer under green light" data-date="2022 / NAVE TECHNICAL RESIDENCY" style="--c:9;--s:4;--r:3">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performer under green light" class="kraken-open" type="button">
+                <img alt="Performer under green light" decoding="async" loading="lazy" height="2048" src="../assets/kraken/nave/IMG_0889.webp" width="1152"/>
+            </button>
+            <figcaption>Performer under green light</figcaption>
+        </figure>
+    </div>
+    <div class="archive-bottom">
+        <a href="#kraken">← Kraken / Chronology</a>
+        <a href="#kraken-resonantes">Espacios Resonantes ↗</a>
+    </div>
+</section>
+<section aria-labelledby="kraken-resonantes-title" class="page work kraken-archive" id="kraken-resonantes">
+    <a class="back" href="#kraken">← Kraken</a>
+    <div class="archive-opening">
+        <header class="archive-head">
+            <p class="small">KRAKEN / PERFORMANCE</p>
+            <h1 id="kraken-resonantes-title" tabindex="-1">Espacios Resonantes</h1>
+            <p class="sub">26 November 2022 · Santiago, Chile</p>
+            <p class="archive-intro">I Festival of Architecture and Listening. Site-specific performance at the Quinta Bella underground water reservoir, Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation.</p>
+            <div class="archive-links">
+                <a href="https://mathiasklenner.com/i-festival-espacios-resonantes/" rel="noopener" target="_blank">Festival programme ↗</a>
+                <a href="https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11" rel="noopener" target="_blank">Festival dossier ↗</a>
+            </div>
+        </header>
+        <figure class="kraken-frame archive-lead" data-caption="Performance · movement across the reservoir" data-date="26 NOV 2022 / ESPACIOS RESONANTES">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · movement across the reservoir" class="kraken-open" type="button">
+                <img alt="Performance · movement across the reservoir" decoding="sync" height="1387" src="../assets/kraken/espacios-resonantes/8.webp" width="2047"/>
+            </button>
+            <figcaption>movement across the reservoir</figcaption>
+        </figure>
+    </div>
+    <div class="archive-field archive-edition">
+        <figure class="kraken-frame" data-caption="Performance · modified paddle and body-mounted device" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:1;--s:7;--r:1">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · modified paddle and body-mounted device" class="kraken-open" type="button">
+                <img alt="Performance · modified paddle and body-mounted device" decoding="async" loading="lazy" height="1365" src="../assets/kraken/espacios-resonantes/12.webp" width="2048"/>
+            </button>
+            <figcaption>modified paddle and body-mounted device</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performance · intertwined bodies and paddles" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:9;--s:4;--r:1">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · intertwined bodies and paddles" class="kraken-open" type="button">
+                <img alt="Performance · intertwined bodies and paddles" decoding="async" loading="lazy" height="2048" src="../assets/kraken/espacios-resonantes/28.webp" width="1365"/>
+            </button>
+            <figcaption>intertwined bodies and paddles</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performance · bodies within the reservoir" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:2;--s:5;--r:2">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · bodies within the reservoir" class="kraken-open" type="button">
+                <img alt="Performance · bodies within the reservoir" decoding="async" loading="lazy" height="1387" src="../assets/kraken/espacios-resonantes/10.webp" width="2048"/>
+            </button>
+            <figcaption>bodies within the reservoir</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performance · simultaneous actions" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:8;--s:5;--r:2">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · simultaneous actions" class="kraken-open" type="button">
+                <img alt="Performance · simultaneous actions" decoding="async" loading="lazy" height="1365" src="../assets/kraken/espacios-resonantes/19(5).webp" width="2048"/>
+            </button>
+            <figcaption>simultaneous actions</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performance · movement under amber light" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:1;--s:7;--r:3">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · movement under amber light" class="kraken-open" type="button">
+                <img alt="Performance · movement under amber light" decoding="async" loading="lazy" height="1392" src="../assets/kraken/espacios-resonantes/24.webp" width="2048"/>
+            </button>
+            <figcaption>movement under amber light</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performance · red light and architectural depth" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:10;--s:3;--r:3">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · red light and architectural depth" class="kraken-open" type="button">
+                <img alt="Performance · red light and architectural depth" decoding="async" loading="lazy" height="2048" src="../assets/kraken/espacios-resonantes/23.webp" width="1392"/>
+            </button>
+            <figcaption>red light and architectural depth</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Performance · bodies, objects and blue light" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:2;--s:10;--r:4">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Performance · bodies, objects and blue light" class="kraken-open" type="button">
+                <img alt="Performance · bodies, objects and blue light" decoding="async" loading="lazy" height="1358" src="../assets/kraken/espacios-resonantes/29.webp" width="2047"/>
+            </button>
+            <figcaption>bodies, objects and blue light</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Spatial detail · tennis balls and shadows" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:2;--s:6;--r:5">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Spatial detail · tennis balls and shadows" class="kraken-open" type="button">
+                <img alt="Spatial detail · tennis balls and shadows" decoding="async" loading="lazy" height="1365" src="../assets/kraken/espacios-resonantes/34.webp" width="2048"/>
+            </button>
+            <figcaption>tennis balls and shadows</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Architectural detail · concrete column" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:10;--s:3;--r:5">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Architectural detail · concrete column" class="kraken-open" type="button">
+                <img alt="Architectural detail · concrete column" decoding="async" loading="lazy" height="2048" src="../assets/kraken/espacios-resonantes/35.webp" width="1365"/>
+            </button>
+            <figcaption>concrete column</figcaption>
+        </figure>
+        <p class="archive-setup-label small">SETUP / TECHNICAL PREPARATION</p>
+        <figure class="kraken-frame" data-caption="Setup · collective technical work" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:1;--s:7;--r:7">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Setup · collective technical work" class="kraken-open" type="button">
+                <img alt="Setup · collective technical work" decoding="async" loading="lazy" height="1365" src="../assets/kraken/espacios-resonantes/3.webp" width="2048"/>
+            </button>
+            <figcaption>collective technical work</figcaption>
+        </figure>
+        <figure class="kraken-frame" data-caption="Setup · electronic workstation" data-date="26 NOV 2022 / ESPACIOS RESONANTES" style="--c:9;--s:4;--r:7">
+            <button aria-haspopup="dialog" aria-label="Enlarge: Setup · electronic workstation" class="kraken-open" type="button">
+                <img alt="Setup · electronic workstation" decoding="async" loading="lazy" height="2048" src="../assets/kraken/espacios-resonantes/4.webp" width="1365"/>
+            </button>
+            <figcaption>electronic workstation</figcaption>
+        </figure>
+    </div>
+    <div class="archive-bottom">
+        <a href="#kraken">← Kraken / Chronology</a>
+        <a href="#kraken-nave">NAVE ↗</a>
+    </div>
 </section>
 <section id="tractaro" class="page work" aria-labelledby="tractaro-title">
     <button class="back" data-go="index">← index</button>
@@ -548,19 +883,41 @@ html:has(body[data-page="funa"]) {
     </div>
     <p class="viewer-caption small" id="udine-viewer-caption"></p>
 </dialog>
+<dialog id="kraken-viewer" aria-labelledby="kraken-viewer-title" aria-describedby="kraken-viewer-caption">
+    <div class="viewer-top">
+        <span id="kraken-viewer-title">Kraken / Documentation</span>
+        <div class="viewer-actions">
+            <button type="button" class="viewer-zoom">1:1</button>
+            <button type="button" class="viewer-close" autofocus>Close ×</button>
+        </div>
+    </div>
+    <div class="viewer-stage" tabindex="0" role="region" aria-label="Full-size photograph">
+        <img class="viewer-image" alt="">
+    </div>
+    <p class="viewer-caption small" id="kraken-viewer-caption"></p>
+</dialog>
 <script>
-const pages=[...document.querySelectorAll('.page')];function show(name,{historyMode='push'}={}){if(!pages.some(p=>p.id===name))name='index';document.body.dataset.page=name;for(const p of pages){p.classList.toggle('active',p.id===name)}document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.go===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(historyMode==='push')history.pushState(null,'','#'+name);window.scrollTo(0,0)}document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+const pages=[...document.querySelectorAll('.page')];function show(name,{historyMode='push'}={}){if(!pages.some(p=>p.id===name))name='index';document.body.dataset.page=name;for(const p of pages){p.classList.toggle('active',p.id===name)}document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.go===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(historyMode==='push')history.pushState(null,'','#'+name);window.scrollTo(0,0);
+    if (name === 'kraken' || name.startsWith('kraken-')) {
+        document.querySelector('.page.active h1').focus({preventScroll: true});
+    }
+}document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
 
 const udineViewer = document.getElementById('udine-viewer');
+const krakenViewer = document.getElementById('kraken-viewer');
 window.addEventListener('popstate', () => {
     if (udineViewer.open) udineViewer.close();
+    if (krakenViewer.open) krakenViewer.close();
     show(location.hash.slice(1) || 'index', {historyMode: 'none'});
 });
 window.addEventListener('keydown', event => {
     if (event.key !== 'Escape' || event.defaultPrevented || event.repeat) return;
-    if (udineViewer.open) {
+    const viewer = udineViewer.open ? udineViewer : krakenViewer.open ? krakenViewer : null;
+    if (viewer) {
         event.preventDefault();
-        udineViewer.close();
+        viewer.close();
+    } else if (document.body.dataset.page.startsWith('kraken-')) {
+        show('kraken');
     } else if (document.body.dataset.page !== 'index') {
         show('index');
     }
@@ -646,6 +1003,47 @@ show(location.hash.slice(1) || 'index', {historyMode: 'none'});
         document.body.classList.remove('udine-viewing');
         image.removeAttribute('src');
         if (opener && document.body.dataset.page === 'funa') opener.focus({preventScroll: true});
+        opener = null;
+    });
+}
+</script>
+<script>
+{
+    const stage = krakenViewer.querySelector('.viewer-stage');
+    const image = krakenViewer.querySelector('.viewer-image');
+    const caption = krakenViewer.querySelector('.viewer-caption');
+    const zoom = krakenViewer.querySelector('.viewer-zoom');
+    let opener;
+
+    function setNatural(natural) {
+        krakenViewer.classList.toggle('is-natural', natural);
+        zoom.textContent = natural ? 'Fit to screen' : '1:1';
+        stage.scrollTop = stage.scrollLeft = 0;
+    }
+
+    document.querySelectorAll('.kraken-archive .kraken-open').forEach(button => {
+        button.addEventListener('click', () => {
+            const frame = button.closest('figure');
+            const photo = button.querySelector('img');
+            opener = button;
+            image.src = photo.src;
+            image.alt = photo.alt;
+            caption.textContent = frame.dataset.date + ' · ' + frame.dataset.caption;
+            setNatural(false);
+            krakenViewer.showModal();
+            document.body.classList.add('kraken-viewing');
+        });
+    });
+    zoom.addEventListener('click', () => setNatural(!krakenViewer.classList.contains('is-natural')));
+    krakenViewer.querySelector('.viewer-close').addEventListener('click', () => krakenViewer.close());
+    stage.addEventListener('click', event => {
+        if (event.target === stage) krakenViewer.close();
+    });
+    krakenViewer.addEventListener('close', () => {
+        if (krakenViewer.open) return;
+        document.body.classList.remove('kraken-viewing');
+        image.removeAttribute('src');
+        if (opener?.closest('.page.active')) opener.focus({preventScroll: true});
         opener = null;
     });
 }

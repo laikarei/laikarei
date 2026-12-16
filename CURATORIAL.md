@@ -13,10 +13,11 @@ Three temporal states:
 3. 2026–2027: ongoing study of vocal transformation, phonetic fragmentation and melodic articulation through cuts, silence and repetition. It appears within FUNA under the descriptive heading Research. Protophony and Postballad are earlier working titles. The notes on melodic persistence, xenovoice, lalangue and discontinuity remain part of the working record. metacuma, mediocre and un.1 remain internal ideation.
 
 ## Kraken
-2018–2025, Colectivo CKA, Santiago / Cuneo. Laika Rei contributed to conceptual development, sonic device design and live sound performance. The work explores physical repetition, amplification and real-time processing. Original image and final credits pending verification/integration.
+2018–2025, Colectivo CKA, Santiago / Cuneo. Laika Rei contributed to conceptual development, sonic device design and live sound performance. The work explores physical repetition, amplification and real-time processing.
 
 - 2018. Project initiation and device development.
-- 2022. Technical residency at NAVE, Santiago.
+- 2022. Technical residency at NAVE, Santiago. The local archive contains eight photographs of devices, scores and the working environment from Gesture 01.12. [NAVE residency archive](https://nave.io/artista/pedro-tugas/)
+- 26 November 2022. Site-specific performance in the Quinta Bella underground reservoir in Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation at the first Espacios Resonantes festival. The local archive contains twelve photographs of the performance, site and setup. The entry includes the official documentary references and has no sound recording. [Festival programme](https://mathiasklenner.com/i-festival-espacios-resonantes/) · [Festival dossier](https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11)
 - 6–7 January 2024. Performances at CEINA, Sala Under, Santiago.
 - 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
 
@@ -47,5 +48,5 @@ Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archiv
 - FUNA recorded work. Select a track from the released EP through comparative listening.
 - FUNA Udine documentation. Confirm photographic credits for the Performance and Session series. Obtain publication authorization for both sides of the private Collective Production Session invitation. Both sides are included in the local prototype for review.
 - FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
-- Kraken. Verify the original performance image and full credits before integration. The prototype links to Mirabilia’s festival documentation.
+- Kraken. Confirm photographic credits and publication permissions for the eight NAVE and twelve Espacios Resonantes photographs. The festival programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. Full project credits also await review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
 - Tráctaro. Verify the original residency documentation and full credits before integration. The prototype links to NAVE’s residency documentation.

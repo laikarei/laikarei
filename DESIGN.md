@@ -35,13 +35,19 @@ FUNA’s Recorded work entry holds the compact Bandcamp player and direct listen
 
 The expanded viewer opens in Fit to screen. The 1:1 control shows the source dimensions in CSS pixels and allows scrolling. Escape closes the viewer and returns focus to the document in the archive. The viewer adds no animation and the prototype’s reduced-motion rule still applies.
 
+## WEB_009 · Gesture 01.12 / Documentary Composition
+
+Kraken’s chronology opens separate NAVE and Espacios Resonantes views. In the approved provisional composition, NAVE opens with a portrait-format device photograph and places three graphic scores together. Espacios Resonantes opens with the reservoir performance and follows the performance and spatial details with a distinct technical preparation group. Both views use a twelve-column editorial grid on desktop and a staggered sequence on mobile.
+
+The photographs open in a fitted modal with a scrollable 1:1 view. Escape closes the modal and returns focus to the photograph. A further Escape returns from an archive view to the Kraken chronology.
+
 ## Intent
 A website closer to manipulating an archive than browsing a promotional portfolio. Names of works form the index. Space is an interval; movement is a gesture. No hero statement, card grid or compulsory thumbnail system. Preserve the existing prototype before changing its vocabulary.
 
 ## Surfaces
 - Index: near-empty, typographic, with direct entrances to FUNA, Kraken, Tráctaro and Nadan. About / Contact remains in the header.
 - FUNA: temporal, organized around listening and distinct states of the practice.
-- Kraken: material/documentary, body and signal.
+- Kraken: chronology with separate documentary compositions for technical residency and site-specific performance.
 - Tráctaro: displaced, fragmented, asymmetrical.
 - Nadan uses the shared work surface for fieldwork in Guanaqueros and its later installation in Langenburg.
 - About: biography, historical archive, links to the works and public contact.
