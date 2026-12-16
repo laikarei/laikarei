@@ -39,6 +39,197 @@ body:not([data-page="funa"])::before {
 .archive .entry p {
     line-height: 1.6;
 }
+#funa .bandcamp-player {
+    display: block;
+    width: 100%;
+    height: 42px;
+    margin: 12px 0 10px;
+    border: 0;
+}
+#funa .udine-entry > div {
+    min-width: 0;
+}
+#funa .udine-doc {
+    grid-column: 2;
+    margin: 20px 0 32px;
+}
+#funa .udine-field {
+    position: relative;
+    aspect-ratio: 3 / 2;
+}
+#funa .udine-frame {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+}
+#funa .udine-open {
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    cursor: zoom-in;
+    transform: none;
+}
+#funa .udine-open:focus-visible {
+    outline-offset: 3px;
+}
+#funa .udine-frame img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: left top;
+}
+#funa .udine-controls,
+#funa .udine-modes,
+#funa .udine-pagination {
+    display: flex;
+    align-items: baseline;
+}
+#funa .udine-controls {
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 12px;
+}
+#funa .udine-modes {
+    gap: clamp(12px, 2vw, 24px);
+    flex-wrap: wrap;
+}
+#funa .udine-controls button {
+    padding: 4px 0;
+    color: var(--soft);
+    font-size: 11px;
+    line-height: 1.45;
+    text-decoration: none;
+}
+#funa .udine-controls button:hover,
+#funa .udine-controls button[aria-pressed="true"] {
+    color: var(--fg);
+}
+#funa .udine-controls button[aria-pressed="true"] {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+#funa .udine-pagination {
+    gap: 8px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+#funa .udine-pagination button {
+    min-width: 24px;
+}
+#funa .udine-caption {
+    display: grid;
+    gap: 4px;
+    margin-top: 12px;
+    min-height: 42px;
+}
+#funa .udine-pagination,
+#funa .udine-caption {
+    font-size: 10px;
+}
+html:has(body[data-page="funa"]) {
+    scrollbar-gutter: stable;
+}
+.udine-viewing {
+    overflow: hidden;
+}
+#udine-viewer {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    margin: 0;
+    padding: clamp(12px, 3vw, 40px);
+    border: 0;
+    background: var(--bg);
+    color: var(--fg);
+    overflow: hidden;
+}
+#udine-viewer[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 12px;
+}
+#udine-viewer::backdrop {
+    background: #161715;
+}
+#udine-viewer .viewer-top,
+#udine-viewer .viewer-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+#udine-viewer .viewer-top {
+    justify-content: space-between;
+    color: var(--soft);
+    font-size: 12px;
+}
+#udine-viewer .viewer-actions {
+    flex-shrink: 0;
+}
+#udine-viewer button {
+    padding: 9px 5px;
+    font-size: 12px;
+    line-height: 1.3;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+#udine-viewer .viewer-stage {
+    display: flex;
+    min-width: 0;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+#udine-viewer .viewer-stage:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+}
+#udine-viewer .viewer-image {
+    display: block;
+    flex: none;
+    width: auto;
+    height: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    margin: auto;
+}
+#udine-viewer.is-natural .viewer-image {
+    max-width: none;
+    max-height: none;
+}
+#udine-viewer .viewer-caption {
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+@media (max-width: 650px) {
+    #funa .udine-doc {
+        grid-column: 1;
+        margin: 13px 0 24px;
+    }
+    #funa .udine-field {
+        aspect-ratio: 4 / 5;
+    }
+    #funa .udine-controls {
+        gap: 8px;
+    }
+    #funa .udine-frame img {
+        object-position: left center;
+    }
+}
+@media (max-width: 390px) {
+    #funa .udine-controls {
+        flex-wrap: wrap;
+    }
+    #funa .udine-pagination {
+        margin-left: auto;
+    }
+}
 </style>
 </head>
 <body data-page="index"><div class="shell"><header class="top"><button class="wordmark" data-go="index">Laika Rei</button><nav aria-label="Main"><button data-go="index" aria-current="page">Index</button><button data-go="about">About / Contact</button></nav></header>
@@ -54,14 +245,98 @@ body:not([data-page="funa"])::before {
             <div>
                 <h2 id="recorded-title">Recorded work</h2>
                 <p>FUNA · HIDE031 · H-4. Released 27 January 2026. Four compositions working with field recordings, granular and spectral processing, and feedback.</p>
+                <iframe class="bandcamp-player" title="FUNA I — Bandcamp album player" loading="lazy"
+                    src="https://bandcamp.com/EmbeddedPlayer/album=1136975/size=small/bgcol=333333/linkcol=e5e3d7/artwork=none/transparent=true/"></iframe>
                 <a href="https://hide.bandcamp.com/album/funa" target="_blank" rel="noopener">Listen to the release ↗</a>
+                · <a href="https://hide.bandcamp.com/track/hypervoid-feat-julia-rhizoma" target="_blank" rel="noopener">Hypervoid (feat. Julia Rhizoma) ↗</a>
             </div>
         </article>
-        <article class="entry" aria-labelledby="udine-title">
+        <article class="entry udine-entry" aria-labelledby="udine-title">
             <time class="small" datetime="2026-09-18">02 / SEP 2026</time>
             <div>
                 <h2 id="udine-title">Udine session</h2>
-                <p>European live debut at Cas’Aupa, Udine, Italy, 18 September 2026. Shared bill with Lorem.</p>
+                <p>European live debut at Parco Sant’Osvaldo #3, La Stagione di Cas’Aupa, Udine, Italy, on 18 September 2026. Shared bill with Lorem.</p>
+                <p>On 19 September, FUNA took part in the first H-4/HIDE Collective Production Session with SY/N, SEALN, Millacu and Stuwe.</p>
+            </div>
+            <div class="udine-doc">
+                <div class="udine-field" id="udine-field">
+                    <figure class="udine-frame" data-document="performance" data-date="18 SEP 2026 / LIVE PERFORMANCE" data-caption="Live performance · electronic instruments">
+                        <button type="button" class="udine-open" aria-label="Enlarge: Live performance · electronic instruments" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/performance-01.webp" width="2048" height="1365" alt="Performer operating electronic instruments on the outdoor stage under blue light." decoding="async">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="performance" data-date="18 SEP 2026 / LIVE PERFORMANCE" data-caption="Live performance · view from the audience" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Live performance · view from the audience" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/performance-02.webp" width="2048" height="1365" alt="Outdoor stage framed by silhouettes of the audience." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="performance" data-date="18 SEP 2026 / LIVE PERFORMANCE" data-caption="Parco Sant’Osvaldo · audience" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Parco Sant’Osvaldo · audience" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/performance-03.webp" width="2048" height="1365" alt="Audience in the garden with projections on the building." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="performance" data-date="18 SEP 2026 / LIVE PERFORMANCE" data-caption="Live performance · closing gesture" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Live performance · closing gesture" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/performance-04.webp" width="2048" height="1365" alt="Performer with hands together on the outdoor stage." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="session" data-date="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION" data-caption="Shared session · working table" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Shared session · working table" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/session-01.webp" width="1365" height="2048" alt="Participants with laptops and electronic instruments at a shared table." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="session" data-date="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION" data-caption="Shared session · listening and preparation" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Shared session · listening and preparation" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/session-02.webp" width="1365" height="2048" alt="Participant working at a laptop, viewed from across the table." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="session" data-date="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION" data-caption="Shared session · instrumental detail" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Shared session · instrumental detail" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/session-03.webp" width="1365" height="2048" alt="Hands operating a patchable electronic instrument." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="session" data-date="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION" data-caption="Shared session · digital processing" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Shared session · digital processing" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/session-04.webp" width="1365" height="2048" alt="Participant operating audio software, with another playing a wind instrument." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="session" data-date="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION" data-caption="Shared session · instrumental exchange" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Shared session · instrumental exchange" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/session-05.webp" width="1365" height="2048" alt="Wind instrument, microphone and computers at the shared table." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="programme" data-date="18 SEP 2026 / PROGRAMME" data-caption="Parco Sant’Osvaldo #3 · Original event programme" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: Parco Sant’Osvaldo #3 · Original event programme" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/programme-01.webp" width="1151" height="1440" alt="Original yellow and black programme for 18 September 2026, listing Lorem, Funa, Railster and Taiji Quan with SY/N." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="programme" data-date="19 SEP 2026 / PROGRAMME" data-caption="H-4/HIDE · Collective Production Session · Invitation" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: H-4/HIDE · Collective Production Session · Invitation" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/programme-02.webp" width="1080" height="1350" alt="Original invitation for the first H-4/HIDE Collective Production Session, listing FUNA, SY/N, SEALN, Millacu and Stuwe." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                    <figure class="udine-frame" data-document="programme" data-date="19 SEP 2026 / PROGRAMME" data-caption="H-4/HIDE · Collective Production Session · Reverse" hidden>
+                        <button type="button" class="udine-open" aria-label="Enlarge: H-4/HIDE · Collective Production Session · Reverse" aria-haspopup="dialog">
+                            <img src="../assets/funa/udine/programme-03.webp" width="1080" height="1350" alt="Reverse artwork of the Collective Production Session invitation, with five artist portraits." decoding="async" loading="lazy">
+                        </button>
+                    </figure>
+                </div>
+                <div class="udine-controls">
+                    <div class="udine-modes" role="group" aria-label="Udine documentation">
+                        <button type="button" data-mode="performance" aria-pressed="true" aria-controls="udine-field">Performance</button>
+                        <button type="button" data-mode="session" aria-pressed="false" aria-controls="udine-field">Session</button>
+                        <button type="button" data-mode="programme" aria-pressed="false" aria-controls="udine-field">Programme</button>
+                    </div>
+                    <div class="udine-pagination small" role="group" aria-label="Document navigation">
+                        <button type="button" data-step="-1" aria-label="Previous document">←</button>
+                        <span class="udine-count" aria-live="polite">01 / 04</span>
+                        <button type="button" data-step="1" aria-label="Next document">→</button>
+                    </div>
+                </div>
+                <div class="udine-caption small" aria-live="polite" aria-atomic="true">
+                    <span class="udine-date">18 SEP 2026 / LIVE PERFORMANCE</span>
+                    <span class="udine-description">Live performance · electronic instruments</span>
+                </div>
             </div>
         </article>
         <article class="entry" aria-labelledby="funa-research-title">
@@ -259,7 +534,119 @@ body:not([data-page="funa"])::before {
         <p><a href="https://hide.bandcamp.com/album/funa" target="_blank" rel="noopener">FUNA / Bandcamp ↗</a></p>
     </section>
 </section>
-</main><footer class="foot"><p>Sound / composition / performance</p><p class="draft">Gestural study 01.3 · prototype</p></footer></div>
+</main><footer class="foot"><p>Sound / composition / performance</p><p class="draft">Gestural study 01.9 · prototype</p></footer></div>
+<dialog id="udine-viewer" aria-labelledby="udine-viewer-title" aria-describedby="udine-viewer-caption">
+    <div class="viewer-top">
+        <span id="udine-viewer-title">Udine / Documentation</span>
+        <div class="viewer-actions">
+            <button type="button" class="viewer-zoom">1:1</button>
+            <button type="button" class="viewer-close" autofocus>Close ×</button>
+        </div>
+    </div>
+    <div class="viewer-stage" tabindex="0" role="region" aria-label="Full-size document">
+        <img class="viewer-image" alt="">
+    </div>
+    <p class="viewer-caption small" id="udine-viewer-caption"></p>
+</dialog>
 <script>
-const pages=[...document.querySelectorAll('.page')];function show(name,{historyMode='push'}={}){if(!pages.some(p=>p.id===name))name='index';document.body.dataset.page=name;for(const p of pages){p.classList.toggle('active',p.id===name)}document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.go===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(historyMode==='push')history.pushState(null,'','#'+name);window.scrollTo(0,0)}document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('popstate',()=>show(location.hash.slice(1)||'index',{historyMode:'none'}));window.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.dataset.page!=='index')show('index')});show(location.hash.slice(1)||'index',{historyMode:'none'});
+const pages=[...document.querySelectorAll('.page')];function show(name,{historyMode='push'}={}){if(!pages.some(p=>p.id===name))name='index';document.body.dataset.page=name;for(const p of pages){p.classList.toggle('active',p.id===name)}document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.go===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(historyMode==='push')history.pushState(null,'','#'+name);window.scrollTo(0,0)}document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));
+
+const udineViewer = document.getElementById('udine-viewer');
+window.addEventListener('popstate', () => {
+    if (udineViewer.open) udineViewer.close();
+    show(location.hash.slice(1) || 'index', {historyMode: 'none'});
+});
+window.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || event.defaultPrevented || event.repeat) return;
+    if (udineViewer.open) {
+        event.preventDefault();
+        udineViewer.close();
+    } else if (document.body.dataset.page !== 'index') {
+        show('index');
+    }
+});
+show(location.hash.slice(1) || 'index', {historyMode: 'none'});
+</script>
+<script>
+{
+    const archive = document.querySelector('#funa .udine-doc');
+    const modes = [...archive.querySelectorAll('[data-mode]')];
+    const frames = [...archive.querySelectorAll('.udine-frame')];
+    const count = archive.querySelector('.udine-count');
+    const date = archive.querySelector('.udine-date');
+    const description = archive.querySelector('.udine-description');
+    let activeFrames = frames.filter(frame => frame.dataset.document === 'performance');
+    let position = 0;
+
+    function render() {
+        const frame = activeFrames[position];
+        frames.forEach(photo => { photo.hidden = photo !== frame; });
+        count.textContent = [position + 1, activeFrames.length]
+            .map(number => String(number).padStart(2, '0')).join(' / ');
+        date.textContent = frame.dataset.date;
+        description.textContent = frame.dataset.caption;
+    }
+
+    modes.forEach(button => button.addEventListener('click', () => {
+        modes.forEach(mode => mode.setAttribute('aria-pressed', String(mode === button)));
+        activeFrames = frames.filter(frame => frame.dataset.document === button.dataset.mode);
+        position = 0;
+        render();
+    }));
+
+    function step(direction) {
+        position = (position + direction + activeFrames.length) % activeFrames.length;
+        render();
+    }
+
+    archive.querySelectorAll('[data-step]').forEach(button => {
+        button.addEventListener('click', () => step(Number(button.dataset.step)));
+    });
+    archive.addEventListener('keydown', event => {
+        if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
+        if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+        const imageButtonFocused = event.target.classList.contains('udine-open');
+        event.preventDefault();
+        step(event.key === 'ArrowLeft' ? -1 : 1);
+        if (imageButtonFocused) activeFrames[position].querySelector('button').focus({preventScroll: true});
+    });
+
+    const stage = udineViewer.querySelector('.viewer-stage');
+    const image = udineViewer.querySelector('.viewer-image');
+    const caption = udineViewer.querySelector('.viewer-caption');
+    const zoom = udineViewer.querySelector('.viewer-zoom');
+    let opener;
+
+    function setNatural(natural) {
+        udineViewer.classList.toggle('is-natural', natural);
+        zoom.textContent = natural ? 'Fit to screen' : '1:1';
+        stage.scrollTop = stage.scrollLeft = 0;
+    }
+
+    frames.forEach(frame => {
+        const button = frame.querySelector('.udine-open');
+        const original = button.querySelector('img');
+        button.addEventListener('click', () => {
+            opener = button;
+            image.src = original.src;
+            image.alt = original.alt;
+            caption.textContent = frame.dataset.date + ' · ' + frame.dataset.caption;
+            setNatural(false);
+            udineViewer.showModal();
+            document.body.classList.add('udine-viewing');
+        });
+    });
+    zoom.addEventListener('click', () => setNatural(!udineViewer.classList.contains('is-natural')));
+    udineViewer.querySelector('.viewer-close').addEventListener('click', () => udineViewer.close());
+    stage.addEventListener('click', event => {
+        if (event.target === stage) udineViewer.close();
+    });
+    udineViewer.addEventListener('close', () => {
+        if (udineViewer.open) return;
+        document.body.classList.remove('udine-viewing');
+        image.removeAttribute('src');
+        if (opener && document.body.dataset.page === 'funa') opener.focus({preventScroll: true});
+        opener = null;
+    });
+}
 </script></body></html>

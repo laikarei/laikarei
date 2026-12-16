@@ -29,6 +29,12 @@ The index keeps the WEB_004 order and years. Its width is capped by the space le
 
 FUNA keeps its night surface. Its third entry is titled Research and holds the ongoing compositional study within the work view. About / Contact adds a historical archive from 2007 and keeps the selected work links and public contact details. The shared type scale, spacing and navigation behavior carry over from the prototype.
 
+## WEB_008 · Gesture 01.9 / Documentary & Sound Integration
+
+FUNA’s Recorded work entry holds the compact Bandcamp player and direct listening links. The Udine entry holds one documentary field with three series. Its 3:2 desktop and 4:5 mobile field keeps the controls in place as images change. Images retain their proportions. The night surface, type scale and three-part editorial sequence carry through.
+
+The expanded viewer opens in Fit to screen. The 1:1 control shows the source dimensions in CSS pixels and allows scrolling. Escape closes the viewer and returns focus to the document in the archive. The viewer adds no animation and the prototype’s reduced-motion rule still applies.
+
 ## Intent
 A website closer to manipulating an archive than browsing a promotional portfolio. Names of works form the index. Space is an interval; movement is a gesture. No hero statement, card grid or compulsory thumbnail system. Preserve the existing prototype before changing its vocabulary.
 

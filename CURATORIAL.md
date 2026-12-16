@@ -8,8 +8,8 @@ WEB_005 draws its additional dates, roles and references from the artist-supplie
 Solo electronic composition and performance by Laika Rei. Recorded and performed work includes field recordings, granular/spectral processing and feedback. Do not describe the 2027 research as a completed release.
 
 Three temporal states:
-1. January 27, 2026: FUNA EP, H-4 / HIDE031. https://hide.bandcamp.com/album/funa. A selected track is still to be decided through comparative listening; Hypervoid (feat. Julia Rhizoma) is a candidate, not an approved selection.
-2. September 18, 2026: European live debut at Cas’Aupa, Udine, shared bill with Lorem. Photos and programme are available according to artist context; no concert video. Proposed ~10-minute continuous excerpt from original performance session is pending export/selection. It must be labelled a studio/session render, not a live concert recording.
+1. January 27, 2026. FUNA EP, H-4 / HIDE031. The prototype presents the compact album player for FUNA I, with the direct release link and Hypervoid (feat. Julia Rhizoma) as listening alternatives. The separate track selection remains open. [Bandcamp release](https://hide.bandcamp.com/album/funa)
+2. September 18–19, 2026. European live debut on 18 September at Parco Sant’Osvaldo #3, La Stagione di Cas’Aupa, Udine, on a shared bill with Lorem. On 19 September, FUNA joined SY/N, SEALN, Millacu and Stuwe for the first H-4/HIDE Collective Production Session. The local archive uses the 12 documents supplied in Gesture 01.9, grouped as Performance (4), Session (5) and Programme (3). Programme contains the public concert programme and the front and reverse of the private session invitation.
 3. 2026–2027: ongoing study of vocal transformation, phonetic fragmentation and melodic articulation through cuts, silence and repetition. It appears within FUNA under the descriptive heading Research. Protophony and Postballad are earlier working titles. The notes on melodic persistence, xenovoice, lalangue and discontinuity remain part of the working record. metacuma, mediocre and un.1 remain internal ideation.
 
 ## Kraken
@@ -45,6 +45,7 @@ Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archiv
 ## Materials pending integration
 
 - FUNA recorded work. Select a track from the released EP through comparative listening.
-- FUNA Udine session. Select and export the proposed continuous studio render of about ten minutes. Review the photos and programme reported by the artist before integrating them.
+- FUNA Udine documentation. Confirm photographic credits for the Performance and Session series. Obtain publication authorization for both sides of the private Collective Production Session invitation. Both sides are included in the local prototype for review.
+- FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
 - Kraken. Verify the original performance image and full credits before integration. The prototype links to Mirabilia’s festival documentation.
 - Tráctaro. Verify the original residency documentation and full credits before integration. The prototype links to NAVE’s residency documentation.

@@ -56,6 +56,14 @@ The web development session closed on 2026-12-16. The current local version on `
 - Local WebKit checks passed at 320, 375, 650, 651, 670, 768, 1024 and 1440 CSS px. Tested all six views, direct fragments, the About work links, Back, Forward, Escape, the one- and two-column layouts, and horizontal fit. Checked the focus and reduced-motion rules in the stylesheet. The operating system’s reduced-motion preference was inactive during the run, and the browser pass did not exercise a physical keyboard. Brave headless did not complete.
 - The archive and project links were taken from the supplied reference. External destinations and full credits await a separate review, along with the sound and visual documentation already listed as pending.
 
+## WEB_008 · Gesture 01.9 / Documentary & Sound Integration
+
+- Started from clean `gestural-01` at `8fad92f`. Integrated the compact FUNA I Bandcamp album player and direct release and track links into Recorded work. The player and both alternatives returned HTTP 200. The browser layout test used a local copy with the remote frame blocked. Audio playback was not exercised.
+- Integrated the Udine archive from `gesture_01.9_fullsize.html`: Performance (4), Session (5) and Programme (3), with the H-4/HIDE Collective Production Session context. Extracted 12 WebP files to `assets/funa/udine/` without re-encoding. Checked the source dimensions, proportions and duplicate hashes against the existing assets.
+- The documentary field uses the reference’s desktop and mobile proportions. It retains its size when paging and when the expanded viewer closes. The modal opens fitted, can switch to scrollable 1:1, and returns focus to the document on Escape. Site navigation retains its previous Escape behavior outside the modal. The other work views and original styles were checked against HEAD.
+- Passed 1,035 local WebKit checks at 320, 390, 650, 651, 768 and 1440 CSS px, including all 12 documents, pagination, both viewer modes, browser history, arrow keys and Escape using DOM events, focus restoration and horizontal fit. A test copy forced the existing reduced-motion rule and verified the resulting computed styles. No Computer Use was used.
+- Before publication, confirm photographic credits and obtain authorization for the front and reverse of the private session invitation. The proposed Udine studio/session render still awaits selection and export.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
