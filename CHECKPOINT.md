@@ -34,6 +34,12 @@
 - With Brave DevTools emulating `prefers-reduced-motion: reduce`, the reduced-motion rule applied during navigation and disabled CSS animation and transitions. The stylesheet still shifts controls on hover and press without interpolation.
 - FUNA displays its dark surface. Kraken, Tráctaro, Postballad and About / Contact display the lime-white index surface. Kraken and Tráctaro show empty bordered areas for pending materials. Brave requests `favicon.ico` and receives HTTP 404. These findings are recorded for later review.
 
+## WEB_004 · Gesture 01.1 / Index consolidation
+
+- Started from `fb9ad06` on `gestural-01`. The index lists FUNA (2026), Kraken (2025), Tráctaro (2025) and Nadan (2024). Removing the fourth-row CSS override gives Nadan the shared project typography and spacing.
+- Protophony is the provisional name for the ongoing research now contained in FUNA. The previous standalone route was retired. Nadan uses the existing work layout with its confirmed title and year. FUNA retains its original night palette.
+- Verified the four project routes and About / Contact in Brave. Browser Back, Forward and Escape worked for Nadan. At 320 CSS px, inspected the index, Nadan and FUNA, including the stacked entries and Protophony. The navigation script matches the baseline.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

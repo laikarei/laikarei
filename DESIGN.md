@@ -17,15 +17,21 @@ Gesture 01 is the design baseline. FUNA uses its original night palette and plai
 - Postballad holds the research text in one view, reachable from the index and FUNA.
 - About / Contact groups the biography, a chronology linked to the work views and contact links from the public site.
 
+## WEB_004 · Gesture 01.1
+
+The index lists FUNA (2026), Kraken (2025), Tráctaro (2025) and Nadan (2024), in that order. All four use the shared index typography and row spacing.
+
+FUNA retains its original night surface and presents Protophony, the provisional name for its ongoing research, as its third entry. Nadan uses the existing work layout for its title and year.
+
 ## Intent
 A website closer to manipulating an archive than browsing a promotional portfolio. Names of works form the index. Space is an interval; movement is a gesture. No hero statement, card grid or compulsory thumbnail system. Preserve the existing prototype before changing its vocabulary.
 
 ## Surfaces
-- Index: near-empty, typographic, direct entrances to FUNA, Kraken, Tráctaro, and Postballad; About/Contact as secondary access.
+- Index: near-empty, typographic, with direct entrances to FUNA, Kraken, Tráctaro and Nadan. About / Contact remains in the header.
 - FUNA: temporal, organized around listening and distinct states of the practice.
 - Kraken: material/documentary, body and signal.
 - Tráctaro: displaced, fragmented, asymmetrical.
-- Postballad: suspended, research in progress, primarily textual until evidence is ready.
+- Nadan uses the shared work surface with the confirmed title and year.
 - About: concise factual identity, chronology and verified contact.
 
 The prototype uses system sans-serif, strong negative space, slight hover displacement, press resistance and brief transitions. Preserve minimal common navigation, provenance, accessibility, and typographic relationships.
