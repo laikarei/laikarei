@@ -40,6 +40,22 @@
 - Protophony is the provisional name for the ongoing research now contained in FUNA. The previous standalone route was retired. Nadan uses the existing work layout with its confirmed title and year. FUNA retains its original night palette.
 - Verified the four project routes and About / Contact in Brave. Browser Back, Forward and Escape worked for Nadan. At 320 CSS px, inspected the index, Nadan and FUNA, including the stacked entries and Protophony. The navigation script matches the baseline.
 
+## SESSION_CLOSE_20261216
+
+The web development session closed on 2026-12-16. The current local version on `gestural-01` and its Git history are preserved. **Gesture 01.3 / Works & Archive** is the new external editorial reference. Integration into the repository is pending.
+
+- Integrate Gesture 01.3 / Works & Archive.
+- Assemble sound and visual documentation.
+- Verify credits.
+- Expand the historical archive.
+
+## WEB_005 · Gesture 01.3 / Works & Archive
+
+- Integrated the artist-supplied reference into `prototype/index.html` on `gestural-01`. Kraken (2018–2025), Tráctaro (2022–2025) and Nadan (2023–2024) now have dated chronologies and documentation links. The work views and biography trace the projects’ development across Chile, Italy and Germany. About / Contact adds DLA, MUTEK 2011, press coverage and Madreloba, and retains the public email and work links.
+- FUNA keeps its night surface and presents the ongoing study under Research within the work view. The album link remains in place. Hypervoid remains a candidate for track selection. The index order, years, type scale and navigation script are retained. The index width is capped by the available space to correct pre-existing overflow at 651 and 768 CSS px. The original site and both work material placeholders are intact.
+- Local WebKit checks passed at 320, 375, 650, 651, 670, 768, 1024 and 1440 CSS px. Tested all six views, direct fragments, the About work links, Back, Forward, Escape, the one- and two-column layouts, and horizontal fit. Checked the focus and reduced-motion rules in the stylesheet. The operating system’s reduced-motion preference was inactive during the run, and the browser pass did not exercise a physical keyboard. Brave headless did not complete.
+- The archive and project links were taken from the supplied reference. External destinations and full credits await a separate review, along with the sound and visual documentation already listed as pending.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

@@ -19,6 +19,26 @@ body:not([data-page="funa"])::before {
         radial-gradient(circle at 6px 3px, #000 0.4px, transparent 0.85px) 4px 5px / 13px 8px,
         radial-gradient(circle at 4px 7px, #fff 0.45px, transparent 0.95px) 5px 1px / 8px 13px;
 }
+@media (min-width: 651px) {
+    .index {
+        max-width: calc(100% - clamp(0px, 12vw, 190px));
+    }
+}
+.entry h3 {
+    font-size: 22px;
+    letter-spacing: -.045em;
+    font-weight: 400;
+    margin: 0 0 9px;
+}
+.work-chronology {
+    margin-top: 48px;
+}
+.archive {
+    margin-top: 42px;
+}
+.archive .entry p {
+    line-height: 1.6;
+}
 </style>
 </head>
 <body data-page="index"><div class="shell"><header class="top"><button class="wordmark" data-go="index">Laika Rei</button><nav aria-label="Main"><button data-go="index" aria-current="page">Index</button><button data-go="about">About / Contact</button></nav></header>
@@ -27,13 +47,13 @@ body:not([data-page="funa"])::before {
 <section id="funa" class="page work" aria-labelledby="funa-title">
     <button class="back" data-go="index">← index</button>
     <h1 id="funa-title">FUNA</h1>
-    <p class="sub">Electronic composition / live performance · 2026–</p>
+    <p class="sub">Electronic composition / live performance · Salento / Udine · 2026–</p>
     <div class="funa-sequence">
         <article class="entry" aria-labelledby="recorded-title">
             <time class="small" datetime="2026-01-27">01 / JAN 2026</time>
             <div>
                 <h2 id="recorded-title">Recorded work</h2>
-                <p>FUNA · HIDE031 · H-4. Released 27 January 2026. Granular and spectral composition, field recordings and feedback.</p>
+                <p>FUNA · HIDE031 · H-4. Released 27 January 2026. Four compositions working with field recordings, granular and spectral processing, and feedback.</p>
                 <a href="https://hide.bandcamp.com/album/funa" target="_blank" rel="noopener">Listen to the release ↗</a>
             </div>
         </article>
@@ -41,16 +61,14 @@ body:not([data-page="funa"])::before {
             <time class="small" datetime="2026-09-18">02 / SEP 2026</time>
             <div>
                 <h2 id="udine-title">Udine session</h2>
-                <p>Live electronic performance at Cas’Aupa, Udine, 18 September 2026. Shared bill with Lorem.</p>
+                <p>European live debut at Cas’Aupa, Udine, Italy, 18 September 2026. Shared bill with Lorem.</p>
             </div>
         </article>
         <article class="entry" aria-labelledby="funa-research-title">
             <span class="small">03 / ONGOING</span>
             <div>
-                <h2 id="funa-research-title">Protophony</h2>
-                <p>What remains of a song when the voice loses its identity?</p>
-                <p>Voice, melody, phonetic fragmentation and discontinuity.</p>
-                <p class="small">Xenovoice · lalangue · ongoing compositional research</p>
+                <h2 id="funa-research-title">Research</h2>
+                <p>Ongoing compositional studies in vocal transformation, phonetic fragmentation and the articulation of melodic material through cuts, silence and repetition.</p>
             </div>
         </article>
     </div>
@@ -61,42 +79,175 @@ body:not([data-page="funa"])::before {
         <div class="material" aria-hidden="true"></div>
         <div>
             <h1 id="kraken-title">Kraken</h1>
-            <p class="sub">2025 · Colectivo CKA · Mirabilia, Cuneo</p>
+            <p class="sub">2018–2025 · Colectivo CKA · Santiago / Cuneo</p>
             <div class="copy">
-                <section aria-label="Work and process"><p>Collective performance exploring physical interaction, amplification and real-time sound processing.</p></section>
-                <section aria-label="Credits"><p>Laika Rei: sound design and sound performance.</p></section>
-                <section aria-label="Documentation"><p><a href="https://www.festivalmirabilia.it/evento/kraken/2025-09-06/" target="_blank" rel="noopener">Festival documentation ↗</a></p></section>
+                <section aria-label="Work and process"><p>An interdisciplinary performance in which physical repetition, amplification and real-time sound processing establish a continuous interaction between the body and its technological environment.</p></section>
+                <section aria-label="Credits"><p>Laika Rei — conceptual development, sonic device design and live sound performance.</p></section>
             </div>
         </div>
     </div>
+    <section class="funa-sequence work-chronology" aria-labelledby="kraken-chronology">
+        <h2 class="small" id="kraken-chronology">Project chronology</h2>
+        <article class="entry">
+            <time class="small" datetime="2018">2018</time>
+            <div>
+                <h3>Project initiation</h3>
+                <p>Conceptual development and sonic device design with Colectivo CKA.</p>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2022">2022</time>
+            <div>
+                <h3>NAVE</h3>
+                <p>Technical residency in Santiago, Chile.</p>
+                <p><a href="https://nave.io/artista/pedro-tugas/" target="_blank" rel="noopener">Residency archive ↗</a><br>
+                <a href="https://nave.io/wp-content/uploads/2024/07/Dossier-actividades-NAVE-2.pdf#page=25" target="_blank" rel="noopener">Institutional programme ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <span class="small">06–07 JAN 2024</span>
+            <div>
+                <h3>CEINA</h3>
+                <p>Public performances at Sala Under, Santiago, Chile.</p>
+                <p><a href="https://ceina.cl/wp-content/uploads/2025/07/Memoria-y-Balances-CEINA-2024.pdf#page=16" target="_blank" rel="noopener">Institutional archive ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <span class="small">05–06 SEP 2025</span>
+            <div>
+                <h3>Mirabilia</h3>
+                <p>International Circus &amp; Performing Arts Festival / Focus Chile. Cuneo, Italy.</p>
+                <p><a href="https://www.festivalmirabilia.it/evento/kraken/2025-09-06/" target="_blank" rel="noopener">Festival documentation ↗</a><br>
+                <a href="https://paisajepublico.com/en/catalogo/kraken-focus-chile-2025/" target="_blank" rel="noopener">Focus Chile catalogue ↗</a></p>
+            </div>
+        </article>
+    </section>
 </section>
 <section id="tractaro" class="page work" aria-labelledby="tractaro-title">
     <button class="back" data-go="index">← index</button>
     <div class="tractaro-layout">
         <div>
             <h1 id="tractaro-title">Tráctaro</h1>
-            <p class="sub">2025 · Colectivo CKA · NAVE, Santiago</p>
+            <p class="sub">2022–2025 · Colectivo CKA · Santiago</p>
             <div class="copy">
-                <section aria-label="Work and process"><p>Collective research into language, phonetic fragmentation and noise.</p></section>
-                <section aria-label="Credits"><p>Laika Rei: sound work.</p></section>
-                <section aria-label="Documentation"><p><a href="https://nave.io/residencia/proyecto-tractaro/" target="_blank" rel="noopener">Residency documentation ↗</a></p></section>
+                <section aria-label="Work and process"><p>A collective performance investigation into language, bodily articulation and the emergence of meaning through phonetic fragmentation and noise.</p></section>
+                <section aria-label="Credits"><p>Laika Rei — conceptual development, sonic device design and sound performance.</p></section>
             </div>
         </div>
         <div class="material" aria-hidden="true"></div>
     </div>
+    <section class="funa-sequence work-chronology" aria-labelledby="tractaro-chronology">
+        <h2 class="small" id="tractaro-chronology">Project chronology</h2>
+        <article class="entry">
+            <time class="small" datetime="2022">2022</time>
+            <div>
+                <h3>Project initiation</h3>
+                <p>Conceptual development and sonic device design with Colectivo CKA.</p>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2023">2023</time>
+            <div>
+                <h3>CEINA</h3>
+                <p>Noche de Performance. Santiago, Chile.</p>
+                <p><a href="https://gam.cl/es/que-hacer-en-gam/interdisciplina/noche-de-performance/" target="_blank" rel="noopener">Retrospective reference / GAM ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2024-06-01">01 JUN 2024</time>
+            <div>
+                <h3>GAM</h3>
+                <p>Noche de Performance / Visual Arts Hall. Santiago, Chile.</p>
+                <p><a href="https://gam.cl/es/que-hacer-en-gam/interdisciplina/noche-de-performance/" target="_blank" rel="noopener">Performance programme ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2025-03">MAR 2025</time>
+            <div>
+                <h3>NAVE</h3>
+                <p>Creation residency / Artes Vivas 2025. Public opening of the research process on 13 March in Santiago, Chile.</p>
+                <p><a href="https://nave.io/residencia/proyecto-tractaro/" target="_blank" rel="noopener">Residency documentation ↗</a><br>
+                <a href="https://nave.io/programa/apertura-proceso-tractaro/" target="_blank" rel="noopener">Open process documentation ↗</a></p>
+            </div>
+        </article>
+    </section>
 </section>
 <section id="nadan" class="page work" aria-labelledby="nadan-title">
     <button class="back" data-go="index">← index</button>
     <h1 id="nadan-title">Nadan</h1>
-    <p class="sub"><time datetime="2024">2024</time></p>
+    <p class="sub">Audiovisual installation / sound performance · Guanaqueros / Langenburg · 2023–2024</p>
+    <div class="copy">
+        <p>An interdisciplinary collaboration with Julia Rhizoma, developed between the Chilean Pacific coast and Germany through fieldwork, sound, video and installation.</p>
+        <p>Laika Rei / Julia Rhizoma</p>
+    </div>
+    <section class="funa-sequence work-chronology" aria-labelledby="nadan-chronology">
+        <h2 class="small" id="nadan-chronology">Project chronology</h2>
+        <article class="entry">
+            <time class="small" datetime="2023-08">AUG 2023</time>
+            <div>
+                <h3>Guanaqueros</h3>
+                <p>A month-long audiovisual and sonic exploration accompanying the excavation of a root buried beneath the coastal sand in Chile.</p>
+                <p><a href="https://juliarhizoma.net/portfolio/nadan-23/" target="_blank" rel="noopener">Fieldwork documentation ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <span class="small">FEB–APR 2024</span>
+            <div>
+                <h3>Into the Wild</h3>
+                <p>Installation, video and live sound performance at Hohenloher Kunstverein, Langenburg, Germany.</p>
+                <p><a href="https://juliarhizoma.net/portfolio/nadan-into-the-wild/" target="_blank" rel="noopener">Exhibition documentation ↗</a></p>
+            </div>
+        </article>
+    </section>
 </section>
 <section id="about" class="page about" aria-labelledby="about-title">
     <button class="back" data-go="index">← index</button>
     <h1 id="about-title">Laika Rei</h1>
+    <p class="sub">Santiago / Salento · Independent practice since 2007</p>
     <section aria-label="Biography">
         <p>Chilean sound artist based in Salento, Southern Italy. Electronic composition, sound design and performance.</p>
+        <p>Laika Rei began in Santiago as an independent beat producer under the name DLA, released music through Modismo and Dilema Industria, founded Humilde Discos and performed at MUTEK Chile in 2011. Super45, Música Popular and Cassette Blog covered the work. Later work as Madreloba extended into audiovisual composition and film.</p>
+        <p>Since 2018, the practice has encompassed conceptual development, sonic device design, installation and live sound performance. Projects developed between Chile, Germany and Italy have been presented at NAVE, CEINA, GAM, Hohenloher Kunstverein and Mirabilia.</p>
+        <p>FUNA is the current solo electronic project. H-4 released its first EP in January 2026, followed by its European live debut in Udine.</p>
+    </section>
+    <section class="archive" aria-labelledby="archive-title">
+        <h2 class="small" id="archive-title">Selected history / archive</h2>
+        <article class="entry">
+            <span class="small">2007–</span>
+            <div>
+                <h3>DLA</h3>
+                <p>Independent electronic production. Releases through Modismo and Dilema Industria.</p>
+                <p><a href="https://dlasounds.bandcamp.com/" target="_blank" rel="noopener">Discography ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2011">2011</time>
+            <div>
+                <h3>MUTEK / GAM</h3>
+                <p>MUTEK Glocal, Santiago, Chile.</p>
+                <p><a href="https://archivo.super45.cl/articulos/entrevistas/mutek-cl-hablan-los-nacionales-andesground-daniel-klauser-pia-sotomayor-dla-oktopus-creatura-y-dementira/" target="_blank" rel="noopener">Super45 / Interview ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <span class="small">2011 / 2014</span>
+            <div>
+                <h3>Selected press</h3>
+                <p><cite>La soledad de los cometas</cite> / <cite>Pivotal</cite>.</p>
+                <p><a href="https://www.musicapopular.cl/generico/discos-el-sondeo-musicapopular-cl-2011/" target="_blank" rel="noopener">Música Popular / 2011 ↗</a><br>
+                <a href="https://cassetteblog.com/2014/01/dla-pivotal-ep-kinetica-halo-foex-rmx/" target="_blank" rel="noopener">Cassette Blog / 2014 ↗</a></p>
+            </div>
+        </article>
+        <article class="entry">
+            <time class="small" datetime="2018">2018</time>
+            <div>
+                <h3>Madreloba</h3>
+                <p>Music for moving images. Shared music credits for <cite>Desatada</cite>.</p>
+                <p><a href="https://cinechile.cl/pelicula/desatada/" target="_blank" rel="noopener">CineChile / Film credits ↗</a></p>
+            </div>
+        </article>
     </section>
     <section class="credits" aria-label="Selected chronology">
+        <div><time datetime="2024">2024</time> · <a href="#nadan">Nadan</a> / Hohenloher Kunstverein</div>
         <div><time datetime="2025">2025</time> · <a href="#tractaro">Tráctaro</a> / NAVE</div>
         <div><time datetime="2025">2025</time> · <a href="#kraken">Kraken</a> / Mirabilia</div>
         <div><time datetime="2026">2026</time> · <a href="#funa">FUNA</a> / H-4</div>
@@ -105,9 +256,10 @@ body:not([data-page="funa"])::before {
     <section aria-label="Contact">
         <p><a href="mailto:laikarei@proton.me">laikarei@proton.me</a></p>
         <p><a href="https://www.instagram.com/laika.rei" target="_blank" rel="noopener">Instagram ↗</a> / <a href="https://mastodon.social/@fffuuunnnaaa" target="_blank" rel="noopener">Mastodon ↗</a></p>
+        <p><a href="https://hide.bandcamp.com/album/funa" target="_blank" rel="noopener">FUNA / Bandcamp ↗</a></p>
     </section>
 </section>
-</main><footer class="foot"><p>Sound / composition / performance</p><p class="draft">Gestural study 01 · prototype</p></footer></div>
+</main><footer class="foot"><p>Sound / composition / performance</p><p class="draft">Gestural study 01.3 · prototype</p></footer></div>
 <script>
 const pages=[...document.querySelectorAll('.page')];function show(name,{historyMode='push'}={}){if(!pages.some(p=>p.id===name))name='index';document.body.dataset.page=name;for(const p of pages){p.classList.toggle('active',p.id===name)}document.querySelectorAll('nav button').forEach(b=>{if(b.dataset.go===name)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});if(historyMode==='push')history.pushState(null,'','#'+name);window.scrollTo(0,0)}document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.go)));window.addEventListener('popstate',()=>show(location.hash.slice(1)||'index',{historyMode:'none'}));window.addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.dataset.page!=='index')show('index')});show(location.hash.slice(1)||'index',{historyMode:'none'});
 </script></body></html>

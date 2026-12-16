@@ -2,25 +2,45 @@
 
 Public site copy remains English. This is a working factual map, not a final press kit. Recheck credits and archival materials before publication. The index lists FUNA, Kraken, Tráctaro and Nadan.
 
+WEB_005 draws its additional dates, roles and references from the artist-supplied Gesture 01.3 / Works & Archive. The linked documentation was carried over from that reference without a new source review.
+
 ## FUNA
 Solo electronic composition and performance by Laika Rei. Recorded and performed work includes field recordings, granular/spectral processing and feedback. Do not describe the 2027 research as a completed release.
 
 Three temporal states:
 1. January 27, 2026: FUNA EP, H-4 / HIDE031. https://hide.bandcamp.com/album/funa. A selected track is still to be decided through comparative listening; Hypervoid (feat. Julia Rhizoma) is a candidate, not an approved selection.
-2. September 18, 2026: FUNA live, Cas’Aupa, Udine, shared bill with Lorem. Photos and programme are available according to artist context; no concert video. Proposed ~10-minute continuous excerpt from original performance session is pending export/selection. It must be labelled a studio/session render, not a live concert recording.
-3. 2026–2027: ongoing vocal and compositional research under the provisional title Protophony, previously Postballad. The research appears only within FUNA. Its focus is voice, melodic persistence, xenovoice, lalangue and discontinuity. Working copy remains “Voice beyond language. Melody beyond song.” metacuma, mediocre and un.1 are ideation, not publicly showable proposals at present.
+2. September 18, 2026: European live debut at Cas’Aupa, Udine, shared bill with Lorem. Photos and programme are available according to artist context; no concert video. Proposed ~10-minute continuous excerpt from original performance session is pending export/selection. It must be labelled a studio/session render, not a live concert recording.
+3. 2026–2027: ongoing study of vocal transformation, phonetic fragmentation and melodic articulation through cuts, silence and repetition. It appears within FUNA under the descriptive heading Research. Protophony and Postballad are earlier working titles. The notes on melodic persistence, xenovoice, lalangue and discontinuity remain part of the working record. metacuma, mediocre and un.1 remain internal ideation.
 
 ## Kraken
-2025, Colectivo CKA, Mirabilia (Cuneo). Sound design and performance; physical interaction, amplification and real-time processing. Autonomous collaborative work, not just a FUNA credential. Documentation: https://www.festivalmirabilia.it/evento/kraken/2025-09-06/. Original image and final credits pending verification/integration.
+2018–2025, Colectivo CKA, Santiago / Cuneo. Laika Rei contributed to conceptual development, sonic device design and live sound performance. The work explores physical repetition, amplification and real-time processing. Original image and final credits pending verification/integration.
+
+- 2018. Project initiation and device development.
+- 2022. Technical residency at NAVE, Santiago.
+- 6–7 January 2024. Performances at CEINA, Sala Under, Santiago.
+- 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
 
 ## Tráctaro
-2025, Colectivo CKA / NAVE, Santiago. Sound work within collective exploration of language, phonetic fragmentation and noise. Autonomous collaborative work. Documentation: https://nave.io/residencia/proyecto-tractaro/. Original documentation and final credits pending verification/integration.
+2022–2025, Colectivo CKA, Santiago. Laika Rei contributed to conceptual development, sonic device design and sound performance. The work explores language and bodily articulation through phonetic fragmentation and noise. Original documentation and final credits pending verification/integration.
+
+- 2022. Project initiation and device development.
+- 2023. Noche de Performance at CEINA.
+- 1 June 2024. Noche de Performance at GAM, Visual Arts Hall.
+- March 2025. NAVE / Artes Vivas creation residency, with a public opening on 13 March. [Residency documentation](https://nave.io/residencia/proyecto-tractaro/)
 
 ## Nadan
-Confirmed title and year: Nadan, 2024. Further curatorial details, documentation and credits await confirmation.
+2023–2024, Guanaqueros / Langenburg. Laika Rei and Julia Rhizoma collaborated across fieldwork, sound, video and installation.
+
+- August 2023. Month-long fieldwork around the excavation of a root under the coastal sand in Guanaqueros, Chile. [Fieldwork documentation](https://juliarhizoma.net/portfolio/nadan-23/)
+- February–April 2024. Installation, video and live sound performance in *Into the Wild* at Hohenloher Kunstverein, Langenburg, Germany. [Exhibition documentation](https://juliarhizoma.net/portfolio/nadan-into-the-wild/)
 
 ## About / contact
-Laika Rei, Chilean sound artist based in Salento, Southern Italy; sound design, composition and performance. Current site contains public contact links and portrait; confirm what to carry forward. Do not import private material or unsupported biography. Existing site copy and media remain intact until artist approval.
+Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archive connects the independent practice in Santiago from 2007 with later work developed across Chile, Germany and Italy. The prototype retains the public email and social links. The original site holds the portrait.
+
+- From 2007. Independent production as DLA, releases through Modismo and Dilema Industria, and the founding of Humilde Discos. [Discography](https://dlasounds.bandcamp.com/)
+- 2011. MUTEK Glocal at GAM in Santiago. [Super45 interview](https://archivo.super45.cl/articulos/entrevistas/mutek-cl-hablan-los-nacionales-andesground-daniel-klauser-pia-sotomayor-dla-oktopus-creatura-y-dementira/)
+- 2011 and 2014. Press references for *La soledad de los cometas* and *Pivotal*. [Música Popular](https://www.musicapopular.cl/generico/discos-el-sondeo-musicapopular-cl-2011/) · [Cassette Blog](https://cassetteblog.com/2014/01/dla-pivotal-ep-kinetica-halo-foex-rmx/)
+- 2018. Madreloba, with shared music credits for *Desatada*. [CineChile](https://cinechile.cl/pelicula/desatada/)
 
 ## Materials pending integration
 

@@ -23,6 +23,12 @@ The index lists FUNA (2026), Kraken (2025), Tráctaro (2025) and Nadan (2024), i
 
 FUNA retains its original night surface and presents Protophony, the provisional name for its ongoing research, as its third entry. Nadan uses the existing work layout for its title and year.
 
+## WEB_005 · Gesture 01.3 / Works & Archive
+
+The index keeps the WEB_004 order and years. Its width is capped by the space left after its usual inset to prevent horizontal overflow at intermediate viewport widths. Kraken, Tráctaro and Nadan carry their full project spans inside their work views. Their chronologies follow the existing introductions and use FUNA’s dated-entry layout, with stacked entries at 650 CSS px and below. Kraken and Tráctaro retain their existing layouts and spaces for pending materials.
+
+FUNA keeps its night surface. Its third entry is titled Research and holds the ongoing compositional study within the work view. About / Contact adds a historical archive from 2007 and keeps the selected work links and public contact details. The shared type scale, spacing and navigation behavior carry over from the prototype.
+
 ## Intent
 A website closer to manipulating an archive than browsing a promotional portfolio. Names of works form the index. Space is an interval; movement is a gesture. No hero statement, card grid or compulsory thumbnail system. Preserve the existing prototype before changing its vocabulary.
 
@@ -31,8 +37,8 @@ A website closer to manipulating an archive than browsing a promotional portfoli
 - FUNA: temporal, organized around listening and distinct states of the practice.
 - Kraken: material/documentary, body and signal.
 - Tráctaro: displaced, fragmented, asymmetrical.
-- Nadan uses the shared work surface with the confirmed title and year.
-- About: concise factual identity, chronology and verified contact.
+- Nadan uses the shared work surface for fieldwork in Guanaqueros and its later installation in Langenburg.
+- About: biography, historical archive, links to the works and public contact.
 
 The prototype uses system sans-serif, strong negative space, slight hover displacement, press resistance and brief transitions. Preserve minimal common navigation, provenance, accessibility, and typographic relationships.
 
