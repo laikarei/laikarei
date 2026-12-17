@@ -1,8 +1,14 @@
-# Gestural Study 01 / Design direction
+# Gesture 02.9 / Design baseline
 
-Status: initial working direction, not a finished visual identity.
+Status: Gesture 02.9 is the approved baseline for the editorial close on 31 December 2026.
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
-`prototype/index.html` is the canonical design for Gestural Study 01.
+`prototype/index.html` implements `gesture_02.9_kraken_complete.html`. The sections below record earlier design iterations.
+
+## WEB_006 · Gesture 02.9 / Register
+
+The approved register keeps the works in a vertical list with the years positioned within the left column. A single contextual photograph is visible at a time, beginning with Kraken and changing on pointer hover or keyboard focus. The integrated prototype uses the reference’s typography, scale, palette, spacing and responsive rules.
+
+FUNA retains its nocturnal surface, compact Bandcamp player and documentation disclosures. Kraken puts the work and its dossier introduction first, followed by the sound design diagram and a chronology with nested documentation for NAVE, Espacios Resonantes, CEINA and Mirabilia. Direct fragments open the relevant disclosures. Photographs use the shared fitted and 1:1 viewer.
 
 ## WEB_002 · Return to Gesture 01
 

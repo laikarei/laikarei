@@ -71,6 +71,15 @@ The web development session closed on 2026-12-16. The current local version on `
 - Passed 1,909 local WebKit checks at 320, 390, 650, 651, 670, 768, 1024 and 1440 CSS px. Checked direct routes, chronology links, cross-links, browser Back and Forward, both editorial layouts, all 20 photographs, fitted and scrollable 1:1 viewing, Escape via DOM keyboard events and focus restoration. The checks ran without Computer Use.
 - Pending before publication. Confirm image-specific credits and publication permissions for both archives. The festival’s general photography credit is recorded in `CURATORIAL.md`.
 
+## WEB_006 · Gesture 02.9 / Editorial baseline
+
+- On 17 December 2026, integrated `gesture_02.9_kraken_complete.html` into `prototype/index.html` from clean `gestural-01` at `845a1c3`. Gesture 02.9 is the approved baseline for the editorial close on **31 December 2026**. The approved CSS and script are carried over verbatim. HTML changes relative to the reference are limited to the embedded image URLs.
+- Kept the vertical register, date placement and single contextual photograph. Integrated Kraken’s dossier introduction, sound design diagram, NAVE, Espacios Resonantes, CEINA and Mirabilia, plus the credits and dossier images. The direct Kraken residency link is in the prototype. The earlier NAVE archive link and public email are retained in `CURATORIAL.md`.
+- Verified 51 image references against their source bytes by SHA-256. Reused 32 unique existing assets and extracted 17 new originals with no recoding: eight CEINA WebPs, seven Mirabilia WebPs and two dossier PNGs.
+- Passed 693 functional WebKit checks at 320, 390, 650, 700, 701, 768, 1024 and 1440 CSS px. Checked direct routes and disclosure fragments, Back and Forward, keyboard focus, local image dimensions, responsive fit and the viewer at Fit to screen and 1:1. The offscreen functional test scheduled animation-frame callbacks explicitly. The Bandcamp frame and external candidate covers were blocked in the test fixtures. Streaming and live external-image loading were outside the browser pass.
+- In the snapshot comparison, Index at 1440 px and FUNA, Kraken and the CEINA disclosure at 320 and 1440 px matched pixel for pixel. At 320 px WebKit rendered the integrated index photograph 4 px higher and the footer 8 px higher. A follow-up also found a small index difference at 375 px. The approved CSS was retained.
+- Attribution, publication permissions and provisional references remain open for editorial review.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

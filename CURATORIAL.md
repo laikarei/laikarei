@@ -15,11 +15,13 @@ Three temporal states:
 ## Kraken
 2018–2025, Colectivo CKA, Santiago / Cuneo. Laika Rei contributed to conceptual development, sonic device design and live sound performance. The work explores physical repetition, amplification and real-time processing.
 
+Gesture 02.9 incorporates the work introduction, the sound design description and adapted diagram from the 2025 dossier (pp. 10–11), and the dossier’s production credits (p. 4). Two additional images from pp. 15–16 remain private editorial material. Their venue, date, photographer and permission to publish are pending.
+
 - 2018. Project initiation and device development.
-- 2022. Technical residency at NAVE, Santiago. The local archive contains eight photographs of devices, scores and the working environment from Gesture 01.12. [NAVE residency archive](https://nave.io/artista/pedro-tugas/)
+- 2022. Technical residency at NAVE, Santiago. The local archive contains eight photographs of devices, scores and the working environment from Gesture 01.12. Gesture 02.9 links directly to the project residency. [Kraken at NAVE](https://nave.io/residencia/kraken/) · [Earlier NAVE archive reference](https://nave.io/artista/pedro-tugas/)
 - 26 November 2022. Site-specific performance in the Quinta Bella underground reservoir in Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation at the first Espacios Resonantes festival. The local archive contains twelve photographs of the performance, site and setup. The entry includes the official documentary references and has no sound recording. [Festival programme](https://mathiasklenner.com/i-festival-espacios-resonantes/) · [Festival dossier](https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11)
-- 6–7 January 2024. Performances at CEINA, Sala Under, Santiago.
-- 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
+- 6–7 January 2024. Performances at CEINA, Sala Under, Santiago. Gesture 02.9 adds eight photographs.
+- 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. Gesture 02.9 adds seven photographs. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
 
 ## Tráctaro
 2022–2025, Colectivo CKA, Santiago. Laika Rei contributed to conceptual development, sonic device design and sound performance. The work explores language and bodily articulation through phonetic fragmentation and noise. Original documentation and final credits pending verification/integration.
@@ -36,7 +38,7 @@ Three temporal states:
 - February–April 2024. Installation, video and live sound performance in *Into the Wild* at Hohenloher Kunstverein, Langenburg, Germany. [Exhibition documentation](https://juliarhizoma.net/portfolio/nadan-into-the-wild/)
 
 ## About / contact
-Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archive connects the independent practice in Santiago from 2007 with later work developed across Chile, Germany and Italy. The prototype retains the public email and social links. The original site holds the portrait.
+Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archive connects the independent practice in Santiago from 2007 with later work developed across Chile, Germany and Italy. Gesture 02.9 retains the social links and Bandcamp in About / Contact. The earlier public email remains in the project record. The original site holds the portrait. [Public email](mailto:laikarei@proton.me)
 
 - From 2007. Independent production as DLA, releases through Modismo and Dilema Industria, and the founding of Humilde Discos. [Discography](https://dlasounds.bandcamp.com/)
 - 2011. MUTEK Glocal at GAM in Santiago. [Super45 interview](https://archivo.super45.cl/articulos/entrevistas/mutek-cl-hablan-los-nacionales-andesground-daniel-klauser-pia-sotomayor-dla-oktopus-creatura-y-dementira/)
@@ -48,5 +50,7 @@ Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archiv
 - FUNA recorded work. Select a track from the released EP through comparative listening.
 - FUNA Udine documentation. Confirm photographic credits for the Performance and Session series. Obtain publication authorization for both sides of the private Collective Production Session invitation. Both sides are included in the local prototype for review.
 - FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
-- Kraken. Confirm photographic credits and publication permissions for the eight NAVE and twelve Espacios Resonantes photographs. The festival programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. Full project credits also await review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
+- Kraken. Confirm photographic credits and publication permissions for NAVE, Espacios Resonantes, CEINA, Mirabilia and the two dossier images. The Espacios Resonantes programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. The 2025 dossier supplies production credits, which remain subject to editorial review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
+- Index. The remote Tráctaro and Nadan covers remain provisional. Confirm image identification and attribution, especially the GAM candidate for Tráctaro, and publication permissions.
+- Kraken video references. Confirm the editorial status of the NAVE residency video and the CEINA full performance link supplied in Gesture 02.9. [NAVE video](https://youtu.be/yDiQVdObsYo) · [CEINA video](https://www.youtube.com/watch?v=WEg6PlF1Am8)
 - Tráctaro. Verify the original residency documentation and full credits before integration. The prototype links to NAVE’s residency documentation.
