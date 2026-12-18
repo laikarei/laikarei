@@ -1,8 +1,16 @@
-# Gesture 02.9 / Design baseline
+# Gesture 02.23 / Design baseline
 
-Status: Gesture 02.9 is the approved baseline for the editorial close on 31 December 2026.
+Status: Gesture 02.23 is the approved baseline for the editorial close on 31 December 2026.
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
-`prototype/index.html` implements `gesture_02.9_kraken_complete.html`. The sections below record earlier design iterations.
+`prototype/index.html` implements `gesture_02.23_openings.html`. Earlier design iterations remain recorded below.
+
+## WEB_007 · Gesture 02.23 / Openings
+
+The approved openings place the title above a wide photograph for FUNA, Kraken and Tráctaro. NaDan opens with its title and text. The work narrative and chronology sit side by side on wider screens and stack at 850 CSS px and below. About / Contact pairs the portrait with the practice text and archive.
+
+The eight photographic records each have their own route, retain the visual context of their parent work and use the shared photograph viewer. FUNA has Udine, Kraken has NAVE, Espacios Resonantes, CEINA and Mirabilia, and Tráctaro has Project initiation, CEINA and NAVE.
+
+Final review confirmed that all 70 embedded photographic references match the source byte for byte. All 70 route and viewport combinations passed in WebKit, covering 14 routes at 320, 375, 700, 850 and 1440 CSS px.
 
 ## WEB_006 · Gesture 02.9 / Register
 

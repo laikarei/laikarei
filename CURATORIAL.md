@@ -4,6 +4,10 @@ Public site copy remains English. This is a working factual map, not a final pre
 
 WEB_005 draws its additional dates, roles and references from the artist-supplied Gesture 01.3 / Works & Archive. The linked documentation was carried over from that reference without a new source review.
 
+WEB_007 carries over the approved public copy from Gesture 02.23, including the openings, the spelling NaDan and the eight independent photographic records. Existing attribution and publication reviews remain open.
+
+Gesture 02.23 is the approved site baseline. Final review matched all 70 embedded photographic references to the source by SHA-256. The eight photographic records and six other site routes passed at five WebKit viewport widths from 320 to 1440 CSS px, for 70 combinations.
+
 ## FUNA
 Solo electronic composition and performance by Laika Rei. Recorded and performed work includes field recordings, granular/spectral processing and feedback. Do not describe the 2027 research as a completed release.
 
@@ -12,10 +16,14 @@ Three temporal states:
 2. September 18–19, 2026. European live debut on 18 September at Parco Sant’Osvaldo #3, La Stagione di Cas’Aupa, Udine, on a shared bill with Lorem. On 19 September, FUNA joined SY/N, SEALN, Millacu and Stuwe for the first H-4/HIDE Collective Production Session. The local archive uses the 12 documents supplied in Gesture 01.9, grouped as Performance (4), Session (5) and Programme (3). Programme contains the public concert programme and the front and reverse of the private session invitation.
 3. 2026–2027: ongoing study of vocal transformation, phonetic fragmentation and melodic articulation through cuts, silence and repetition. It appears within FUNA under the descriptive heading Research. Protophony and Postballad are earlier working titles. The notes on melodic persistence, xenovoice, lalangue and discontinuity remain part of the working record. metacuma, mediocre and un.1 remain internal ideation.
 
+Gesture 02.23 places the Udine documentation in its own record. The photograph that opens FUNA remains separate from the record, which includes one additional live-performance photograph supplied in the approved reference.
+
 ## Kraken
 2018–2025, Colectivo CKA, Santiago / Cuneo. Laika Rei contributed to conceptual development, sonic device design and live sound performance. The work explores physical repetition, amplification and real-time processing.
 
 Gesture 02.9 incorporates the work introduction, the sound design description and adapted diagram from the 2025 dossier (pp. 10–11), and the dossier’s production credits (p. 4). Two additional images from pp. 15–16 remain private editorial material. Their venue, date, photographer and permission to publish are pending.
+
+Gesture 02.23 gives NAVE, Espacios Resonantes, CEINA and Mirabilia separate records and places one Espacios Resonantes photograph in the work opening.
 
 - 2018. Project initiation and device development.
 - 2022. Technical residency at NAVE, Santiago. The local archive contains eight photographs of devices, scores and the working environment from Gesture 01.12. Gesture 02.9 links directly to the project residency. [Kraken at NAVE](https://nave.io/residencia/kraken/) · [Earlier NAVE archive reference](https://nave.io/artista/pedro-tugas/)
@@ -24,14 +32,14 @@ Gesture 02.9 incorporates the work introduction, the sound design description an
 - 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. Gesture 02.9 adds seven photographs. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
 
 ## Tráctaro
-2022–2025, Colectivo CKA, Santiago. Laika Rei contributed to conceptual development, sonic device design and sound performance. The work explores language and bodily articulation through phonetic fragmentation and noise. Original documentation and final credits pending verification/integration.
+2022–2025, Colectivo CKA, Santiago. Laika Rei contributed to conceptual development, sonic device design and sound performance. The work explores language and bodily articulation through phonetic fragmentation and noise. The sound composition section in Gesture 02.23 cites Colectivo CKA’s *Tráctaro / Propuesta de dirección y diseño integral*, pp. 11–15 and 22–26.
 
-- 2022. Project initiation and device development.
-- 2023. Noche de Performance at CEINA.
+- 2022. Project initiation and device development. The separate record includes a diptych labelled as an AI reconstruction based on two archival photographs.
+- 2023. Noche de Performance at CEINA. The approved CEINA image serves as the index preview and work opening. The separate CEINA record has seven photographs.
 - 1 June 2024. Noche de Performance at GAM, Visual Arts Hall.
-- March 2025. NAVE / Artes Vivas creation residency, with a public opening on 13 March. [Residency documentation](https://nave.io/residencia/proyecto-tractaro/)
+- March 2025. NAVE / Artes Vivas creation residency, with a public opening on 13 March. The separate NAVE record has seven photographs. [Residency documentation](https://nave.io/residencia/proyecto-tractaro/)
 
-## Nadan
+## NaDan
 2023–2024, Guanaqueros / Langenburg. Laika Rei and Julia Rhizoma collaborated across fieldwork, sound, video and installation.
 
 - August 2023. Month-long fieldwork around the excavation of a root under the coastal sand in Guanaqueros, Chile. [Fieldwork documentation](https://juliarhizoma.net/portfolio/nadan-23/)
@@ -39,6 +47,8 @@ Gesture 02.9 incorporates the work introduction, the sound design description an
 
 ## About / contact
 Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archive connects the independent practice in Santiago from 2007 with later work developed across Chile, Germany and Italy. Gesture 02.9 retains the social links and Bandcamp in About / Contact. The earlier public email remains in the project record. The original site holds the portrait. [Public email](mailto:laikarei@proton.me)
+
+Gesture 02.23 includes the supplied cropped monochrome portrait of Laika Rei.
 
 - From 2007. Independent production as DLA, releases through Modismo and Dilema Industria, and the founding of Humilde Discos. [Discography](https://dlasounds.bandcamp.com/)
 - 2011. MUTEK Glocal at GAM in Santiago. [Super45 interview](https://archivo.super45.cl/articulos/entrevistas/mutek-cl-hablan-los-nacionales-andesground-daniel-klauser-pia-sotomayor-dla-oktopus-creatura-y-dementira/)
@@ -51,6 +61,6 @@ Laika Rei is a Chilean sound artist based in Salento, Southern Italy. The archiv
 - FUNA Udine documentation. Confirm photographic credits for the Performance and Session series. Obtain publication authorization for both sides of the private Collective Production Session invitation. Both sides are included in the local prototype for review.
 - FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
 - Kraken. Confirm photographic credits and publication permissions for NAVE, Espacios Resonantes, CEINA, Mirabilia and the two dossier images. The Espacios Resonantes programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. The 2025 dossier supplies production credits, which remain subject to editorial review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
-- Index. The remote Tráctaro and Nadan covers remain provisional. Confirm image identification and attribution, especially the GAM candidate for Tráctaro, and publication permissions.
+- Index and About. The remote NaDan cover remains provisional. Confirm its attribution and permissions, and the attribution and permissions for the cropped About portrait.
 - Kraken video references. Confirm the editorial status of the NAVE residency video and the CEINA full performance link supplied in Gesture 02.9. [NAVE video](https://youtu.be/yDiQVdObsYo) · [CEINA video](https://www.youtube.com/watch?v=WEg6PlF1Am8)
-- Tráctaro. Verify the original residency documentation and full credits before integration. The prototype links to NAVE’s residency documentation.
+- Tráctaro. Confirm attribution and publication permissions for the CEINA and NAVE photographs and verify the underlying archival photographs and permissions for the labelled Project initiation reconstruction. Full credits await review.

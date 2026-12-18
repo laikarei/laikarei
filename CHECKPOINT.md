@@ -80,6 +80,19 @@ The web development session closed on 2026-12-16. The current local version on `
 - In the snapshot comparison, Index at 1440 px and FUNA, Kraken and the CEINA disclosure at 320 and 1440 px matched pixel for pixel. At 320 px WebKit rendered the integrated index photograph 4 px higher and the footer 8 px higher. A follow-up also found a small index difference at 375 px. The approved CSS was retained.
 - Attribution, publication permissions and provisional references remain open for editorial review.
 
+## WEB_007 · Gesture 02.23 / Openings
+
+- On 18 December 2026, integrated `gesture_02.23_openings.html` from clean `gestural-01` at `4d05778`. Gesture 02.23 is the approved baseline for the editorial close on 31 December 2026. The supplied HTML, curatorial copy, CSS and JavaScript are unchanged apart from the embedded image URLs. The four work openings and eight independent photographic records are present.
+- Verified 70 embedded image references by SHA-256. Reused 49 unique existing assets and extracted 18 originals without recoding: one About portrait, one Udine photograph and 16 Tráctaro images across Project initiation, CEINA and NAVE. The NaDan index cover retains the reference’s external URL.
+- Passed 1,438 local WebKit checks at 320, 375, 390, 520, 521, 650, 700, 701, 768, 850, 851, 1024 and 1440 CSS px. Checked routes and fragments, record navigation and parent context, Back and Forward, responsive fit and column changes, local image dimensions, and fitted and 1:1 viewing with focus restoration. The offscreen fixture scheduled animation-frame callbacks explicitly and blocked the Bandcamp frame and the external NaDan cover. Live external loading was outside the pass.
+- Attribution and publication permissions remain open. The integration is local and awaits review before committing, pushing or deploying.
+
+### WEB_007 final review
+
+- Confirmed Gesture 02.23 as the approved site baseline. All 70 embedded photographic references match the source by SHA-256. The 18 untracked assets are referenced by the approved integration and add no duplicates to the 49 reused assets.
+- Passed all 70 route and viewport combinations in WebKit, covering the 14 site routes at 320, 375, 700, 850 and 1440 CSS px. The run also checked browser history and both viewer modes. External media were blocked in the offscreen fixture.
+- The audited diff contains only the prototype, these three project records and the 18 assets. This review changed only the project records. The Git index is empty and the commit awaits approval.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
