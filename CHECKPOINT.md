@@ -157,6 +157,47 @@ The web development session closed on 2026-12-16. The current local version on `
 - At 700 CSS px and below, the index places the full contextual image above the project list. Both share the same side edges within a centred module. The original photograph proportions and existing navigation behavior are preserved.
 - Passed 98 WebKit checks at 320, 390, 444 and 768 CSS px. Captured the 390 px index for review. The 768 px index capture matched the prior baseline byte for byte. The prototype change is confined to the existing mobile index stylesheet.
 
+## WEB_008 · Audiovisual integration
+
+- Added two documentary videos using a shared on-demand YouTube player. Kraken appears in its CEINA record. Tráctaro appears in the GAM chronology entry at `#tractaro-gam`. Both videos have direct YouTube links, and all prior audiovisual records remain in place.
+- The player uses `youtube-nocookie.com`, opens at 16:9 without autoplay and unloads when closed or when leaving its view. It fits the existing content column.
+- Passed 104 WebKit checks across Kraken CEINA and Tráctaro GAM at 320, 390, 768 and 1440 CSS px, including placement, activation, player proportions, touch target size, focus and history. The earlier live test loaded both videos' metadata and remained buffering at 0:00. End-to-end playback remains unverified.
+
+## Batch R01–R06 · Editorial refinement
+
+- The index footer uses the supplied FUNA Instagram, Bandcamp and SoundCloud URLs. The same three links appear at the end of FUNA. The release player and About / Contact retain their original destinations.
+- Updated the FUNA description, release copy and chronology labels. The release block retains H-4 and the existing Bandcamp player. The chronology links directly to the HIDE Bandcamp release through HIDE031 · H-4 and retains access to Udine documentation and the vocal research disclosure.
+- Checked the footer and FUNA in WebKit at 320, 390, 768 and 1440 CSS px.
+
+## Batch R07–R13 · Kraken editorial refinement
+
+- Updated the project metadata, Sound design text and two-layer diagram, and the Project initiation and CEINA chronology descriptions. Removed the two shortcuts under the introduction and the 2025 dossier visual reference from the interface. The original dossier images remain in `assets/kraken/dossier/`.
+- Checked the affected Kraken elements, diagram bounds and the CEINA record link in WebKit at 320 and 1440 CSS px.
+- The Kraken chronology displays years only. The existing year range for CEINA and the more specific dates in the documentary records are retained.
+- In the Kraken chronology, the CEINA video link uses the label “CEINA / Video” and opens the supplied recording at 0:00.
+
+## Batch R14–R18 · Tráctaro and chronologies
+
+- Updated the two Sound composition paragraphs, spaced the source note from the body text and removed the two shortcuts under the Tráctaro introduction. The sound and documentation sections retain their anchors.
+- Removed the visible chronology headings in FUNA, Kraken, Tráctaro and NaDaN. The columns remain named for accessibility and start with the first entry. Date labels show years or year ranges and retain ONGOING for active research. Dates inside the documentary records were preserved.
+- Checked the affected layout and content in WebKit at 320 and 1440 CSS px.
+
+## R19 · Global separator refinement
+
+- Shared CSS removes the rule above the first chronology entry and redundant rules inside narrative blocks and around documentary links in FUNA, Kraken, Tráctaro and NaDaN. The dividers between entries and at the opening and footer boundaries retain their original styling.
+- Reviewed the four project openings in WebKit at 390 and 1440 CSS px.
+
+## R20 · Global editorial rhythm
+
+- One shared CSS rule places a 48 px left-aligned divider before FUNA · HIDE031, Kraken Sound design, Tráctaro Sound composition and the passage on sound and poetry in NaDaN.
+- Increased spacing before players, the Kraken diagram and technical or documentary references. Full-width dividers continue to mark structural boundaries and chronology entries.
+- Reviewed all four passages in WebKit at 320 and 1440 CSS px.
+
+## R01–R20 · Approved consolidation
+
+- The editorial refinements to the index and four projects are approved for consolidation on `gestural-01`. This includes the final link destinations, revised copy and technical diagram, chronology labels, and shared divider and spacing rules.
+- The consolidation preserves the approved layout and uses the targeted WebKit checks recorded above. It adds no design changes.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

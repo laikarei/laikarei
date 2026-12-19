@@ -24,6 +24,14 @@ Status: approved. This version is the frozen design baseline for the editorial a
 
 At 700 CSS px and below, the photograph precedes the project list. They share the edges of a centred module. The preview shows each original image in full and reserves the height of the tallest image so changing projects keeps the list in place.
 
+## R01–R20 · Editorial hierarchy and spacing
+
+Status: approved on `gestural-01`.
+
+The index footer and the end of FUNA carry text links to Instagram, Bandcamp and SoundCloud. Project chronologies start directly with the first entry and retain accessible labels. Visible dates use years or year ranges, with ONGOING for active research. Documentary records keep their detailed dates.
+
+A shared 48 px rule marks the composition sections in FUNA, Kraken and Tráctaro and the passage on sound and poetry in NaDaN. Full-width dividers mark structural transitions and the boundaries between chronology entries. Additional space separates editorial copy from players, diagrams and documentary links. The opening photographs, grid and responsive behavior follow the frozen design.
+
 ## WEB · Gallery refinement
 
 Status: the recomposition of all nine photographic galleries is visually approved.
