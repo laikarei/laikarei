@@ -1,12 +1,14 @@
 # Curatorial working record
 
-Public site copy remains English. This is a working factual map, not a final press kit. Recheck credits and archival materials before publication. The index lists FUNA, Kraken, Tráctaro and Nadan.
+Public site copy remains English. This is a working factual map, not a final press kit. Recheck credits and archival materials before publication. The index lists FUNA, Kraken, Tráctaro and NaDaN.
 
 WEB_005 draws its additional dates, roles and references from the artist-supplied Gesture 01.3 / Works & Archive. The linked documentation was carried over from that reference without a new source review.
 
 WEB_007 carries over the approved public copy from Gesture 02.23, including the openings, the spelling NaDan and the eight independent photographic records. Existing attribution and publication reviews remain open.
 
 Gesture 02.23 is the approved site baseline. Final review matched all 70 embedded photographic references to the source by SHA-256. The eight photographic records and six other site routes passed at five WebKit viewport widths from 320 to 1440 CSS px, for 70 combinations.
+
+WEB_008 / Gesture 02.24 sets the public project spans to FUNA (2026–), Kraken (2018–2025), Tráctaro (2022–2025) and NaDaN (2023–). Closed spans indicate the period documented on the site. Research may continue beyond that period. Individual chronology entries retain their dates.
 
 ## FUNA
 Solo electronic composition and performance by Laika Rei. Recorded and performed work includes field recordings, granular/spectral processing and feedback. Do not describe the 2027 research as a completed release.
@@ -27,8 +29,8 @@ Gesture 02.23 gives NAVE, Espacios Resonantes, CEINA and Mirabilia separate reco
 
 - 2018. Project initiation and device development.
 - 2022. Technical residency at NAVE, Santiago. The local archive contains eight photographs of devices, scores and the working environment from Gesture 01.12. Gesture 02.9 links directly to the project residency. [Kraken at NAVE](https://nave.io/residencia/kraken/) · [Earlier NAVE archive reference](https://nave.io/artista/pedro-tugas/)
-- 26 November 2022. Site-specific performance in the Quinta Bella underground reservoir in Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation at the first Espacios Resonantes festival. The local archive contains twelve photographs of the performance, site and setup. The entry includes the official documentary references and has no sound recording. [Festival programme](https://mathiasklenner.com/i-festival-espacios-resonantes/) · [Festival dossier](https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11)
-- 6–7 January 2024. Performances at CEINA, Sala Under, Santiago. Gesture 02.9 adds eight photographs.
+- 26 November 2022. Site-specific performance in the Quinta Bella underground reservoir in Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation at the first Espacios Resonantes festival. The local archive contains twelve photographs of the performance, site and setup. Programme contains the supplied festival poster for Kraken. The entry includes the official documentary references and has no sound recording. [Festival programme](https://mathiasklenner.com/i-festival-espacios-resonantes/) · [Festival dossier](https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11)
+- 2023–2024. Three public performances at CEINA, Sala Under, Santiago. Individual dates await confirmation. The record retains the eight photographs from Gesture 02.9. The *Junio Inmersivo* poster and the alternate Kraken poster appear together under Programme and advertise the same dates, 30 June and 1 July.
 - 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. Gesture 02.9 adds seven photographs. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
 
 ## Tráctaro
@@ -39,10 +41,12 @@ Gesture 02.23 gives NAVE, Espacios Resonantes, CEINA and Mirabilia separate reco
 - 1 June 2024. Noche de Performance at GAM, Visual Arts Hall.
 - March 2025. NAVE / Artes Vivas creation residency, with a public opening on 13 March. The separate NAVE record has seven photographs. [Residency documentation](https://nave.io/residencia/proyecto-tractaro/)
 
-## NaDan
-2023–2024, Guanaqueros / Langenburg. Laika Rei and Julia Rhizoma collaborated across fieldwork, sound, video and installation.
+## NaDaN
+2023–, Guanaqueros / Langenburg. Laika Rei and Julia Rhizoma collaborated across fieldwork, sound, video and installation.
 
-- August 2023. Month-long fieldwork around the excavation of a root under the coastal sand in Guanaqueros, Chile. [Fieldwork documentation](https://juliarhizoma.net/portfolio/nadan-23/)
+The approved 19 December 2026 narrative is published in seven paragraphs in the NaDaN project view. It follows the discovery of the root, the gestures that emerged around it, and the development of sound and poetry through the encounter.
+
+- August 2023. Month-long fieldwork around the excavation of a root under the coastal sand in Guanaqueros, Chile. The separate record includes nine photographs. Process opens with the root emerging from the sand. Encounter ends with a figure resting against the root and retains the former vertical cover. The groups describe the selection and carry no individual dates. The index and project opening use the horizontal photograph `IMG_4325.webp`. The alternate portrait `IMG_4319.webp` remains in the source archive. [Fieldwork documentation](https://juliarhizoma.net/portfolio/nadan-23/)
 - February–April 2024. Installation, video and live sound performance in *Into the Wild* at Hohenloher Kunstverein, Langenburg, Germany. [Exhibition documentation](https://juliarhizoma.net/portfolio/nadan-into-the-wild/)
 
 ## About / contact
@@ -61,6 +65,7 @@ Gesture 02.23 includes the supplied cropped monochrome portrait of Laika Rei.
 - FUNA Udine documentation. Confirm photographic credits for the Performance and Session series. Obtain publication authorization for both sides of the private Collective Production Session invitation. Both sides are included in the local prototype for review.
 - FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
 - Kraken. Confirm photographic credits and publication permissions for NAVE, Espacios Resonantes, CEINA, Mirabilia and the two dossier images. The Espacios Resonantes programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. The 2025 dossier supplies production credits, which remain subject to editorial review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
-- Index and About. The remote NaDan cover remains provisional. Confirm its attribution and permissions, and the attribution and permissions for the cropped About portrait.
+- NaDaN and About. Confirm attribution and publication permissions for the nine photographs in the Guanaqueros record, the shared index and opening cover, and the cropped About portrait.
 - Kraken video references. Confirm the editorial status of the NAVE residency video and the CEINA full performance link supplied in Gesture 02.9. [NAVE video](https://youtu.be/yDiQVdObsYo) · [CEINA video](https://www.youtube.com/watch?v=WEg6PlF1Am8)
+- Kraken programme documents. Verify attribution and publication permissions for both CEINA posters and the 2022 Espacios Resonantes festival poster.
 - Tráctaro. Confirm attribution and publication permissions for the CEINA and NAVE photographs and verify the underlying archival photographs and permissions for the labelled Project initiation reconstruction. Full credits await review.

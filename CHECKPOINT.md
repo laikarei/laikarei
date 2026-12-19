@@ -93,6 +93,64 @@ The web development session closed on 2026-12-16. The current local version on `
 - Passed all 70 route and viewport combinations in WebKit, covering the 14 site routes at 320, 375, 700, 850 and 1440 CSS px. The run also checked browser history and both viewer modes. External media were blocked in the offscreen fixture.
 - The audited diff contains only the prototype, these three project records and the 18 assets. This review changed only the project records. The Git index is empty and the commit awaits approval.
 
+## WEB_008 · Gesture 02.24 / Temporal refinement
+
+- Updated the index and work openings to FUNA (2026–), Kraken (2018–2025), Tráctaro (2022–2025) and NaDaN (2023–). Public labels, including the accessible index label, use NaDaN. Internal fragments and chronology entries retain their original values. Closed spans describe the documented period.
+- Verified that the HTML changes from `52b45a2` are limited to the requested dates and spelling. Styles, scripts, photographs and image references match Gesture 02.23.
+- Passed 1,659 local WebKit checks across 13 widths from 320 to 1440 CSS px, including single-line date labels, opening spans, routes, history and the photograph viewer. External media were blocked in the offscreen fixture. The changes await review on `gestural-01`.
+
+### Kraken programme documents
+
+- Updated the CEINA chronology, record navigation and viewer captions to 2023–2024. The record lists three presentations, with individual dates pending confirmation. The existing photos, styles and viewer are intact. A further 1,711 local WebKit checks passed between 320 and 1440 CSS px.
+- Copied the supplied 1080 × 1080 WebPs for *Junio Inmersivo* and the 2022 Espacios Resonantes festival poster. Both match their Downloads originals by SHA-256. Each appears under Programme, after the photographic sequence and before the return link. The existing viewer is shared with the photographs. Attribution and publication permissions await review.
+- Passed 1,921 local WebKit checks at 13 widths from 320 to 1440 CSS px, including both Programme fragments, fits to screen, native 1:1 dimensions and focus restoration. The existing photograph markup, styles and scripts match the state before the posters were added.
+
+## WEB_008_009 · Kraken and NaDaN
+
+- Verified all nine original WebPs from `WEB_008_009_Kraken_NaDaN.zip` against `SHA256SUMS.txt`. Integrated eight files byte for byte. `IMG_4319.webp` remains in the source ZIP outside the public selection.
+- Added the alternate poster beside *Junio Inmersivo* in Kraken’s CEINA Programme. Both advertise the same dates. The 2023–2024 period and three performances remain as recorded, with individual dates pending confirmation. The existing poster at Espacios Resonantes remains in place.
+- NaDaN uses the vertical `Root+J_6_print.webp` for the index preview and project opening, with no cropping. The Guanaqueros chronology entry opens an independent record with four Process photographs and three Encounter photographs in the supplied editorial order. The project narrative and *Into the Wild* link are intact.
+- Passed 2,269 local WebKit checks at 13 widths from 320 to 1440 CSS px, including the Guanaqueros navigation, uncropped opening proportions, both CEINA posters and the shared viewer’s fit, 1:1 and focus behavior. The offscreen fixture blocked external media.
+- Attribution and publication permissions await editorial review. The changes are local on `gestural-01` and await visual review.
+
+### Guanaqueros / Nine photographs
+
+- Added `root_1.webp` (2000 × 2630) at the start of Process and the approved original `CEA41A72-E339-40D8-ACF4-3F274DE0486E.jpg` (828 × 1472) at the end of Encounter. Both match the Downloads originals byte for byte. The cover, narrative, existing sequence and shared viewer were retained.
+- Passed 2,401 WebKit checks at 13 widths from 320 to 1440 CSS px, including image order, responsive image bounds, original proportions, fitted and 1:1 viewer dimensions and focus restoration. The changes remain local pending review.
+
+### NaDaN / Horizontal opening
+
+- Replaced the index preview and opening photograph with `IMG_4325.webp` (2048 × 1152), verified byte for byte against the Downloads original. The opening uses the same full-width hero rules as Kraken and Tráctaro, with the original 16:9 proportions. The vertical `Root+J_6_print.webp` remains in Encounter. Site copy, navigation and the viewer script are unchanged.
+- Passed 2,480 local WebKit checks at 13 widths from 320 to 1440 CSS px, including the index preview, full-width opening, 1:1 viewer and focus restoration. The changes remain local pending visual review.
+
+### Index photographic frame and NaDaN narrative
+
+- The four index photographs share a 16:9 frame, use cover fitting and have individual focal positions. Checked eight WebKit captures at 320 and 1440 CSS px. The frame bounds matched across all four projects at each width. The originals, work openings, records and navigation script are intact.
+- Replaced the NaDaN narrative with the approved 19 December 2026 text in seven paragraphs and retained all three italic spans. The project composition, credits and other public copy are unchanged.
+- Passed 707 WebKit checks across 18 viewport sizes, including stationary framing and surrounding layout, hover and focus switching, mobile links and browser history, and the approved paragraph and emphasis structure. The changes remain local pending review.
+
+### Visible photograph captions
+
+- Removed the 84 visible captions and their reserved spacing from the index, openings, records and About. The expanded viewer keeps its title and controls and copies the original image alt text. The Tráctaro reconstruction source note remains visible alongside the record date.
+- Passed 2,844 local WebKit checks at 13 widths from 320 to 1440 CSS px. Checked the fixed 16:9 index frame, image proportions, record navigation, and the expanded viewer with no caption row. The original site pages had no photograph captions to remove.
+
+### Gallery refinement
+
+- Reviewed all nine photographic sequences individually and adjusted only their rows, scales, alignments and spacing in `prototype/index.html`. Inspected full-sequence WebKit captures for all nine. Verified that the 73 record photographs retain their order and original aspect ratios and still use the same viewer. The surrounding views, links, headings, scripts and asset bytes match the pre-edit state.
+- Passed 4,862 WebKit checks across 13 widths from 320 to 1440 CSS px, including mobile stacking, column bounds, preserved proportions, fitted and 1:1 viewing, and focus restoration. The tests loaded the existing prototype directly. No additional HTML prototype or integration file was created.
+- The changes remain local on `gestural-01` pending approval.
+
+### Gallery recomposition
+
+- The previous gallery refinement was not approved in visual review. Rebuilt the nine sequences as diptychs and triptychs on a shared grid. Each photo keeps its source aspect ratio, with equal heights within rows and a single horizontal and vertical gutter. Removed both offset layouts. Udine Live now uses two landscape diptychs and Tráctaro CEINA uses three, followed by its full-width closing photograph.
+- Reviewed all nine sequences in WebKit at 320 and 1440 CSS px. Passed 6,667 checks across 15 widths, covering row heights, gutters, responsive grouping, the 73 photographs and the shared viewer. Compared the photos, sequence, text, navigation, viewer script and asset hashes against the existing prototype.
+- Visual review approved the recomposition of all nine photographic galleries in `gestural-01`.
+
+### Responsive review and consolidation
+
+- Restored focus to the corresponding documentation link on return from a record, preserving the anchor scroll position. Adjusted the desktop title of Espacios Resonantes to fit its sidebar without changing the gallery.
+- Passed 188 WebKit checks at 320, 390, 768 and 1440 CSS px, including both return links in each of the nine records and the Espacios Resonantes title bounds.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

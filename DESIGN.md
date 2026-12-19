@@ -2,13 +2,38 @@
 
 Status: Gesture 02.23 is the approved baseline for the editorial close on 31 December 2026.
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
-`prototype/index.html` implements `gesture_02.23_openings.html`. Earlier design iterations remain recorded below.
+`prototype/index.html` uses the approved Gesture 02.23 composition with the Gesture 02.24 date and spelling updates. Earlier design iterations remain recorded below.
+
+## WEB_008 · Gesture 02.24 / Temporal refinement
+
+The index and openings show FUNA (2026–), Kraken (2018–2025), Tráctaro (2022–2025) and NaDaN (2023–). The work chronologies retain their event dates. Gesture 02.23 remains the visual baseline.
+
+The Kraken records for CEINA and Espacios Resonantes place their posters under Programme at the end of each photographic sequence. Both open in the existing viewer and use the same centred layout as the Udine programme.
+
+## WEB_008_009 · Kraken and NaDaN
+
+The CEINA Programme places the two posters side by side where space permits. NaDaN uses the horizontal `IMG_4325.webp` for the index preview and the same full-width opening as Kraken and Tráctaro. The image retains its original proportions. The chronology opens a separate Guanaqueros record with Process and Encounter groups. The record retains the previous vertical cover and uses the existing navigation and photograph viewer.
+
+Guanaqueros now opens Process with `root_1.webp` and closes Encounter with the supplied JPEG. The nine photographs use the existing row layouts and retain their original proportions.
+
+The four contextual index photographs share a fixed 16:9 frame with an individual crop for each project. Pointer hover and keyboard focus still select the image. The mobile index retains a vertical list and a right-aligned preview.
+
+## WEB · Gallery refinement
+
+Status: the recomposition of all nine photographic galleries is visually approved.
+
+The nine photographic records share a common gallery width. Images in each diptych or triptych sit at the same height. Column widths follow the original aspect ratios and one gutter sets the horizontal and vertical spacing. Narrow screens stack horizontal and mixed rows. Portrait diptychs remain paired. At 420 CSS px and below, portrait triptychs retain the first two images as a diptych and centre the third below it at the same scale.
+
+- Udine Live uses two regular landscape diptychs. The production session uses one portrait triptych and one diptych. The public programme sits above the paired invitation images.
+- Kraken keeps the NAVE device photograph centred above the three graphic scores and two portrait pairs. Espacios Resonantes groups the performance into three diptychs and a triptych before the setup pair and programme. CEINA uses four performance diptychs and a poster pair. Mirabilia closes a sequence of three diptychs with one wide photograph.
+- Tráctaro presents the initiation diptych as a single archival image. CEINA follows three landscape diptychs with a full-width collective gesture. NAVE retains a wide opening that establishes the room before two portrait triptychs.
+- Guanaqueros groups Process into a diptych and triptych. Encounter closes with two portrait diptychs.
 
 ## WEB_007 · Gesture 02.23 / Openings
 
 The approved openings place the title above a wide photograph for FUNA, Kraken and Tráctaro. NaDan opens with its title and text. The work narrative and chronology sit side by side on wider screens and stack at 850 CSS px and below. About / Contact pairs the portrait with the practice text and archive.
 
-The eight photographic records each have their own route, retain the visual context of their parent work and use the shared photograph viewer. FUNA has Udine, Kraken has NAVE, Espacios Resonantes, CEINA and Mirabilia, and Tráctaro has Project initiation, CEINA and NAVE.
+Gesture 02.23 established eight photographic records, each with its own route, the visual context of its parent work and the shared photograph viewer. FUNA has Udine, Kraken has NAVE, Espacios Resonantes, CEINA and Mirabilia, and Tráctaro has Project initiation, CEINA and NAVE.
 
 Final review confirmed that all 70 embedded photographic references match the source byte for byte. All 70 route and viewport combinations passed in WebKit, covering 14 routes at 320, 375, 700, 850 and 1440 CSS px.
 
@@ -59,11 +84,11 @@ The photographs open in a fitted modal with a scrollable 1:1 view. Escape closes
 A website closer to manipulating an archive than browsing a promotional portfolio. Names of works form the index. Space is an interval; movement is a gesture. No hero statement, card grid or compulsory thumbnail system. Preserve the existing prototype before changing its vocabulary.
 
 ## Surfaces
-- Index: near-empty, typographic, with direct entrances to FUNA, Kraken, Tráctaro and Nadan. About / Contact remains in the header.
+- Index: near-empty, typographic, with direct entrances to FUNA, Kraken, Tráctaro and NaDaN. About / Contact remains in the header.
 - FUNA: temporal, organized around listening and distinct states of the practice.
 - Kraken: chronology with separate documentary compositions for technical residency and site-specific performance.
 - Tráctaro: displaced, fragmented, asymmetrical.
-- Nadan uses the shared work surface for fieldwork in Guanaqueros and its later installation in Langenburg.
+- NaDaN uses the shared work surface for fieldwork in Guanaqueros and its later installation in Langenburg.
 - About: biography, historical archive, links to the works and public contact.
 
 The prototype uses system sans-serif, strong negative space, slight hover displacement, press resistance and brief transitions. Preserve minimal common navigation, provenance, accessibility, and typographic relationships.
