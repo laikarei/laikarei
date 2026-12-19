@@ -72,7 +72,39 @@ body[data-work=index] .main{padding-top:clamp(25px,4vw,64px)}
 #index .index-single .cover-photo.unavailable{display:grid;place-items:center;aspect-ratio:16/9}
 #index .index-single .cover-photo.unavailable img{display:none}
 #index .index-foot{margin-top:36px}
-@media(max-width:700px){body[data-work=index] .global{padding:20px;gap:12px}body[data-work=index] .main{padding-top:20px}#index .index-field{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:32px}#index .index-list a span{font-size:clamp(52px,12vw,85px)}#index .index-single{max-width:65%;min-height:0;align-self:flex-end}#index .index-foot{margin-top:40px;flex-wrap:wrap}}
+@media (max-width: 700px) {
+    body[data-work=index] .global{padding:20px;gap:12px}
+    body[data-work=index] .main{padding-top:20px}
+    #index .index-field {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 32px;
+        min-height: 0;
+        max-width: 420px;
+        margin-inline: auto;
+    }
+    #index .index-list a span{font-size:clamp(52px,12vw,85px)}
+    #index .index-list {
+        width: 100%;
+    }
+    #index .index-single {
+        order: -1;
+        max-width: none;
+        min-height: 0;
+        align-self: stretch;
+    }
+    #index .index-single .cover-photo,
+    #index .index-single .cover-photo.unavailable {
+        /* Reserve the height of the tallest preview so focus changes do not move the list. */
+        aspect-ratio: 2047 / 1387;
+    }
+    #index .index-single .cover-photo img {
+        object-fit: contain;
+        object-position: center top;
+    }
+    #index .index-foot{margin-top:40px;flex-wrap:wrap}
+}
 
 /* Tráctaro only: text-led opening until a performance photograph is approved. */
 #tractaro .tractaro-opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,6vw,88px);align-items:start;margin-bottom:clamp(55px,7vw,95px)}

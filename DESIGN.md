@@ -16,7 +16,13 @@ The CEINA Programme places the two posters side by side where space permits. NaD
 
 Guanaqueros now opens Process with `root_1.webp` and closes Encounter with the supplied JPEG. The nine photographs use the existing row layouts and retain their original proportions.
 
-The four contextual index photographs share a fixed 16:9 frame with an individual crop for each project. Pointer hover and keyboard focus still select the image. The mobile index retains a vertical list and a right-aligned preview.
+The four contextual index photographs share a fixed 16:9 frame on desktop, with an individual crop for each project. Pointer hover and keyboard focus still select the image.
+
+## WEB_004 · Mobile Main
+
+Status: approved. This version is the frozen design baseline for the editorial and documentary audit.
+
+At 700 CSS px and below, the photograph precedes the project list. They share the edges of a centred module. The preview shows each original image in full and reserves the height of the tallest image so changing projects keeps the list in place.
 
 ## WEB · Gallery refinement
 

@@ -151,6 +151,12 @@ The web development session closed on 2026-12-16. The current local version on `
 - Restored focus to the corresponding documentation link on return from a record, preserving the anchor scroll position. Adjusted the desktop title of Espacios Resonantes to fit its sidebar without changing the gallery.
 - Passed 188 WebKit checks at 320, 390, 768 and 1440 CSS px, including both return links in each of the nine records and the Espacios Resonantes title bounds.
 
+## WEB_004 · Mobile Main
+
+- Mobile Main approved. The design is frozen for the WEB_005 / WEB_006 editorial and documentary audit.
+- At 700 CSS px and below, the index places the full contextual image above the project list. Both share the same side edges within a centred module. The original photograph proportions and existing navigation behavior are preserved.
+- Passed 98 WebKit checks at 320, 390, 444 and 768 CSS px. Captured the 390 px index for review. The 768 px index capture matched the prior baseline byte for byte. The prototype change is confined to the existing mobile index stylesheet.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
