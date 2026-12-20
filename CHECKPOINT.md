@@ -198,6 +198,39 @@ The web development session closed on 2026-12-16. The current local version on `
 - The editorial refinements to the index and four projects are approved for consolidation on `gestural-01`. This includes the final link destinations, revised copy and technical diagram, chronology labels, and shared divider and spacing rules.
 - The consolidation preserves the approved layout and uses the targeted WebKit checks recorded above. It adds no design changes.
 
+## R22 · NaDaN / Audiovisual studies
+
+- Added the 2023–2024 Audiovisual studies entry between Guanaqueros and Into the Wild. Sound and moving-image excerpts are pending. The published entry contains only its date, title and description.
+- Verified the chronology order and the existing grid and separators in WebKit at 320 and 1440 CSS px.
+
+## R23 · NaDaN / Media integration
+
+- Added the selected 60-second study to Audiovisual studies using native controls, a poster from 0:25 and `preload="none"`. The 720 × 1280 H.264 MP4 retains the uncropped 9:16 frame and the original AAC audio bit for bit. Faststart is enabled. The MP4 is 18,673,735 bytes and the source master remains outside Git.
+- Moved the player to the independent `#nadan-audiovisual-studies` record. The chronology entry opens it via View documentation. Both return links restore focus to that link, and playback pauses when the record is left.
+- Verified full decoding with FFmpeg. Checked the direct route, chronology link, history, return focus, playback and player bounds at 320 and 1440 CSS px in Brave, using a local server with byte-range support.
+
+## R24 · NaDaN / Audiovisual studies
+
+- Reused the Espacios Resonantes record template for the NaDaN sidebar and updated the composition text to describe the Guanaqueros recordings, the vibrations of the wood and the use of voice and electronic processing. The record navigation opens Guanaqueros and uses the existing exhibition documentation link for Into the Wild. The 9:16 player retains its original layout and source.
+- Checked the sidebar, navigation and playback in Brave at 320, 768, 851 and 1440 CSS px.
+- Renamed the entry and record to Audiovisual composition and applied the supplied description to both. The longer heading uses the desktop type scale of Espacios Resonantes. Verified the heading, navigation and playback at 320, 768, 851 and 1440 CSS px.
+
+## R25 · External audiovisual hosting
+
+- Cloudflare R2 is active. The Standard bucket `laikarei-media` serves the NaDaN study export through `media.laikarei.com`. Keep audiovisual masters and MP4 derivatives outside Git. The existing YouTube records retain their hosting.
+- Object key `nadan/NaDaN-R25-web.mp4`, uploaded directly from the verified Downloads copy with `Content-Type: video/mp4`. Size 258,623,455 bytes. SHA-256 `ed1e06a185952d40ca66ce47e26275dde0c8897f132de7b2a3633ad49c2a2daa`. The MP4 has Faststart, H.264 at 1080 × 1920 and the unmodified AAC audio track.
+- The HTML5 source and fallback link use the same HTTPS object. The existing poster, controls, 9:16 layout and `preload="none"` remain in place. Brave playback from the production URL passed in the local prototype at 320 CSS px (mobile emulation) and 1440 CSS px (desktop), including seeking to 2:00 and browser-observed HTTP 206 responses.
+- HTTPS certificate validation passed. HEAD returned HTTP 200, `Content-Type: video/mp4`, `Content-Length: 258623455` and `Accept-Ranges: bytes`. A GET with `Range: bytes=0-65535` returned HTTP 206 and `Content-Range: bytes 0-65535/258623455`. The returned bytes matched the local export.
+- The apex now uses Cloudflare nameservers. The live homepage, Bio, FUNA, Contact and the public stylesheet all returned HTTP 200 over HTTPS. This verification touched only the checkpoint.
+
+## NaDaN · Two audiovisual studies
+
+- Restored the original 60-second study alongside the 177.767-second R25 export. The two independent 9:16 HTML5 players sit side by side above 850 CSS px and stack at 850 CSS px and below. Each retains native controls, inline playback, `preload="none"` and voluntary playback. Both pause on leaving the record.
+- The first study uses its own poster from 0:25. The R25 player uses a new poster from 0:15 of that video. R25 streams from R2. The original study plays from the Git-ignored local MP4, pending upload to R2 for production.
+- Verified playback, seeking, both posters and the layout in Brave at 320, 768, 1024 and 1440 CSS px. Both media sources returned HTTP 206 in the test.
+- Increased the desktop player width to a 340 px maximum while retaining the existing gutter, 9:16 ratio and mobile stack. Starting either player pauses the other without resetting its position. Verified playback and resumption in both directions in Brave at 320, 850, 851 and 1440 CSS px.
+- Approved for local consolidation on `gestural-01`. The commit scope is the NaDaN record, R2 integration, both JPEG posters and the media ignore rules. Both MP4 files remain outside Git. The original 60-second study still needs its own R2 object before publication.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
