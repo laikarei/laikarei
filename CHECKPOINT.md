@@ -280,6 +280,12 @@ The web development session closed on 2026-12-16. The current local version on `
 - Verified the press download and return focus at six widths between 320 and 1440 CSS px, and checked all fragments and unchanged media sources.
 - The artist approved the final editorial pass with the supplied Kraken and Tráctaro sentences. Rechecked both passages in the root candidate. GitHub Pages was confirmed as `main` / root with HTTPS and `laikarei.com` as its custom domain. The approved release is designated `v1.0`, with `rollback-pre-v1.0` retained at `7b97348`.
 
+## v1.0.1 · FUNA album access
+
+- The v1.0 iframe used the H-4 edition (`1136975`). The official embed for the artist’s edition (`1220058196`) also returned a Bandcamp Client Challenge in automated Brave testing. The red-cross failure reported in Brave and Safari could not be isolated.
+- The artist approved removing the embed and its reserved space. The original cover and “Listen on Bandcamp ↗” beneath the album description both open the artist’s album page. The H-4 attribution and HIDE031 reference remain in place. Verified the cover, link targets, accessible names, keyboard focus and layout at 320, 390, 768 and 1440 px.
+- Release tag `v1.0.1` identifies the Bandcamp hotfix on the GitHub Pages `main` / root source. `v1.0` retains the previous release, and `rollback-pre-v1.0` remains at `7b97348`.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
