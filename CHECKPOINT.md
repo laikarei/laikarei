@@ -286,6 +286,12 @@ The web development session closed on 2026-12-16. The current local version on `
 - The artist approved removing the embed and its reserved space. The original cover and “Listen on Bandcamp ↗” beneath the album description both open the artist’s album page. The H-4 attribution and HIDE031 reference remain in place. Verified the cover, link targets, accessible names, keyboard focus and layout at 320, 390, 768 and 1440 px.
 - Release tag `v1.0.1` identifies the Bandcamp hotfix on the GitHub Pages `main` / root source. `v1.0` retains the previous release, and `rollback-pre-v1.0` remains at `7b97348`.
 
+## v1.0.2 · Touch navigation and heading focus
+
+- View titles still receive focus on navigation. A shared focus rule suppresses their outline after pointer input and on an initial visit from a touch device, even if the browser marks the heading as `:focus-visible`. Keyboard navigation gives the focused title a visible outline. Interactive controls keep their existing focus styles.
+- Verified navigation, return focus and scroll, browser history and photo-viewer focus across all 18 views at 320, 390, 768 and 1440 px in local browser tests. The Instagram in-app browser on iOS remains to be verified on device.
+- Release tag `v1.0.2` identifies this focus hotfix on the GitHub Pages `main` / root source. `v1.0.1` and `rollback-pre-v1.0` remain available.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
