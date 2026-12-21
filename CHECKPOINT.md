@@ -262,6 +262,24 @@ The web development session closed on 2026-12-16. The current local version on `
 - Prepublication gates: get final approval, confirm the active Pages source settings and confirm Bandcamp playback in a regular browser. If the eventual release fails its public smoke test, revert the release change on the publishing branch and check the restored HTTPS routes against the rollback reference.
 - Second iteration: the definitive Into the Wild video installation, outstanding photographer attributions and responsive image derivatives. Keep the approved publication authorization and existing credits in CURATORIAL.md.
 
+## v1.0 · Published baseline
+
+- GitHub Pages published `0ea297468e33fc3675bf52e6a99a7150df99f834` from `main` / root by fast-forward, with HTTPS enforced and `laikarei.com` as its custom domain. Deployment run 50708574683 succeeded. Verified the public homepage, historical pages, prototype redirect and stylesheet against the published commit. The 86 referenced graphics matched their Git bytes. Both MP4 URLs returned HTTP 206 with the expected content type and bytes.
+- The final approval of this baseline included the DNS check, Pages source and manual Bandcamp playback. The local rollback tag `rollback-pre-v1.0` remains at `7b97348`. Neither the domain settings nor the R2 configuration changed.
+
+## v1.0 · Final local review
+
+- Set the four project subtitles directly below their titles at the existing secondary scale, reusing approved disciplinary terms and retaining the existing place and credit references. Guanaqueros now shares the NaDaN record navigation, with distinct links to Process and Encounter. Its gallery and viewer markup remain unchanged.
+- Added Press photos between Archive and Contact. The available original was `IMG_0863.JPG` at 4000 × 3000, copied byte for byte. The original is available as an individual download and the biographical portrait remains in place.
+- Verified the three refinements, focus and the original-byte download from the local root at six widths between 320 and 1440 CSS px. The two audiovisual players, first versioned MP4, Cloudflare R2 source and `CNAME` remain in place. The local revision awaits approval.
+
+## v1.0 · Final editorial pass
+
+- Reviewed the visible text of all 17 existing views. Applied only local edits that preserve meaning, dates and attributions. Retained the existing FUNA and NaDaN project narratives. The NaDaN record now displays Audiovisual studies across its entry, title and navigation, with the original fragment and both video sources.
+- Contact links to the new Press photos record and to the FUNA Bandcamp release. Press photos retains the original download and returns focus to its Contact link. Its addition brings the local candidate to 18 views.
+- Verified the press download and return focus at six widths between 320 and 1440 CSS px, and checked all fragments and unchanged media sources.
+- The artist approved the final editorial pass with the supplied Kraken and Tráctaro sentences. Rechecked both passages in the root candidate. GitHub Pages was confirmed as `main` / root with HTTPS and `laikarei.com` as its custom domain. The approved release is designated `v1.0`, with `rollback-pre-v1.0` retained at `7b97348`.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
