@@ -2,6 +2,8 @@
 
 Public site copy remains English. This is a working factual map, not a final press kit. Recheck credits and archival materials before publication. The index lists FUNA, Kraken, Tráctaro and NaDaN.
 
+The artist confirmed authorization to publish all material in the current website selection, including both sides of the Udine Collective Production Session invitation. Existing attributions are retained. The confirmation does not supply missing photographer names.
+
 WEB_005 draws its additional dates, roles and references from the artist-supplied Gesture 01.3 / Works & Archive. The linked documentation was carried over from that reference without a new source review.
 
 WEB_007 carries over the approved public copy from Gesture 02.23, including the openings, the spelling NaDan and the eight independent photographic records. Existing attribution and publication reviews remain open.
@@ -20,10 +22,12 @@ Three temporal states:
 
 Gesture 02.23 places the Udine documentation in its own record. The photograph that opens FUNA remains separate from the record, which includes one additional live-performance photograph supplied in the approved reference.
 
+Udine concert photographs in the Live performance gallery are credited to Tommaso Gallina. The credit applies only to that gallery.
+
 ## Kraken
 2018–2025, Colectivo CKA, Santiago / Cuneo. Laika Rei contributed to conceptual development, sonic device design and live sound performance. The work explores physical repetition, amplification and real-time processing.
 
-Gesture 02.9 incorporates the work introduction, the sound design description and adapted diagram from the 2025 dossier (pp. 10–11), and the dossier’s production credits (p. 4). Two additional images from pp. 15–16 remain private editorial material. Their venue, date, photographer and permission to publish are pending.
+Gesture 02.9 incorporates the work introduction, the sound design description and adapted diagram from the 2025 dossier (pp. 10–11), and the dossier’s production credits (p. 4). Two additional images from pp. 15–16 remain private editorial material. Their venue, date and photographer are pending. These two images are outside the current public selection.
 
 Gesture 02.23 gives NAVE, Espacios Resonantes, CEINA and Mirabilia separate records and places one Espacios Resonantes photograph in the work opening.
 
@@ -62,10 +66,10 @@ Gesture 02.23 includes the supplied cropped monochrome portrait of Laika Rei.
 ## Materials pending integration
 
 - FUNA recorded work. Select a track from the released EP through comparative listening.
-- FUNA Udine documentation. Confirm photographic credits for the Performance and Session series. Obtain publication authorization for both sides of the private Collective Production Session invitation. Both sides are included in the local prototype for review.
+- FUNA Udine documentation. Confirm photographic credits for the Collective Production Session photographs. The concert credit and authorization for both sides of the session invitation are recorded above.
 - FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
-- Kraken. Confirm photographic credits and publication permissions for NAVE, Espacios Resonantes, CEINA, Mirabilia and the two dossier images. The Espacios Resonantes programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. The 2025 dossier supplies production credits, which remain subject to editorial review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
-- NaDaN and About. Confirm attribution and publication permissions for the nine photographs in the Guanaqueros record, the shared index and opening cover, and the cropped About portrait.
+- Kraken. Confirm photographic credits for NAVE, Espacios Resonantes, CEINA and Mirabilia. The Espacios Resonantes programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. The 2025 dossier supplies production credits, which remain subject to editorial review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
+- NaDaN and About. Confirm attribution for the nine photographs in the Guanaqueros record, the shared index and opening cover, and the cropped About portrait.
 - Kraken video references. Confirm the editorial status of the NAVE residency video and the CEINA full performance link supplied in Gesture 02.9. [NAVE video](https://youtu.be/yDiQVdObsYo) · [CEINA video](https://www.youtube.com/watch?v=WEg6PlF1Am8)
-- Kraken programme documents. Verify attribution and publication permissions for both CEINA posters and the 2022 Espacios Resonantes festival poster.
-- Tráctaro. Confirm attribution and publication permissions for the CEINA and NAVE photographs and verify the underlying archival photographs and permissions for the labelled Project initiation reconstruction. Full credits await review.
+- Kraken programme documents. Verify attribution for both CEINA posters and the 2022 Espacios Resonantes festival poster.
+- Tráctaro. Confirm attribution for the CEINA and NAVE photographs and verify the underlying archival photographs for the labelled Project initiation reconstruction. Full credits await review.

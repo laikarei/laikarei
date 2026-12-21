@@ -1,26 +1,667 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laika Rei</title>
-    <!-- ruta al CSS según tu estructura: css/styles.css -->
-    <link rel="stylesheet" href="css/styles.css">
-</head>
-<body class="index-page">
 
-    <header>
-        <div class="logo">
-            <span>Laika</span><br>
-            <span>Rei</span>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Laika Rei — Sound Art &amp; Composition</title>
+<meta name="description" content="Laika Rei is a sound artist and composer based in southern Italy, working across electronic music, performance and installation.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Laika Rei — Sound Art &amp; Composition">
+<meta property="og:description" content="Laika Rei is a sound artist and composer based in southern Italy, working across electronic music, performance and installation.">
+<meta property="og:url" content="https://laikarei.com/">
+<meta property="og:image" content="https://laikarei.com/assets/bio_laika.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1204">
+<meta property="og:image:height" content="871">
+<meta property="og:image:alt" content="Monochrome photograph of Laika Rei holding a small bell.">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{font:14px Arial,Helvetica,sans-serif;--paper:#f0efe9;--ink:#20201c;--muted:#6b6b61;--rule:#c5c3b9;--bg:var(--paper);--fg:var(--ink);--soft:var(--muted);--line:var(--rule)}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{margin:0;background:var(--bg);color:var(--fg)}body[data-work=funa]{--bg:#161715;--fg:#e5e3d7;--soft:#aaa99e;--line:#464640}a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid currentColor;outline-offset:4px}[hidden]{display:none!important}.layout{display:grid;grid-template-columns:clamp(195px,23vw,300px) minmax(0,1fr);min-height:100vh}.rail{position:sticky;top:0;height:100dvh;padding:32px clamp(20px,3vw,48px);display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--rule);background:var(--paper);color:var(--ink)}.mark{font-size:29px;letter-spacing:-.08em;text-decoration:none}.rail .label{font-size:10px;color:var(--muted);margin:10px 0}.works-nav{display:grid;gap:12px}.works-nav a{display:flex;align-items:baseline;justify-content:space-between;gap:12px;text-decoration:none;font-size:clamp(24px,3.2vw,43px);letter-spacing:-.075em;line-height:1}.works-nav small{font-size:10px;letter-spacing:0;color:var(--muted)}.works-nav a[aria-current=page]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}.works-nav a:hover,.rail a:hover{text-decoration:underline}.rail-footer{display:grid;gap:13px;font-size:12px}.rail-footer p{font-size:10px;color:var(--muted);margin:0}.main{min-width:0;padding:clamp(25px,4vw,70px) clamp(22px,5vw,86px) 65px;max-width:1700px}.view{max-width:1250px;margin:auto}.eyebrow,.note,.small,.sub{font-size:11px;line-height:1.55;color:var(--soft)}h1,h2,p{margin:0}h1{font-weight:400;font-size:clamp(64px,12vw,150px);line-height:.83;letter-spacing:-.09em;margin:28px 0 30px}h2{font-weight:400;letter-spacing:-.06em;line-height:1.04;font-size:clamp(25px,4vw,48px)}p{line-height:1.6}.lead{font-size:clamp(16px,2.1vw,23px);line-height:1.35;letter-spacing:-.025em}.copy{max-width:58ch;font-size:15px;line-height:1.6}.copy p+p{margin-top:9px}.work-head{padding-bottom:32px}.local{display:flex;flex-wrap:wrap;gap:10px 28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:12px 0;margin-bottom:clamp(32px,5vw,78px);font-size:12px}.local a{text-decoration:none}.local a:hover{text-decoration:underline}.local span{color:var(--soft)}.listen,.section-head{display:grid;grid-template-columns:minmax(115px,1fr) minmax(0,2.5fr);gap:22px;border-top:1px solid var(--line);padding-top:18px;margin:0 0 30px}.listen{margin-bottom:clamp(65px,10vw,145px)}.listen h2,.section-head h2{margin-bottom:14px}.listen p,.section-head p,.opening p{max-width:60ch;font-size:14px;margin:8px 0}.listen a,.opening a,.section-head a{font-size:12px}.section-head{margin-top:clamp(55px,9vw,125px);scroll-margin-top:24px}.opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:24px;align-items:start;scroll-margin-top:24px}.opening-text h2{margin:12px 0 15px}.opening .photo{margin:0}.editorial{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;gap:clamp(28px,5vw,78px) clamp(10px,2vw,28px);margin:clamp(28px,5vw,75px) 0}.photo{margin:0;min-width:0;align-self:start}.photo-open{display:block;width:100%;padding:0;text-align:left;cursor:zoom-in}.photo img{display:block;width:100%;height:auto}.wide{grid-column:1/-1}.half.left{grid-column:1/7}.half.right{grid-column:8/-1;margin-top:clamp(0px,3vw,40px)}.medium.left{grid-column:1/9}.medium.right{grid-column:5/-1}.secondary{border-top:1px solid var(--line);margin:28px 0}.secondary details{border-bottom:1px solid var(--line)}summary{list-style:none;padding:17px 0;cursor:pointer;font-size:15px;display:flex;justify-content:space-between;gap:10px}summary::-webkit-details-marker{display:none}summary::after{content:'+';color:var(--soft)}details[open]>summary::after{content:'−'}summary span{margin-left:auto;font-size:11px;color:var(--soft)}.funa-sequence{max-width:850px;margin:32px 0 0!important}.funa-sequence>.small{margin-bottom:12px}.entry{display:grid;grid-template-columns:105px minmax(0,1fr);gap:20px;border-top:1px solid var(--line);padding:16px 0 24px}.entry h2{font-size:24px;margin-bottom:9px}.entry p{font-size:14px;max-width:65ch;margin:5px 0}.entry a{font-size:12px}.home-head{padding:10vh 0 5vh}.home-head h1{font-size:clamp(68px,11vw,148px)}.home-works{display:grid;grid-template-columns:1fr 1fr;gap:42px 25px;margin-top:25px}.home-feature,.home-text{text-decoration:none;min-width:0}.home-feature img{width:100%;height:auto;display:block}.home-feature.offset{margin-top:70px}.home-feature div{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-top:12px}.home-feature span,.home-text span{font-size:11px;color:var(--soft)}.home-text{border-top:1px solid var(--line);padding-top:15px}.home-text h2{margin-bottom:8px}.sub{margin:0 0 24px}.about-intro p{margin-bottom:10px}.end-nav{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;margin-top:70px;padding-top:20px;font-size:12px}.end-nav a{text-decoration:none}.end-nav a:hover{text-decoration:underline}dialog{border:0;padding:0;background:#161715;color:#e5e3d7;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:#161715}.viewer-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 20px;font-size:12px}.viewer-top button{padding:7px 10px;border:1px solid #67675c}.viewer-stage{flex:1;min-height:0;overflow:auto;display:grid;place-items:center;padding:12px}.viewer-image{max-width:100%;max-height:100%;object-fit:contain;display:block;min-width:0;min-height:0}.natural .viewer-stage{display:block}.natural .viewer-image{max-width:none;max-height:none;width:auto;height:auto;margin:auto}.viewing{overflow:hidden}@media(max-width:850px){.layout{grid-template-columns:minmax(0,1fr)}.rail{height:auto;z-index:5;display:grid;grid-template-columns:1fr auto;gap:8px 12px;padding:12px 20px;border-right:0;border-bottom:1px solid var(--rule)}.rail .label,.rail-footer p,.works-nav small{display:none}.mark{font-size:23px}.works-nav{grid-row:2;grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.works-nav a{font-size:22px}.rail-footer{display:block;align-self:center;grid-column:2;grid-row:1}.main{padding-top:30px}html{scroll-padding-top:106px}.section-head,.opening{scroll-margin-top:10px}.home-head{padding-top:5vh}}@media(max-width:520px){.home-works{grid-template-columns:1fr;gap:30px}.home-feature.offset{margin-top:0}.opening,.listen,.section-head,.entry{grid-template-columns:1fr;gap:10px}.editorial{display:block}.editorial .photo{margin:0 0 27px}.photo.half.right{margin-left:12%}.photo.half.left{margin-right:12%}.photo.medium.right{margin-left:7%}.photo.medium.left{margin-right:7%}.work-head{padding-bottom:23px}.local{gap:10px 18px}.viewer-top{padding:8px;font-size:11px}.viewer-top button{padding:6px}.home-head h1{font-size:68px}h1{font-size:clamp(58px,15vw,80px)}.works-nav a{font-size:clamp(17px,5vw,22px)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* Gesture 02.2 / Essential: artwork first, optional documentation. */
+.layout{display:block;min-height:100vh}.global{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:24px clamp(20px,5vw,76px);max-width:1800px;margin:auto}.global .mark{font-size:clamp(23px,2.4vw,32px);letter-spacing:-.065em}.global nav{display:flex;gap:24px;font-size:13px}.global nav a{text-decoration:none}.global nav a:hover,.global nav a[aria-current]{text-decoration:underline}.main{max-width:1800px;margin:auto;padding:clamp(25px,4vw,64px) clamp(20px,5vw,76px) 55px}.view{max-width:1450px}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.index-field{min-height:65vh;display:grid;grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(25px,7vw,125px);align-items:center}.index-list{display:grid;gap:9px}.index-list a{display:flex;align-items:baseline;justify-content:space-between;gap:10px;text-decoration:none;min-width:0}.index-list a span{font-size:clamp(48px,8.2vw,126px);line-height:.96;letter-spacing:-.085em}.index-list a small{font-size:12px;color:var(--soft)}.index-list a:hover span,.index-list a:focus-visible span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}.index-preview{margin:0;max-width:470px;align-self:center;justify-self:end;width:100%;min-height:200px;display:grid;align-content:center}.index-preview img{max-width:100%;width:100%;height:auto;max-height:42vh;object-fit:contain;object-position:left center}.index-foot{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--soft);margin-top:36px}.work-head{padding:0}.work-head h1{font-size:clamp(48px,6.6vw,96px);letter-spacing:-.075em;margin:16px 0 20px;line-height:.96}.work-head .lead{font-size:15px}.work-head .copy{font-size:15px}.kraken-opening,.funa-opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(25px,4.5vw,70px);align-items:start;min-height:min(65vh,680px);margin-bottom:clamp(40px,7vw,100px)}.kraken-opening>.work-head{grid-column:1;grid-row:1}.kraken-opening>.photo{grid-column:2;grid-row:1/3;align-self:start}.kraken-opening>.opening-links{grid-column:1;grid-row:2;align-self:start}.funa-opening{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,3vw,48px);align-content:start}.funa-opening>.work-head{grid-column:1/-1}.funa-opening>.listen{grid-column:1;grid-row:2;display:block;margin:0;padding:16px 0 0}.funa-opening>.listen h2{font-size:28px;margin:12px 0}.funa-opening>.photo{grid-column:2;grid-row:2/4}.funa-opening>.opening-links{grid-column:1;grid-row:3}.opening-links{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;align-self:start}.archive-label{font-size:24px;letter-spacing:-.04em;margin-bottom:20px}.archive-disclosure{border-top:1px solid var(--line);scroll-margin-top:15px}.archive-disclosure:last-of-type{border-bottom:1px solid var(--line)}.archive-disclosure>summary{align-items:baseline;min-height:59px;font-size:clamp(18px,2vw,27px);gap:12px;letter-spacing:-.035em}.archive-disclosure>summary small{font-size:11px;color:var(--soft);letter-spacing:0;margin-left:auto}.archive-disclosure>summary span{font-size:inherit;color:inherit;margin:0}.archive-disclosure>summary::after{font-size:20px;min-width:20px;text-align:right}.archive-disclosure .section-head,.archive-disclosure .opening{margin:24px 0 30px}.archive-disclosure .opening{display:block;max-width:75ch}.archive-disclosure .opening h2{font-size:27px}.archive-disclosure .editorial{max-width:1100px;margin-left:auto;margin-right:auto}.return{margin-top:65px;font-size:13px;border-top:1px solid var(--line);padding-top:18px}.return a{text-decoration:none}.return a:hover{text-decoration:underline}.view:not(#index)>.work-head{margin-bottom:30px}.global a:focus-visible,.index-list a:focus-visible{outline-offset:6px}html{scroll-padding-top:18px}.global a,.opening-links a,.return a{display:inline-block;min-height:24px}
+@media(max-width:700px){.global{padding:20px;gap:12px}.global nav{gap:15px;font-size:12px}.main{padding-top:20px}.index-field{grid-template-columns:1fr;min-height:0;gap:32px}.index-list a span{font-size:clamp(52px,12vw,85px)}.index-preview{max-width:65%;justify-self:end;min-height:0}.index-preview img{max-height:25vh}.index-foot{margin-top:40px;flex-wrap:wrap}.kraken-opening,.funa-opening{display:flex;flex-direction:column;min-height:0;gap:22px;margin-bottom:60px}.kraken-opening>.photo,.funa-opening>.photo{width:100%}.funa-opening>.listen{width:100%}.kraken-opening>.opening-links,.funa-opening>.opening-links{order:4}.archive-disclosure>summary{font-size:19px}.archive-disclosure>summary small{font-size:10px}.work-head h1{font-size:clamp(54px,13vw,78px)}}
+
+/* Gesture 02.3 / Register */
+.global{display:grid;grid-template-columns:1fr auto;align-items:center;padding-top:22px;padding-bottom:18px;border-bottom:1px solid var(--line)}.global .work-register{grid-column:1/-1;display:flex;gap:clamp(16px,4vw,55px);flex-wrap:wrap;font-size:13px;padding-top:8px}.work-register a{min-height:24px}.work-register a[aria-current=page]{text-decoration:underline;text-underline-offset:5px}body[data-work=index] .work-register{display:none}.main{padding-top:clamp(28px,4vw,60px)}.index-field{min-height:0;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start;gap:clamp(25px,7vw,100px)}.index-list{gap:0;align-content:start}.index-list a{padding:18px 0;border-bottom:1px solid var(--line)}.index-list a:first-child{border-top:1px solid var(--line)}.index-list a span{font-size:clamp(45px,6.2vw,90px);line-height:1}.index-documents{display:grid;gap:30px;max-width:510px;align-content:start;min-height:0}.index-document{margin:0}.index-document:nth-child(2){width:76%;justify-self:end}.index-document img{max-height:none;display:block;width:100%;height:auto}.index-foot{margin-top:42px}.kraken-opening,.funa-opening{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);min-height:0;margin-bottom:clamp(55px,7vw,95px);align-items:start}.kraken-opening>.work-head,.funa-opening>.work-head{grid-column:1/-1;grid-row:auto;display:flex;flex-direction:column;gap:2px}.work-head h1{font-size:clamp(46px,6vw,84px);margin:8px 0 0}.kraken-opening>.photo,.funa-opening>.photo{grid-column:1;grid-row:2;align-self:start}.work-side{grid-column:2;grid-row:2;min-width:0;display:grid;gap:22px}.work-side .copy{font-size:clamp(14px,1.3vw,17px)}.work-side .listen{display:block;margin:0;padding:16px 0 0}.work-side .listen h2{font-size:28px}.work-side .lead{font-size:15px}.opening-links{gap:12px 20px;font-size:12px}.sound-study{display:grid;grid-template-columns:minmax(125px,1fr) minmax(0,2.1fr);gap:24px;border-top:1px solid var(--line);padding-top:20px;margin-bottom:clamp(48px,7vw,95px)}.sound-study h2{font-size:clamp(28px,4vw,48px);margin-top:12px}.sound-body>p{max-width:70ch}.signal{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;margin:25px 0 15px}.signal>div{border-top:1px solid var(--line);padding:12px 0;display:grid;gap:10px}.signal span,.signal small{font-size:11px;color:var(--soft)}.signal strong{font-size:clamp(16px,2vw,24px);font-weight:400;line-height:1.2;letter-spacing:-.03em}.signal .signal-output{grid-column:1/-1;display:flex;gap:16px;align-items:center;border-bottom:1px solid var(--line);font-size:18px}.register-archive .funa-sequence{max-width:none;margin:0!important}.register-archive .entry{grid-template-columns:minmax(90px,1fr) minmax(0,4fr);gap:20px;padding:22px 0}.register-archive .entry h2{font-size:clamp(21px,2.3vw,32px);letter-spacing:-.05em}.event-archive{margin-top:18px;border-bottom:0!important}.event-archive>summary{font-size:14px;min-height:44px}.event-archive .editorial{gap:25px 18px}.event-archive .section-head,.event-archive .opening{margin:15px 0 20px}.credit-list{display:grid;grid-template-columns:minmax(110px,1fr) 2fr;gap:10px 24px;font-size:14px;line-height:1.45;margin:20px 0}.credit-list dd{margin:0}.credit-list dt{color:var(--soft)}.work-head h1:focus:not(:focus-visible){outline:none}.register-archive>details{margin-top:8px}.register-archive>details:last-child{padding-bottom:16px}.register-archive .entry a{overflow-wrap:anywhere}
+@media(max-width:700px){.global{padding:18px 20px;gap:10px}.global .work-register{gap:12px 20px;line-height:1.5}.index-field{grid-template-columns:1fr;gap:28px}.index-list a{padding:12px 0}.index-list a span{font-size:clamp(47px,12vw,76px)}.index-documents{max-width:none;min-height:0;grid-template-columns:1fr 1fr;gap:12px}.index-document:nth-child(2){width:100%;align-self:end}.index-documents img{max-height:none}.kraken-opening,.funa-opening{grid-template-columns:1fr;gap:22px;margin-bottom:50px}.kraken-opening>.work-head,.funa-opening>.work-head,.kraken-opening>.photo,.funa-opening>.photo,.work-side{grid-column:1;grid-row:auto}.sound-study{grid-template-columns:1fr;gap:14px}.register-archive .entry{grid-template-columns:1fr;gap:8px}.credit-list{grid-template-columns:1fr;gap:5px}.credit-list dd{margin-bottom:10px}.signal{gap:10px 15px}.index-foot{margin-top:24px}}
+
+/* 02.4: photographic index only */
+.cover-register{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,7vw,100px);row-gap:clamp(28px,5vw,68px)}
+.cover-entry{display:flex;flex-direction:column;text-decoration:none;color:inherit;min-width:0;border-top:1px solid var(--line);padding-top:12px;gap:14px}
+.cover-label{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.cover-label h2{font-size:clamp(40px,5.3vw,76px);font-weight:400;line-height:1;letter-spacing:-.085em;margin:0}
+.cover-label span{font-size:12px;color:var(--soft)}
+.cover-entry figure{margin:0;min-width:0}
+.cover-photo{display:flex;align-items:center;justify-content:flex-start;aspect-ratio:3/2;min-width:0;overflow:hidden}
+.cover-photo img{width:100%;height:100%;object-fit:contain;object-position:left center;display:block}
+.cover-photo.unavailable{background:transparent;border:1px solid var(--line);justify-content:center}
+.cover-photo.unavailable img{display:none}
+.cover-fallback{font-size:12px;color:var(--soft)}
+.cover-entry:hover .cover-label h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.cover-entry:focus-visible{outline-offset:6px}
+@media(max-width:650px){.cover-register{grid-template-columns:1fr;gap:30px}.cover-entry{gap:10px}.cover-label h2{font-size:clamp(42px,12vw,70px)}.cover-photo{aspect-ratio:3/2}}
+
+/* 02.5: vertical register, photographic field */
+#index .index-documents{max-width:510px;gap:30px}
+#index .index-document{width:100%;margin:0;min-width:0}
+#index .index-document:nth-child(even){width:76%;justify-self:end}
+#index .index-document a{display:block;text-decoration:none}
+#index .cover-photo{aspect-ratio:auto;display:block;min-width:0;overflow:visible}
+#index .cover-photo img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+#index .cover-photo.unavailable{display:grid;place-items:center;aspect-ratio:3/2;border:1px solid var(--line)}
+#index .cover-photo.unavailable img{display:none}
+@media(max-width:700px){#index .index-documents{max-width:none;gap:20px 12px;align-items:start;grid-template-columns:repeat(2,minmax(0,1fr))}#index .index-document:nth-child(even){width:100%;align-self:start}}
+
+/* 02.6: restore Essential index composition; one photograph per state */
+body[data-work=index] .global{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:24px clamp(20px,5vw,76px);border-bottom:0}
+body[data-work=index] .global .work-register{display:none}
+body[data-work=index] .main{padding-top:clamp(25px,4vw,64px)}
+#index .index-field{min-height:65vh;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(25px,7vw,125px);align-items:center}
+#index .index-list{gap:9px;align-content:center;width:max-content;max-width:100%;justify-self:start}
+#index .index-list a{column-gap:clamp(16px,2.4vw,36px)}
+#index .index-list a small{flex-shrink:0}
+#index .index-list a{padding:0;border:0}
+#index .index-list a span{font-size:clamp(48px,8.2vw,126px);line-height:.96;letter-spacing:-.085em}
+#index .index-single{max-width:470px;width:100%;min-height:200px;display:grid;align-content:center;justify-self:end;align-self:center}
+#index .index-single .index-document{width:100%;margin:0;justify-self:stretch}
+#index .index-single .cover-photo {
+    display: block;
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+#index .index-single .cover-photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+    object-fit: cover;
+    object-position: var(--index-crop);
+}
+#index [data-cover-work="funa"] { --index-crop: 50% 40%; }
+#index [data-cover-work="kraken"] { --index-crop: 50% 65%; }
+#index [data-cover-work="tractaro"] { --index-crop: 50% 30%; }
+#index [data-cover-work="nadan"] { --index-crop: 50% 50%; }
+#index .index-single .cover-photo.unavailable{display:grid;place-items:center;aspect-ratio:16/9}
+#index .index-single .cover-photo.unavailable img{display:none}
+#index .index-foot{margin-top:36px;justify-content:flex-start;column-gap:20px;flex-wrap:wrap}
+#index .index-foot a{text-decoration:none}
+#index .index-foot a:hover,#index .index-foot a:focus-visible{text-decoration:underline}
+@media (max-width: 700px) {
+    body[data-work=index] .global{padding:20px;gap:12px}
+    body[data-work=index] .main{padding-top:20px}
+    #index .index-field {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 32px;
+        min-height: 0;
+        max-width: 420px;
+        margin-inline: auto;
+    }
+    #index .index-list a span{font-size:clamp(52px,12vw,85px)}
+    #index .index-list {
+        width: 100%;
+    }
+    #index .index-single {
+        order: -1;
+        max-width: none;
+        min-height: 0;
+        align-self: stretch;
+    }
+    #index .index-single .cover-photo,
+    #index .index-single .cover-photo.unavailable {
+        /* Reserve the height of the tallest preview so focus changes do not move the list. */
+        aspect-ratio: 2047 / 1387;
+    }
+    #index .index-single .cover-photo img {
+        object-fit: contain;
+        object-position: center top;
+    }
+    #index .index-foot{margin-top:40px;flex-wrap:wrap}
+}
+
+/* Tráctaro only: text-led opening until a performance photograph is approved. */
+#tractaro .tractaro-opening{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,6vw,88px);align-items:start;margin-bottom:clamp(55px,7vw,95px)}
+#tractaro .tractaro-opening .work-head,#tractaro .tractaro-opening .work-side{grid-column:auto;grid-row:auto}
+#tractaro .tractaro-opening .work-head h1{margin-bottom:20px}
+#tractaro .tractaro-opening .work-side{padding-top:clamp(20px,4vw,60px)}
+#tractaro .tractaro-opening .opening-links{display:flex;flex-wrap:wrap;gap:14px 24px}
+#tractaro .tractaro-diptych{width:100%;max-width:1000px;margin:clamp(22px,4vw,48px) 0 24px}
+#tractaro .tractaro-diptych img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+@media(max-width:700px){#tractaro .tractaro-opening{grid-template-columns:1fr;gap:22px;margin-bottom:50px}#tractaro .tractaro-opening .work-side{padding-top:0}}
+
+/* 02.17: Tráctaro only. Align project opening with the established work composition. */
+#tractaro .tractaro-opening{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:start}
+#tractaro .tractaro-opening>.work-head{grid-column:1/-1;grid-row:1}
+#tractaro .tractaro-opening>.tractaro-hero{grid-column:1;grid-row:2;align-self:start}
+#tractaro .tractaro-opening>.work-side{grid-column:2;grid-row:2;padding-top:0}
+#tractaro #tractaro-ceina .editorial{row-gap:clamp(24px,4vw,52px)}
+#tractaro #tractaro-ceina .half.right{margin-top:0}
+@media(max-width:700px){#tractaro .tractaro-opening{grid-template-columns:minmax(0,1fr);gap:22px}#tractaro .tractaro-opening>.work-head,#tractaro .tractaro-opening>.tractaro-hero,#tractaro .tractaro-opening>.work-side{grid-column:1;grid-row:auto}}
+
+/* 02.19: About only. */
+#about .about-opening,#about .about-register{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(24px,6vw,88px);align-items:start}
+#about .about-opening{margin-bottom:clamp(64px,9vw,135px)}
+#about .about-practice{padding-top:clamp(18px,3vw,48px)}
+#about .about-statement{max-width:29ch;text-wrap:balance;font-size:clamp(25px,3.15vw,46px);letter-spacing:-.05em;line-height:1.13;margin-bottom:clamp(22px,3vw,40px)}
+#about .about-practice .copy{max-width:61ch;font-size:clamp(14px,1.25vw,17px)}
+#about .about-practice .copy p+p{margin-top:16px}
+#about .about-opening .sub{margin-top:20px}
+#about .about-register{border-top:1px solid var(--line);padding-top:20px;margin-top:clamp(42px,6vw,86px)}
+#about .about-register header h2{font-size:clamp(28px,4vw,48px)}
+#about .about-records .entry{grid-template-columns:90px minmax(0,1fr);padding:17px 0 23px;gap:14px}
+#about .archive-intro+.entry{border-top:0;padding-top:0}
+#about .about-records .entry h2{font-size:clamp(23px,2.1vw,30px)}
+#about .about-records a{overflow-wrap:anywhere}
+#about .about-contact .about-records p{font-size:15px;line-height:2.1}
+@media(max-width:700px){#about .about-opening,#about .about-register{grid-template-columns:minmax(0,1fr);gap:24px}#about .about-practice{padding-top:0}#about .about-opening{margin-bottom:60px}#about .about-records .entry{grid-template-columns:76px minmax(0,1fr);gap:10px}}
+
+#about .about-portrait{width:100%;max-width:460px;margin:clamp(28px,5vw,68px) 0 0}
+#about .about-portrait img{width:100%;height:auto;display:block}
+#about .about-records>.archive-intro{font-size:clamp(14px,1.25vw,17px);max-width:61ch;margin:0 0 28px}
+@media(max-width:700px){#about .about-portrait{width:min(100%,460px);margin:24px 0 0}}
+
+/* Gesture 02.22 — independent photographic records, not an inline gallery. */
+.record-launch{margin-top:16px}
+.record-link{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;font-size:14px}
+.record-link:hover span{text-decoration:underline;text-underline-offset:4px}
+.record-link small{font-size:11px;color:var(--soft);text-align:right}
+#funa-records{margin-bottom:28px}
+#funa-records .record-link{font-size:clamp(22px,3vw,34px);letter-spacing:-.05em}
+#funa-records .record-link small{letter-spacing:0}
+.record-view{max-width:1450px}
+.record-layout{display:grid;grid-template-columns:minmax(205px,.73fr) minmax(0,2.7fr);gap:clamp(28px,5vw,76px);align-items:start}
+.record-side{position:sticky;top:24px;min-width:0;align-self:start}
+.record-back{display:inline-block;font-size:13px;text-decoration:none;margin-bottom:clamp(30px,5vw,62px)}
+.record-back:hover,.record-return a:hover{text-decoration:underline}
+.record-side header{margin:0 0 34px}
+.record-side h1{font-size:clamp(30px,4vw,60px);letter-spacing:-.065em;line-height:.98;margin:12px 0 16px;overflow-wrap:normal}
+.record-side h1:focus:not(:focus-visible){outline:none}
+.record-date{font-size:12px;color:var(--soft);line-height:1.55}
+.record-intro{font-size:14px;margin-top:18px;line-height:1.55;max-width:45ch}
+.record-nav{border-top:1px solid var(--line)}
+.record-nav a{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;font-size:13px;line-height:1.4}
+.record-nav a small{color:var(--soft);font-size:11px;flex-shrink:0}
+.record-nav a:hover span,.record-nav a[aria-current] span{text-decoration:underline;text-underline-offset:4px}
+.record-content {
+    --record-gap: clamp(12px, 1.8vw, 26px);
+    min-width: 0;
+}
+.record-row {
+    display: grid;
+    grid-template-columns: var(--record-columns, minmax(0, 1fr));
+    align-items: start;
+    gap: var(--record-gap);
+    margin-bottom: var(--record-gap);
+}
+.record-row.solo-document .photo {
+    width: min(100%, 410px);
+    justify-self: center;
+}
+.record-row .photo{width:100%;margin:0;min-width:0}
+.record-row .photo img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+.record-subhead{border-top:1px solid var(--line);padding-top:16px;margin:0 0 var(--record-gap);scroll-margin-top:28px}
+.record-subhead h2{font-size:clamp(22px,3vw,38px);letter-spacing:-.05em}
+.record-subhead p{font-size:12px;color:var(--soft);margin-top:6px}
+#funa-documentation .funa-concert-credit{margin-bottom:var(--record-gap)}
+.record-return{border-top:1px solid var(--line);padding-top:16px;font-size:13px;margin-top:10px}
+.record-return a{text-decoration:none}
+.record-video{margin-bottom:var(--record-gap)}
+.entry .record-video{margin:18px 0 0}
+.entry .record-video h3{margin:0;font-size:13px;font-weight:400}
+.record-video-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;font-size:13px}
+.record-video-controls button,.record-video-controls a{display:inline-flex;align-items:center;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px}
+.record-video-player iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0;margin-top:var(--record-gap, 12px)}
+
+@media(min-width:851px) and (max-height:730px){.record-side{position:static}}
+@media(max-width:850px){.record-layout{grid-template-columns:minmax(0,1fr);gap:32px}.record-side{position:static}.record-back{margin-bottom:22px}.record-side header{margin-bottom:22px}.record-side h1{font-size:clamp(38px,8vw,60px)}.record-intro{max-width:65ch}.record-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:20px}.record-nav a{min-width:0}}
+@media (max-width: 520px) {
+    .record-nav, .record-row:not(.portrait-group) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+@media (max-width: 420px) {
+    .record-row.portrait-group.trio {
+        grid-template-columns: var(--record-pair-columns);
+    }
+    .record-row.portrait-group.trio .photo:last-child {
+        grid-column: 1 / -1;
+        width: calc((100% - var(--record-gap)) / 2);
+        justify-self: center;
+    }
+}
+
+/* Photographic openings and paired work / chronology columns. */
+:is(#funa,#kraken,#tractaro,#nadan) .project-hero{margin:0 0 clamp(30px,5vw,68px)}
+:is(#funa,#kraken,#tractaro,#nadan) .project-hero>.work-head{display:block;padding:0;margin:0 0 clamp(18px,2.4vw,36px);min-height:0}
+:is(#funa,#kraken,#tractaro,#nadan) .project-hero h1{font-size:clamp(64px,9vw,132px);line-height:.86;letter-spacing:-.08em;margin:12px 0 12px}
+:is(#funa,#kraken,#tractaro,#nadan) .project-hero .work-head>.small{margin-top:10px}
+:is(#funa,#kraken,#tractaro,#nadan) .project-hero>.photo{width:100%;margin:0;max-width:none;min-width:0}
+:is(#funa,#kraken,#tractaro,#nadan) .project-hero>.photo img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+:is(#funa,#kraken,#tractaro,#nadan) .project-overview{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(26px,5vw,88px);align-items:start;border-top:1px solid var(--line);padding-top:clamp(18px,2.4vw,34px)}
+:is(#funa,#kraken,#tractaro,#nadan) .project-narrative,:is(#funa,#kraken,#tractaro,#nadan) .project-chronology{min-width:0}
+:is(#funa,#kraken,#tractaro) .project-overview .work-side{display:grid;gap:18px;grid-column:auto;grid-row:auto;padding:0}
+:is(#funa,#kraken,#tractaro,#nadan) .project-narrative .copy{font-size:clamp(15px,1.25vw,18px);max-width:62ch}
+.project-narrative .composition-block::before{content:"";display:block;width:48px;border-top:1px solid var(--line);margin-bottom:clamp(16px,2vw,24px)}
+.project-narrative .copy>.composition-block{margin-top:clamp(28px,3vw,42px)}
+:is(#funa,#kraken,#tractaro) .project-overview .opening-links{gap:10px 24px}
+:is(#kraken,#tractaro) .project-overview .sound-study{display:block;margin:clamp(32px,4vw,56px) 0 0;padding-top:0;border-top:1px solid var(--line)}
+:is(#kraken,#tractaro) .project-overview .sound-study>header{margin-bottom:20px}
+:is(#kraken,#tractaro) .project-overview .sound-study h2{font-size:clamp(26px,3vw,40px);margin-top:8px}
+:is(#kraken,#tractaro) .project-overview .sound-body{min-width:0}
+:is(#kraken,#tractaro) .project-overview .sound-body>p{font-size:14px;max-width:65ch}
+#kraken #kraken-sound .signal{margin-top:34px}
+#tractaro #tractaro-sound .sound-body>p.small{margin-top:26px}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .funa-sequence{max-width:none;margin:0!important}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .entry{grid-template-columns:minmax(80px,.85fr) minmax(0,3fr);gap:15px;padding:18px 0 20px}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .funa-sequence>.entry:first-child,
+:is(#funa,#kraken,#tractaro,#nadan) .project-narrative :is(.listen,.sound-study,.signal>div){border-top:0}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .record-link{border-block:0}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .register-archive>.archive-disclosure:last-of-type{border-bottom:0}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .entry h2{font-size:clamp(21px,2.2vw,31px);letter-spacing:-.045em;margin-bottom:8px}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .entry h2 a{font-size:inherit;text-decoration:none}
+:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .entry h2 a:hover{text-decoration:underline}
+:is(#funa,#kraken,#tractaro) .project-chronology .record-launch{margin:16px 0 0}
+:is(#funa,#kraken,#tractaro) .project-chronology .record-link{border:0;padding:5px 0 0;font-size:13px;letter-spacing:0;gap:12px;min-height:28px;align-items:baseline}
+:is(#funa,#kraken,#tractaro) .project-chronology .record-link small{font-size:10px}
+:is(#kraken,#tractaro) .project-chronology .register-archive>details{margin-top:10px}
+:is(#kraken,#tractaro) .project-chronology .register-archive>details summary{font-size:16px;min-height:44px}
+.nadan-record-credits{margin-top:18px}
+#nadan-into-the-wild .record-reference{margin-top:8px}
+@media(min-width:851px){#nadan-into-the-wild .record-row{--record-columns:repeat(2,minmax(0,1fr))}}
+#nadan-audiovisual-studies .study-videos{display:grid;grid-template-columns:repeat(2,minmax(0,340px));gap:var(--record-gap);margin-bottom:var(--record-gap)}
+#nadan-audiovisual-studies .study-video{display:block;width:100%;height:auto;aspect-ratio:9/16}
+@media(max-width:850px){#nadan-audiovisual-studies .study-videos{grid-template-columns:minmax(0,300px)}}
+#funa .funa-social{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:12px;font-size:12px;color:var(--soft)}
+#funa .funa-social a:hover,#funa .funa-social a:focus-visible{text-decoration:underline}
+#funa .project-narrative .listen{margin:0;padding:17px 0 0}
+#funa .funa-release-body{display:grid;grid-template-columns:clamp(180px,16vw,220px) minmax(0,1fr);align-items:start;gap:clamp(16px,2vw,24px)}
+#funa .funa-release-cover{display:block;width:100%;height:auto}
+#funa .funa-release iframe{display:block;width:100%;height:42px;border:0;margin:22px 0 10px}
+@media(max-width:850px){#funa .funa-release-body{grid-template-columns:minmax(0,1fr)}#funa .funa-release-cover{max-width:220px}}
+#funa .project-narrative .listen h2{font-size:clamp(26px,3vw,40px);margin:10px 0 12px}
+#funa .project-chronology #funa-research{border:none;margin:0}
+#funa .project-chronology #funa-research>summary{font-size:clamp(21px,2.2vw,31px);min-height:30px;padding:0;line-height:1.04}
+#funa .project-chronology #funa-research .section-head{display:block;border:0;margin:20px 0 0;padding:0}
+#funa .project-chronology #funa-research .section-head h2{font-size:23px;margin-top:8px}
+@media(max-width:850px){:is(#funa,#kraken,#tractaro,#nadan) .project-overview{grid-template-columns:minmax(0,1fr);gap:40px}:is(#funa,#kraken,#tractaro,#nadan) .project-hero h1{font-size:clamp(58px,12vw,100px)}:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .entry{grid-template-columns:minmax(85px,.65fr) minmax(0,3fr)}}
+@media(max-width:520px){:is(#funa,#kraken,#tractaro,#nadan) .project-hero h1{font-size:clamp(56px,13vw,78px)}:is(#funa,#kraken,#tractaro,#nadan) .project-hero{margin-bottom:28px}:is(#funa,#kraken,#tractaro,#nadan) .project-chronology .entry{grid-template-columns:minmax(66px,.9fr) minmax(0,3fr);gap:11px;padding:15px 0 18px}:is(#funa,#kraken,#tractaro) .project-chronology .record-link{flex-wrap:wrap;row-gap:3px}:is(#kraken,#tractaro) .project-overview .signal{gap:10px 14px}}
+
+@media (min-width: 851px) {
+    #kraken-documentation-title,
+    #nadan-audiovisual-studies-title {
+        font-size: clamp(30px, 3.75vw, 53px);
+    }
+    #nadan-guanaqueros-title {
+        font-size: clamp(30px, 3vw, 42px);
+    }
+}
+</style></head><body><div class="layout"><header class="global"><a class="mark" href="#index">Laika Rei</a><nav aria-label="Main navigation"><a data-work="index" href="#index">Works</a><a data-work="about" href="#about">About / Contact</a></nav><nav aria-label="Works" class="work-register"><a data-work="funa" href="#funa">FUNA</a><a data-work="kraken" href="#kraken">Kraken</a><a data-work="tractaro" href="#tractaro">Tráctaro</a><a data-work="nadan" href="#nadan">NaDaN</a></nav></header><main class="main" id="main"><section aria-labelledby="index-title" class="view" hidden="" id="index"><h1 class="sr-only" id="index-title" tabindex="-1">Selected works</h1><div class="index-field"><nav aria-label="Selected works" class="index-list"><a data-preview-work="funa" href="#funa"><span>FUNA</span><small>2026–</small></a><a data-preview-work="kraken" href="#kraken"><span>Kraken</span><small>2018–2025</small></a><a data-preview-work="tractaro" href="#tractaro"><span>Tráctaro</span><small>2022–2025</small></a><a data-preview-work="nadan" href="#nadan"><span>NaDaN</span><small>2023–</small></a></nav><div class="index-preview index-single"><figure class="index-document" data-cover-work="funa" hidden=""><a aria-label="Open FUNA" href="#funa"><div class="cover-photo"><img alt="Performer operating electronic instruments on the outdoor stage under blue light." decoding="async" height="1365" src="../assets/funa/udine/performance-01.webp" width="2048"/><span class="cover-fallback" hidden="">Photograph pending</span></div></a></figure><figure class="index-document" data-cover-work="kraken"><a aria-label="Open Kraken" href="#kraken"><div class="cover-photo"><img alt="Performance · movement across the reservoir" decoding="async" height="1387" src="../assets/kraken/espacios-resonantes/8.webp" width="2047"/><span class="cover-fallback" hidden="">Photograph pending</span></div></a></figure><figure class="index-document" data-cover-work="tractaro" hidden=""><a aria-label="Open Tráctaro" href="#tractaro"><div class="cover-photo"><img alt="Wide view of the amber-lit performance space, performers and seated audience" decoding="async" height="1365" src="../assets/tractaro/ceina/ceina-01.webp" width="2048"/><span class="cover-fallback" hidden="">Photograph pending</span></div></a></figure><figure class="index-document" data-cover-work="nadan" hidden=""><a aria-label="Open NaDaN" href="#nadan"><div class="cover-photo"><img alt="Body within the excavated space" decoding="async" height="1152" src="../assets/nadan/guanaqueros/IMG_4325.webp" width="2048"><span class="cover-fallback" hidden="">Photograph pending</span></div></a></figure></div></div><p class="index-foot"><a href="https://www.instagram.com/fffuuunnnaaa" rel="noopener" target="_blank">Instagram ↗</a> <a href="https://funa.bandcamp.com/album/funa" rel="noopener" target="_blank">Bandcamp ↗</a> <a href="https://on.soundcloud.com/kMLK01YdK41xE8FBJ3" rel="noopener" target="_blank">SoundCloud ↗</a></p></section><section aria-labelledby="funa-title" class="view" hidden="" id="funa"><div class="project-hero"><header class="work-head"><div class="eyebrow">01 / SOLO ELECTRONICS · 2026–</div><h1 id="funa-title" tabindex="-1">FUNA</h1></header><figure class="photo wide"><button aria-haspopup="dialog" aria-label="Enlarge: Live performance · electronic instruments" class="photo-open" data-caption="18 SEP 2026 / LIVE PERFORMANCE · Live performance · electronic instruments"><img alt="Performer operating electronic instruments on the outdoor stage under blue light." decoding="async" height="1365" loading="lazy" src="../assets/funa/udine/performance-01.webp" width="2048"/></button></figure></div><div class="project-overview"><div class="project-narrative"><div class="work-side"><p class="lead">Electronic composition &amp; performance</p><section class="listen composition-block funa-release" id="funa-release" aria-labelledby="funa-release-title">
+    <div class="funa-release-body">
+        <img class="funa-release-cover" src="../assets/funa/releases/hide031-cover.webp" width="768" height="768" alt="Dark landscape with a vertical shaft of orange light" loading="lazy" decoding="async">
+        <div>
+            <div class="eyebrow">H-4</div>
+            <h2 id="funa-release-title">FUNA · HIDE031</h2>
+            <p>Four compositions exploring what persists after collapse. Field recordings, feedback and spectral processes give form to a sonic environment in which residues acquire a life of their own.</p>
         </div>
-
-        <nav class="main-nav">
-            <a href="bio.html">Bio</a>
-            <a href="funa.html">FUNA</a>
-            <a href="contact.html">Contact</a>
-        </nav>
+    </div>
+    <iframe loading="lazy" seamless="" src="https://bandcamp.com/EmbeddedPlayer/album=1136975/size=small/bgcol=333333/linkcol=e5e3d7/artwork=none/transparent=true/" title="FUNA — Bandcamp album player"><a href="https://hide.bandcamp.com/album/funa">FUNA by FUNA</a></iframe>
+</section></div></div><div class="project-chronology" role="region" aria-label="Project chronology"><div class="funa-sequence funa-milestones">
+<article class="entry"><time class="small" datetime="2026-01">2026</time><div><h2>Release</h2><p><a href="https://hide.bandcamp.com/album/funa" rel="noopener" target="_blank">HIDE031 · H-4</a></p></div></article>
+<article class="entry"><time class="small" datetime="2026-09">2026</time><div><h2>Udine</h2><p>18–19 September · Live performance / Collective Production Session</p><div id="funa-records" class="record-launch"><a class="record-link" href="#funa-documentation"><span>View documentation ↗</span></a></div></div></article>
+<article class="entry"><span class="small">ONGOING</span><div><details class="archive-disclosure" id="funa-research"><summary><span>Vocal research</span></summary><div class="section-head" id="protophony"><h2>Phonation and melody</h2><p class="copy">An investigation into how melody emerges from discontinuous vocal gestures, between intelligibility and abstraction.</p></div></details></div></article></div></div></div><div class="return"><a href="#index">All works ↑</a><p class="funa-social"><a href="https://www.instagram.com/fffuuunnnaaa" rel="noopener" target="_blank">Instagram ↗</a> <a href="https://funa.bandcamp.com/album/funa" rel="noopener" target="_blank">Bandcamp ↗</a> <a href="https://on.soundcloud.com/kMLK01YdK41xE8FBJ3" rel="noopener" target="_blank">SoundCloud ↗</a></p></div></section><section aria-labelledby="kraken-title" class="view" hidden="" id="kraken"><div class="project-hero"><header class="work-head"><div class="eyebrow">02 / COLLECTIVE WORK · 2018–2025</div><h1 id="kraken-title" tabindex="-1">Kraken</h1></header><figure class="photo hero"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · movement across the reservoir" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · movement across the reservoir"><img alt="Performance · movement across the reservoir" decoding="async" height="1387" loading="lazy" src="../assets/kraken/espacios-resonantes/8.webp" width="2047"/></button></figure></div><div class="project-overview"><div class="project-narrative"><div class="work-side"><div class="copy"><p>Kraken is an interdisciplinary performance by Colectivo Ka (CKA). A sustained paddle game sets the work in motion. As the performers tire, the repetition of their actions changes the sound and the way the space is experienced.</p><p><strong>Laika Rei</strong> · Sound design and live sound performance. Conceptual development and sonic device design with CKA.</p><p class="small">2018–2025 · Chile · 60 min</p></div></div><section aria-labelledby="sound-title" class="sound-study composition-block" id="kraken-sound"><header><p class="eyebrow">SONIC DEVICE / 2025 DOSSIER</p><h2 id="sound-title">Sound design</h2></header><div class="sound-body"><p>The sonic device brings together two layers: acoustic material captured through contact microphones and physical activity tracked by a Raspberry Pi-based sensing system. These signals interact with a live score of recordings, synthesis and samples, allowing the sound to evolve with the performers' actions and the acoustic conditions of each space.</p><div aria-label="Two sound sources converge in live sound" class="signal"><div><span>Physical activity</span><strong>Contact microphones &amp; sensors</strong><small>Raspberry Pi / Live processing</small></div><div><span>Compositional material</span><strong>Recordings, synthesis &amp; samples</strong><small>Ableton Live</small></div></div><p class="small">Source: Kraken, work dossier, Colectivo Ka, 2025, pp. 10–11. Diagram adapted from the dossier.</p></div></section></div><div class="project-chronology" role="region" aria-label="Project chronology"><section class="register-archive" id="kraken-context"><div class="funa-sequence"><article class="entry"><time class="small" datetime="2018">2018</time><div><h2>Project initiation</h2><p>Conceptual development and sonic device design.</p></div></article><article class="entry"><time class="small" datetime="2022">2022</time><div><h2>NAVE</h2><p>Technical residency. Santiago, Chile.</p><p><a href="https://nave.io/residencia/kraken/" rel="noopener" target="_blank">Residency archive ↗</a><br/><a href="https://nave.io/wp-content/uploads/2024/07/Dossier-actividades-NAVE-2.pdf#page=25" rel="noopener" target="_blank">Institutional programme ↗</a></p><div class="record-launch"><a class="record-link" href="#kraken-process"><span>View documentation ↗</span><small>8 photographs</small></a></div><p><a href="https://youtu.be/yDiQVdObsYo" rel="noopener" target="_blank">Residency video ↗</a></p></div></article><article class="entry"><time class="small" datetime="2022-11-26">2022</time><div><h2>Espacios Resonantes</h2><p>I Festival of Architecture and Listening. Site-specific performance at the Quinta Bella underground water reservoir, Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation.</p><p><a href="https://mathiasklenner.com/i-festival-espacios-resonantes/" rel="noopener" target="_blank">Festival programme ↗</a><br/><a href="https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11" rel="noopener" target="_blank">Festival dossier ↗</a></p><div class="record-launch"><a class="record-link" href="#kraken-documentation"><span>View documentation ↗</span><small>11 photographs</small></a></div></div></article><article class="entry"><span class="small">2023–2024</span><div><h2>CEINA</h2><p>Three performances at Sala Under, CEINA, Santiago.</p><p><a href="https://ceina.cl/wp-content/uploads/2025/07/Memoria-y-Balances-CEINA-2024.pdf#page=16" rel="noopener" target="_blank">Institutional archive ↗</a></p><p><a href="https://www.youtube.com/watch?v=BTAhaISAM4U" rel="noopener" target="_blank">CEINA / Video ↗</a></p><div class="record-launch"><a class="record-link" href="#kraken-ceina"><span>View documentation ↗</span><small>8 photographs</small></a></div></div></article><article class="entry"><span class="small">2025</span><div><h2>Mirabilia</h2><p>International Circus &amp; Performing Arts Festival / Focus Chile. Cuneo, Italy.</p><p><a href="https://www.festivalmirabilia.it/evento/kraken/2025-09-06/" rel="noopener" target="_blank">Festival programme ↗</a><br/><a href="https://paisajepublico.com/en/catalogo/kraken-focus-chile-2025/" rel="noopener" target="_blank">Focus Chile catalogue ↗</a></p><div class="record-launch"><a class="record-link" href="#kraken-mirabilia"><span>View documentation ↗</span><small>7 photographs</small></a></div></div></article></div><details class="archive-disclosure" id="kraken-credits"><summary><span>Credits</span><small>2025 production</small></summary><dl class="credit-list"><dt>Direction</dt><dd>Pedro González Tugas</dd><dt>Performance</dt><dd>Paula Hofmann, Sebastián Gómez Matus, José Miguel Agurto, Pedro G. Tugas</dd><dt>Sound design / performance</dt><dd>Laika Rei</dd><dt>Multimedia design / performance</dt><dd>Ximena Sánchez</dd><dt>Production / assistant direction</dt><dd>Samuel Buzeta</dd></dl><p class="small">2025 work dossier, p. 4. Photography credits pending.</p></details></section></div></div><div class="return"><a href="#index">All works ↑</a></div></section><section aria-labelledby="tractaro-title" class="view" hidden="" id="tractaro"><div class="project-hero"><header class="work-head"><div class="eyebrow">03 / COLLECTIVE WORK · 2022–2025</div><h1 id="tractaro-title" tabindex="-1">Tráctaro</h1><p class="small">Colectivo CKA · Santiago, Chile</p></header><figure class="photo tractaro-hero"><button aria-haspopup="dialog" aria-label="Enlarge: Wide view of the amber-lit performance space, performers and seated audience" class="photo-open" data-caption="CEINA, 2023 · Performance space and audience"><img alt="Wide view of the amber-lit performance space, performers and seated audience" decoding="async" height="1365" loading="eager" src="../assets/tractaro/ceina/ceina-01.webp" width="2048"/></button></figure></div><div class="project-overview"><div class="project-narrative"><div class="work-side"><div class="copy"><p>Tráctaro is a collective performance by CKA concerned with how meaning takes shape through the body. Gestures and operatic scenes become a way of exploring what the body can articulate outside verbal language.</p><p>CKA calls this inquiry <em>ecosemantics</em>, an ecology of meaning concerned with reopening the capacity to signify.</p><p><strong>Laika Rei</strong> · Conceptual development, sonic device design and live sound performance.</p></div></div><section class="sound-study composition-block" id="tractaro-sound" aria-labelledby="tractaro-sound-title"><header><p class="eyebrow">SONIC RESEARCH / COLLECTIVE COMPOSITION</p><h2 id="tractaro-sound-title">Sound composition</h2></header><div class="sound-body"><p>Laika Rei directs the collective process of sound composition, sound design and live performance. Listening becomes a compositional practice in which noise, silence and accidental gestures acquire musical agency.</p><p>Through bodily percussion, non-verbal vocalisation and free choral composition, the performers develop a shared musical language. Electronic processing, unconventional tunings and low frequencies extend this language beyond the individual body.</p><p class="small">Source: Colectivo CKA, Tráctaro / Propuesta de dirección y diseño integral, pp. 11–15 and 22–26.</p></div></section></div><div class="project-chronology" role="region" aria-label="Project chronology"><section class="register-archive" id="tractaro-context"><div class="funa-sequence"><article class="entry"><time class="small" datetime="2022">2022</time><div><h2>Project initiation</h2><p>Conceptual development and sonic device design with Colectivo CKA.</p><div class="record-launch"><a class="record-link" href="#tractaro-initiation"><span>View documentation ↗</span><small>1 diptych</small></a></div></div></article><article class="entry"><time class="small" datetime="2023">2023</time><div><h2>CEINA</h2><p>Noche de Performance. Santiago, Chile.</p><p><a href="https://gam.cl/es/que-hacer-en-gam/interdisciplina/noche-de-performance/" rel="noopener" target="_blank">Retrospective reference / GAM ↗</a></p><div class="record-launch"><a class="record-link" href="#tractaro-ceina"><span>View documentation ↗</span><small>7 photographs</small></a></div></div></article><article class="entry" id="tractaro-gam"><time class="small" datetime="2024-06-01">2024</time><div><h2>GAM</h2><p>Noche de Performance / Visual Arts Hall. Santiago, Chile.</p><p><a href="https://gam.cl/es/que-hacer-en-gam/interdisciplina/noche-de-performance/" rel="noopener" target="_blank">Performance programme ↗</a></p>
+<section class="record-video" aria-labelledby="tractaro-video-title">
+    <h3 id="tractaro-video-title">Documentary video</h3>
+    <div class="record-video-controls">
+        <button type="button" data-youtube="FTYRzpvGgSs" data-video-title="Tráctaro · GAM" aria-controls="tractaro-video-player" aria-expanded="false" hidden>Load video player</button>
+        <a href="https://www.youtube.com/watch?v=FTYRzpvGgSs" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+    <div class="record-video-player" id="tractaro-video-player"></div>
+</section>
+</div></article><article class="entry"><time class="small" datetime="2025-03">2025</time><div><h2>NAVE</h2><p>Creation residency / Artes Vivas 2025. Public opening of the research process, 13 March. Santiago, Chile.</p><p><a href="https://nave.io/residencia/proyecto-tractaro/" rel="noopener" target="_blank">Residency documentation ↗</a><br/><a href="https://nave.io/programa/apertura-proceso-tractaro/" rel="noopener" target="_blank">Open process documentation ↗</a></p><div class="record-launch"><a class="record-link" href="#tractaro-nave"><span>View documentation ↗</span><small>7 photographs</small></a></div></div></article></div></section></div></div><div class="return"><a href="#index">All works ↑</a></div></section><section aria-labelledby="nadan-title" class="view" hidden="" id="nadan"><div class="project-hero"><header class="work-head"><div class="eyebrow">04 / COLLABORATION · 2023–</div><h1 id="nadan-title" tabindex="-1">NaDaN</h1><p class="sub">Audiovisual installation / sound performance · Guanaqueros / Langenburg · 2023–</p></header>
+<figure class="photo hero">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Body within the excavated space" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Body within the excavated space">
+        <img alt="Body within the excavated space" decoding="async" height="1152" loading="lazy" src="../assets/nadan/guanaqueros/IMG_4325.webp" width="2048">
+    </button>
+</figure></div><div class="project-overview"><div class="project-narrative"><div class="copy"><p>NaDaN derives its name from the Spanish words <em>nada</em> (nothing) and <em>nadar</em> (to swim): to swim in nothingness.</p>
+<p>In August 2023, a fragment of wood was found emerging from the sand on a deserted beach in Guanaqueros, Chile. Over a month of daily visits, the extent of a buried root gradually became apparent.</p>
+<p>As more of the root was uncovered, its shape suggested where to dig next. The beach changed from one day to the next. The sea left things behind and the sand covered others.</p>
+<p>With the appearance of the root came other ways of inhabiting the beach. There was a peculiar tenderness in the pleasure of digging and in the familiarity that grew out of spending time with the wood.</p>
+<p>The root became familiar without becoming any less strange. A small world began to take shape around it. The body found ways of moving that had little to do with excavation. Some gestures seemed to have no other purpose than the pleasure of inventing them.</p>
+<p class="composition-block">Sound and poetry found their way into these activities. In the compositions that grew out of this encounter, something that could not quite be said began to acquire a life of its own.</p>
+<p>NaDaN continues across different territories as an ongoing <em>Archive of the Inexplicability</em>.</p></div><p class="small" style="margin-top:24px">Julia Rhizoma — Visual Art<br>Laika Rei — Sound Art</p></div><div class="project-chronology" role="region" aria-label="Project chronology"><div class="funa-sequence"><article class="entry" id="nadan-guanaqueros-entry"><time class="small" datetime="2023-08">2023</time><div><h2>Guanaqueros</h2><p>A month-long audiovisual and sonic exploration accompanying the excavation of a root buried beneath the coastal sand. Chile.</p><p><a href="https://juliarhizoma.net/portfolio/nadan-23/" rel="noopener" target="_blank">Fieldwork documentation ↗</a></p><div class="record-launch"><a class="record-link" href="#nadan-guanaqueros"><span>View documentation ↗</span><small>9 photographs</small></a></div></div></article>
+<article class="entry" id="nadan-audiovisual-studies-entry"><span class="small">2023–2024</span><div><h2>Audiovisual composition</h2><p>Sound and moving-image composition developed from field recordings and visual material gathered in Guanaqueros.</p><div class="record-launch"><a class="record-link" href="#nadan-audiovisual-studies"><span>View documentation ↗</span><small>2 videos</small></a></div></div></article>
+<article class="entry" id="nadan-into-the-wild-entry"><span class="small">2024</span><div><h2>Into the Wild</h2><p>Installation, video and live sound performance at Hohenloher Kunstverein, Langenburg, Germany.</p><div class="record-launch"><a class="record-link" href="#nadan-into-the-wild"><span>View documentation ↗</span><small>4 photographs</small></a></div></div></article></div></div></div><div class="return"><a href="#index">All works ↑</a></div></section><section id="about" class="view" aria-labelledby="about-title" hidden>
+<div class="about-opening">
+<header class="work-head"><h1 id="about-title" tabindex="-1">Laika Rei</h1><p class="sub">Artistic name of Eduardo Mondaca<br>Independent practice since 2007</p><figure class="photo about-portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Cropped monochrome photograph of Laika Rei holding a small bell, with a diagonal rod in the foreground." class="photo-open" data-caption="Laika Rei"><img alt="Cropped monochrome photograph of Laika Rei holding a small bell, with a diagonal rod in the foreground." decoding="async" height="871" loading="lazy" src="../assets/about/portrait-01.webp" width="1204"/></button></figure></header>
+<div class="about-practice"><p class="about-statement">Sound artist and composer working across electronic music, performance and installation.</p>
+<div class="copy"><p>Based in southern Italy, Rei began making electronic music in Santiago in 2007. The practice later extended to collaborative work with choreographers, performers and visual artists.</p>
+<p>Field recordings, bodily sounds and the acoustic properties of spaces are recurring materials in these compositions. A particular interest lies in how sounds retain traces of their origin as they are transformed through composition.</p>
+<p>Current work under <a href="#funa">FUNA</a> explores the musicality of the voice beyond language, with particular attention to melody, phonetic fragmentation and discontinuity.</p></div></div></div>
+<div class="about-register" aria-label="Archive"><header><h2>Archive</h2></header><div class="about-records"><p class="archive-intro">Initially working within Santiago’s independent electronic music scene, Rei has developed collective works since 2018, presented at NAVE, CEINA, GAM, Hohenloher Kunstverein and Mirabilia. In 2026, FUNA was released through H-4 and presented in Udine, Italy.</p><article class="entry"><time class="small" datetime="2007">2007</time><div><h2>DLA</h2><p>Independent beat production in Santiago. Releases through Modismo and Dilema Industria; founder of Humilde Discos.</p><p class="reference-links"><a href="https://dlasounds.bandcamp.com/" rel="noopener" target="_blank">Discography ↗</a></p></div></article><article class="entry"><span class="small">2011</span><div><h2>MUTEK / GAM</h2><p>MUTEK Glocal, Santiago, Chile.</p><p class="reference-links"><a href="https://archivo.super45.cl/articulos/entrevistas/mutek-cl-hablan-los-nacionales-andesground-daniel-klauser-pia-sotomayor-dla-oktopus-creatura-y-dementira/" rel="noopener" target="_blank">Super45 / Interview ↗</a></p></div></article><article class="entry"><span class="small"><time datetime="2011">2011</time>, <time datetime="2014">2014</time></span><div><h2>Selected press</h2><p>La soledad de los cometas / Pivotal.</p><p class="reference-links"><a href="https://www.musicapopular.cl/generico/discos-el-sondeo-musicapopular-cl-2011/" rel="noopener" target="_blank">Música Popular / 2011 ↗</a><br/><a href="https://cassetteblog.com/2014/01/dla-pivotal-ep-kinetica-halo-foex-rmx/" rel="noopener" target="_blank">Cassette Blog / 2014 ↗</a></p></div></article><article class="entry"><span class="small">2018</span><div><h2>Madreloba</h2><p>Audiovisual composition and film. Shared music credits for <em>Desatada</em>.</p><p class="reference-links"><a href="https://cinechile.cl/pelicula/desatada/" rel="noopener" target="_blank">CineChile / Film credits ↗</a></p></div></article></div></div>
+<div class="about-register about-contact" aria-label="Contact"><header><h2>Contact</h2></header><div class="about-records"><div><p><a href="mailto:laikarei@proton.me">laikarei@proton.me</a><br/><a href="https://www.instagram.com/laika.rei" rel="noopener" target="_blank">Instagram ↗</a><br/><a href="https://hide.bandcamp.com/album/funa" rel="noopener" target="_blank">FUNA / Bandcamp ↗</a><br/><a href="https://on.soundcloud.com/kMLK01YdK41xE8FBJ3" rel="noopener" target="_blank">SoundCloud ↗</a></p></div></div></div>
+<div class="return"><a href="#index">All works ↑</a></div></section><section class="view record-view" data-parent-work="funa" id="funa-documentation" aria-labelledby="funa-documentation-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#funa-records">← FUNA</a>
+<header id="funa-udine"><p class="eyebrow">FUNA / LIVE &amp; SESSION</p><h1 id="funa-documentation-title" tabindex="-1">Udine</h1><p class="record-date">18–19 September 2026 · Udine, Italy</p><p class="record-intro">FUNA made its European live debut at Parco Sant’Osvaldo #3, La Stagione di Cas’Aupa, in Udine, sharing the programme with Lorem. On 19 September, FUNA took part in the first H-4/HIDE Collective Production Session with SY/N, SEALN, Millacu and Stuwe.</p></header>
+<nav class="record-nav" aria-label="FUNA documentation"><a href="#funa-performance"><span>Live performance</span><small>18 SEP</small></a><a href="#funa-session"><span>Collective Production Session</span><small>19 SEP</small></a><a href="#funa-programme"><span>Programme</span></a></nav></aside><div class="record-content"><header class="record-subhead" id="funa-performance" tabindex="-1"><h2>Live performance</h2><p>18 September 2026</p></header><div class="record-row" style="--record-columns:minmax(0,1.500366fr) minmax(0,1.500366fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Live performance · view from the audience" class="photo-open" data-caption="18 SEP 2026 / LIVE PERFORMANCE · Live performance · view from the audience"><img alt="Outdoor stage framed by silhouettes of the audience." decoding="async" height="1365" loading="lazy" src="../assets/funa/udine/performance-02.webp" width="2048"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Parco Sant’Osvaldo · audience" class="photo-open" data-caption="18 SEP 2026 / LIVE PERFORMANCE · Parco Sant’Osvaldo · audience"><img alt="Audience in the garden with projections on the building." decoding="async" height="1365" loading="lazy" src="../assets/funa/udine/performance-03.webp" width="2048"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.499268fr) minmax(0,1.500366fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Laika Rei at the electronic instruments on the outdoor stage, framed by darkness and illuminated projections." class="photo-open" data-caption="18 SEP 2026 / LIVE PERFORMANCE · Electronic instruments and projection"><img alt="Laika Rei at the electronic instruments on the outdoor stage, framed by darkness and illuminated projections." decoding="async" height="1366" loading="lazy" src="../assets/funa/udine/performance-05.webp" width="2048"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Live performance · closing gesture" class="photo-open" data-caption="18 SEP 2026 / LIVE PERFORMANCE · Live performance · closing gesture"><img alt="Performer with hands together on the outdoor stage." decoding="async" height="1365" loading="lazy" src="../assets/funa/udine/performance-04.webp" width="2048"></button></figure></div><p class="small funa-concert-credit">Photography: Tommaso Gallina</p><header class="record-subhead" id="funa-session" tabindex="-1"><h2>Collective Production Session</h2><p>19 September 2026 · H-4/HIDE</p></header><div class="record-row portrait-group trio" style="--record-columns:minmax(0,0.666504fr) minmax(0,0.666504fr) minmax(0,0.666504fr);--record-pair-columns:minmax(0,0.666504fr) minmax(0,0.666504fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Shared session · working table" class="photo-open" data-caption="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION · Shared session · working table"><img alt="Participants with laptops and electronic instruments at a shared table." decoding="async" height="2048" loading="lazy" src="../assets/funa/udine/session-01.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Shared session · listening and preparation" class="photo-open" data-caption="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION · Shared session · listening and preparation"><img alt="Participant working at a laptop, viewed from across the table." decoding="async" height="2048" loading="lazy" src="../assets/funa/udine/session-02.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Shared session · instrumental detail" class="photo-open" data-caption="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION · Shared session · instrumental detail"><img alt="Hands operating a patchable electronic instrument." decoding="async" height="2048" loading="lazy" src="../assets/funa/udine/session-03.webp" width="1365"></button></figure></div>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.666504fr) minmax(0,0.666504fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Shared session · digital processing" class="photo-open" data-caption="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION · Shared session · digital processing"><img alt="Participant operating audio software, with another playing a wind instrument." decoding="async" height="2048" loading="lazy" src="../assets/funa/udine/session-04.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Shared session · instrumental exchange" class="photo-open" data-caption="19 SEP 2026 / COLLECTIVE PRODUCTION SESSION · Shared session · instrumental exchange"><img alt="Wind instrument, microphone and computers at the shared table." decoding="async" height="2048" loading="lazy" src="../assets/funa/udine/session-05.webp" width="1365"></button></figure></div><header class="record-subhead" id="funa-programme" tabindex="-1"><h2>Programme</h2></header><div class="record-row solo-document"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Parco Sant’Osvaldo #3 · Original event programme" class="photo-open" data-caption="18 SEP 2026 / PROGRAMME · Parco Sant’Osvaldo #3 · Original event programme"><img alt="Original yellow and black programme for 18 September 2026, listing Lorem, Funa, Railster and Taiji Quan with SY/N." decoding="async" height="1440" loading="lazy" src="../assets/funa/udine/programme-01.webp" width="1151"></button></figure></div>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.800000fr) minmax(0,0.800000fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: H-4/HIDE · Collective Production Session · Invitation" class="photo-open" data-caption="19 SEP 2026 / PROGRAMME · H-4/HIDE · Collective Production Session · Invitation"><img alt="Original invitation for the first H-4/HIDE Collective Production Session, listing FUNA, SY/N, SEALN, Millacu and Stuwe." decoding="async" height="1350" loading="lazy" src="../assets/funa/udine/programme-02.webp" width="1080"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: H-4/HIDE · Collective Production Session · Reverse" class="photo-open" data-caption="19 SEP 2026 / PROGRAMME · H-4/HIDE · Collective Production Session · Reverse"><img alt="Reverse artwork of the Collective Production Session invitation, with five artist portraits." decoding="async" height="1350" loading="lazy" src="../assets/funa/udine/programme-03.webp" width="1080"></button></figure></div><div class="record-return"><a href="#funa-records">← Back to FUNA</a></div></div></div></section><section class="view record-view" data-parent-work="kraken" id="kraken-process" aria-labelledby="kraken-process-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#kraken-context">← Kraken</a>
+<header id="kraken-nave"><p class="eyebrow">KRAKEN / TECHNICAL RESIDENCY</p><h1 id="kraken-process-title" tabindex="-1">NAVE</h1><p class="record-date">2022 · Technical residency · Santiago, Chile</p></header>
+<nav class="record-nav" aria-label="Kraken documentation"><a href="#kraken-process" aria-current="page"><span>NAVE</span><small>2022</small></a><a href="#kraken-documentation"><span>Espacios Resonantes</span><small>2022</small></a><a href="#kraken-ceina"><span>CEINA</span><small>2023–2024</small></a><a href="#kraken-mirabilia"><span>Mirabilia</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row solo-document"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Modified paddle and electronic device" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Modified paddle and electronic device"><img alt="Modified paddle and electronic device" decoding="async" height="2048" loading="lazy" src="../assets/kraken/nave/IMG_0807.webp" width="1152"></button></figure></div>
+<div class="record-row portrait-group trio" style="--record-columns:minmax(0,0.562500fr) minmax(0,0.562500fr) minmax(0,0.562500fr);--record-pair-columns:minmax(0,0.562500fr) minmax(0,0.562500fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Graphic score · white to yellow" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Graphic score · white to yellow"><img alt="Graphic score · white to yellow" decoding="async" height="1600" loading="lazy" src="../assets/kraken/nave/79e0ff65-027d-4977-9514-edf499508555.webp" width="900"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Graphic score · purple and blue" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Graphic score · purple and blue"><img alt="Graphic score · purple and blue" decoding="async" height="1600" loading="lazy" src="../assets/kraken/nave/ddeaf37e-32fc-4cd8-b01c-f7728ea40245.webp" width="900"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Graphic score · ultraviolet and sea" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Graphic score · ultraviolet and sea"><img alt="Graphic score · ultraviolet and sea" decoding="async" height="2048" loading="lazy" src="../assets/kraken/nave/IMG_0830.webp" width="1152"></button></figure></div>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.562226fr) minmax(0,0.560937fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Working environment and projection" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Working environment and projection"><img alt="Working environment and projection" decoding="async" height="1599" loading="lazy" src="../assets/kraken/nave/f1b4e30e-96b8-4a30-a432-a980c464dbf9.webp" width="899"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Technical coordination and cues" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Technical coordination and cues"><img alt="Technical coordination and cues" decoding="async" height="1280" loading="lazy" src="../assets/kraken/nave/d015dff8-7df9-4dfc-94bd-3a8b96c0042d.webp" width="718"></button></figure></div>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.562500fr) minmax(0,0.562500fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Ultraviolet light and tennis balls" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Ultraviolet light and tennis balls"><img alt="Ultraviolet light and tennis balls" decoding="async" height="2048" loading="lazy" src="../assets/kraken/nave/IMG_0883.webp" width="1152"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Performer under green light" class="photo-open" data-caption="2022 / NAVE TECHNICAL RESIDENCY · Performer under green light"><img alt="Performer under green light" decoding="async" height="2048" loading="lazy" src="../assets/kraken/nave/IMG_0889.webp" width="1152"></button></figure></div><div class="record-return"><a href="#kraken-context">← Back to Kraken</a></div></div></div></section><section class="view record-view" data-parent-work="kraken" id="kraken-documentation" aria-labelledby="kraken-documentation-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#kraken-context">← Kraken</a>
+<header id="kraken-resonantes"><p class="eyebrow">KRAKEN / PERFORMANCE</p><h1 id="kraken-documentation-title" tabindex="-1">Espacios Resonantes</h1><p class="record-date">26 November 2022 · Santiago, Chile</p><p class="record-intro">I Festival of Architecture and Listening. Site-specific performance at the Quinta Bella underground water reservoir, Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation.</p></header>
+<nav class="record-nav" aria-label="Kraken documentation"><a href="#kraken-process"><span>NAVE</span><small>2022</small></a><a href="#kraken-documentation" aria-current="page"><span>Espacios Resonantes</span><small>2022</small></a><a href="#kraken-ceina"><span>CEINA</span><small>2023–2024</small></a><a href="#kraken-mirabilia"><span>Mirabilia</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row" style="--record-columns:minmax(0,1.476568fr) minmax(0,1.500366fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · bodies within the reservoir" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · bodies within the reservoir"><img alt="Performance · bodies within the reservoir" decoding="async" height="1387" loading="lazy" src="../assets/kraken/espacios-resonantes/10.webp" width="2048"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · modified paddle and body-mounted device" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · modified paddle and body-mounted device"><img alt="Performance · modified paddle and body-mounted device" decoding="async" height="1365" loading="lazy" src="../assets/kraken/espacios-resonantes/12.webp" width="2048"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,0.666504fr) minmax(0,1.500366fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · intertwined bodies and paddles" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · intertwined bodies and paddles"><img alt="Performance · intertwined bodies and paddles" decoding="async" height="2048" loading="lazy" src="../assets/kraken/espacios-resonantes/28.webp" width="1365"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · simultaneous actions" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · simultaneous actions"><img alt="Performance · simultaneous actions" decoding="async" height="1365" loading="lazy" src="../assets/kraken/espacios-resonantes/19(5).webp" width="2048"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.471264fr) minmax(0,0.679688fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · movement under amber light" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · movement under amber light"><img alt="Performance · movement under amber light" decoding="async" height="1392" loading="lazy" src="../assets/kraken/espacios-resonantes/24.webp" width="2048"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · red light and architectural depth" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · red light and architectural depth"><img alt="Performance · red light and architectural depth" decoding="async" height="2048" loading="lazy" src="../assets/kraken/espacios-resonantes/23.webp" width="1392"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.507364fr) minmax(0,1.500366fr) minmax(0,0.666504fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · bodies, objects and blue light" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Performance · bodies, objects and blue light"><img alt="Performance · bodies, objects and blue light" decoding="async" height="1358" loading="lazy" src="../assets/kraken/espacios-resonantes/29.webp" width="2047"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Spatial detail · tennis balls and shadows" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Spatial detail · tennis balls and shadows"><img alt="Spatial detail · tennis balls and shadows" decoding="async" height="1365" loading="lazy" src="../assets/kraken/espacios-resonantes/34.webp" width="2048"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Architectural detail · concrete column" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Architectural detail · concrete column"><img alt="Architectural detail · concrete column" decoding="async" height="2048" loading="lazy" src="../assets/kraken/espacios-resonantes/35.webp" width="1365"></button></figure></div><header class="record-subhead" id="kraken-resonantes-setup" tabindex="-1"><h2>Setup / technical preparation</h2></header><div class="record-row" style="--record-columns:minmax(0,1.500366fr) minmax(0,0.666504fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Setup · collective technical work" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Setup · collective technical work"><img alt="Setup · collective technical work" decoding="async" height="1365" loading="lazy" src="../assets/kraken/espacios-resonantes/3.webp" width="2048"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Setup · electronic workstation" class="photo-open" data-caption="26 NOV 2022 / ESPACIOS RESONANTES · Setup · electronic workstation"><img alt="Setup · electronic workstation" decoding="async" height="2048" loading="lazy" src="../assets/kraken/espacios-resonantes/4.webp" width="1365"></button></figure></div><header class="record-subhead" id="kraken-resonantes-programme" tabindex="-1"><h2>Programme</h2></header><div class="record-row solo-document"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Espacios Resonantes · Festival poster" class="photo-open" data-caption="2022 / ESPACIOS RESONANTES · Festival poster"><img alt="Kraken poster for Espacios Resonantes, with violet and cyan lettering over a dark concrete wall and ladder." decoding="async" height="1080" loading="lazy" src="../assets/kraken/espacios-resonantes/programme-01.webp" width="1080"></button></figure></div><div class="record-return"><a href="#kraken-context">← Back to Kraken</a></div></div></div></section><section class="view record-view" data-parent-work="kraken" id="kraken-ceina" aria-labelledby="kraken-ceina-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#kraken-context">← Kraken</a>
+<header><p class="eyebrow">KRAKEN / PERFORMANCE</p><h1 id="kraken-ceina-title" tabindex="-1">CEINA</h1><p class="record-date">2023–2024 · Sala Under · Santiago, Chile</p><p class="record-intro">Three public performances. Individual dates pending confirmation.</p></header>
+<nav class="record-nav" aria-label="Kraken documentation"><a href="#kraken-process"><span>NAVE</span><small>2022</small></a><a href="#kraken-documentation"><span>Espacios Resonantes</span><small>2022</small></a><a href="#kraken-ceina" aria-current="page"><span>CEINA</span><small>2023–2024</small></a><a href="#kraken-mirabilia"><span>Mirabilia</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row" style="--record-columns:minmax(0,1.500000fr) minmax(0,1.500000fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · projected shadows and audience" class="photo-open" data-caption="2023–2024 / CEINA · Performance · projected shadows and audience"><img alt="Performance · projected shadows and audience" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-01.webp" width="1620"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Live sound and multimedia workstations" class="photo-open" data-caption="2023–2024 / CEINA · Live sound and multimedia workstations"><img alt="Live sound and multimedia workstations" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-02.webp" width="1620"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.500000fr) minmax(0,1.500000fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · paddle and ball under blue light" class="photo-open" data-caption="2023–2024 / CEINA · Performance · paddle and ball under blue light"><img alt="Performance · paddle and ball under blue light" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-03.webp" width="1620"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance and live audiovisual workstation" class="photo-open" data-caption="2023–2024 / CEINA · Performance and live audiovisual workstation"><img alt="Performance and live audiovisual workstation" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-04.webp" width="1620"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.500000fr) minmax(0,1.500000fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Detail · live electronic control" class="photo-open" data-caption="2023–2024 / CEINA · Detail · live electronic control"><img alt="Detail · live electronic control" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-05.webp" width="1620"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · three performers and projected court" class="photo-open" data-caption="2023–2024 / CEINA · Performance · three performers and projected court"><img alt="Performance · three performers and projected court" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-06.webp" width="1620"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.500000fr) minmax(0,1.500000fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · red light and projected grid" class="photo-open" data-caption="2023–2024 / CEINA · Performance · red light and projected grid"><img alt="Performance · red light and projected grid" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-07.webp" width="1620"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · bodies, light and audience" class="photo-open" data-caption="2023–2024 / CEINA · Performance · bodies, light and audience"><img alt="Performance · bodies, light and audience" decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/ceina-08.webp" width="1620"></button></figure></div><header class="record-subhead" id="kraken-ceina-programme" tabindex="-1"><h2>Programme</h2></header><div class="record-row" style="--record-columns:minmax(0,1.000000fr) minmax(0,1.000000fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Junio Inmersivo · CEINA poster" class="photo-open" data-caption="2023–2024 / CEINA · Junio Inmersivo poster"><img alt="Junio Inmersivo poster for Kraken at CEINA, advertising a rescheduled event for 30 June and 1 July at 20:00 in Sala Under." decoding="async" height="1080" loading="lazy" src="../assets/kraken/ceina/programme-01.webp" width="1080"></button></figure><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Kraken · Alternate CEINA poster" class="photo-open" data-caption="2023–2024 / CEINA · Alternate poster">
+        <img alt="Alternate Kraken poster for CEINA, with a bright paddle silhouette and a projected court. It advertises 30 June and 1 July at 20:00 in Sala Under." decoding="async" height="843" loading="lazy" src="../assets/kraken/ceina/57139EA4-B1EB-4FB1-8A42-4EBE7E60E630.webp" width="843">
+    </button>
+</figure></div>
+<section class="record-video" aria-labelledby="kraken-video-title">
+    <header class="record-subhead">
+        <h2 id="kraken-video-title">Documentary video</h2>
+        <p>Kraken · CEINA</p>
     </header>
+    <div class="record-video-controls">
+        <button type="button" data-youtube="aNIA69bOHY0" data-video-title="Kraken · CEINA" aria-controls="kraken-video-player" aria-expanded="false" hidden>Load video player</button>
+        <a href="https://www.youtube.com/watch?v=aNIA69bOHY0" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+    <div class="record-video-player" id="kraken-video-player"></div>
+</section>
+<div class="record-return"><a href="#kraken-context">← Back to Kraken</a></div></div></div></section><section class="view record-view" data-parent-work="kraken" id="kraken-mirabilia" aria-labelledby="kraken-mirabilia-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#kraken-context">← Kraken</a>
+<header><p class="eyebrow">KRAKEN / PERFORMANCE</p><h1 id="kraken-mirabilia-title" tabindex="-1">Mirabilia</h1><p class="record-date">5–6 September 2025 · Cuneo, Italy</p></header>
+<nav class="record-nav" aria-label="Kraken documentation"><a href="#kraken-process"><span>NAVE</span><small>2022</small></a><a href="#kraken-documentation"><span>Espacios Resonantes</span><small>2022</small></a><a href="#kraken-ceina"><span>CEINA</span><small>2023–2024</small></a><a href="#kraken-mirabilia" aria-current="page"><span>Mirabilia</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row" style="--record-columns:minmax(0,1.498829fr) minmax(0,1.498829fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · projected court and stage architecture" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Performance · projected court and stage architecture"><img alt="Performance · projected court and stage architecture" decoding="async" height="854" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-01.webp" width="1280"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · bodies and colour projections" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Performance · bodies and colour projections"><img alt="Performance · bodies and colour projections" decoding="async" height="854" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-02.webp" width="1280"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,0.667188fr) minmax(0,1.498829fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Detail · body, projection and electronic device" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Detail · body, projection and electronic device"><img alt="Detail · body, projection and electronic device" decoding="async" height="1280" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-03.webp" width="854"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · paddle and body-mounted device" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Performance · paddle and body-mounted device"><img alt="Performance · paddle and body-mounted device" decoding="async" height="854" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-04.webp" width="1280"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.498829fr) minmax(0,1.498829fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · simultaneous actions near the floor" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Performance · simultaneous actions near the floor"><img alt="Performance · simultaneous actions near the floor" decoding="async" height="854" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-05.webp" width="1280"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · collective movement and shadows" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Performance · collective movement and shadows"><img alt="Performance · collective movement and shadows" decoding="async" height="854" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-06.webp" width="1280"></button></figure></div>
+<div class="record-row"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance · projection, performers and audience" class="photo-open" data-caption="05–06 SEP 2025 / MIRABILIA · Performance · projection, performers and audience"><img alt="Performance · projection, performers and audience" decoding="async" height="854" loading="lazy" src="../assets/kraken/mirabilia/mirabilia-07.webp" width="1280"></button></figure></div><div class="record-return"><a href="#kraken-context">← Back to Kraken</a></div></div></div></section><section class="view record-view" data-parent-work="tractaro" id="tractaro-initiation" aria-labelledby="tractaro-initiation-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#tractaro-context">← Tráctaro</a>
+<header><p class="eyebrow">TRÁCTARO / PROCESS</p><h1 id="tractaro-initiation-title" tabindex="-1">Project initiation</h1><p class="record-date">2022 · Early sound research</p><p class="small">AI reconstruction based on two archival photographs.</p></header>
+<nav class="record-nav" aria-label="Tráctaro documentation"><a href="#tractaro-initiation" aria-current="page"><span>Project initiation</span><small>2022</small></a><a href="#tractaro-ceina"><span>CEINA</span><small>2023</small></a><a href="#tractaro-nave"><span>NAVE</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Early sound research, AI reconstruction" class="photo-open" data-caption="Early sound research · AI reconstruction based on two archival photographs."><img alt="Black-and-white diptych reconstructing two views of a collaborative sound rehearsal, with instruments and electronic devices arranged on the floor." decoding="async" height="1024" loading="lazy" src="../assets/tractaro/initiation/initiation-01.png" width="1535"></button></figure></div><div class="record-return"><a href="#tractaro-context">← Back to Tráctaro</a></div></div></div></section><section class="view record-view" data-parent-work="tractaro" id="tractaro-ceina" aria-labelledby="tractaro-ceina-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#tractaro-context">← Tráctaro</a>
+<header><p class="eyebrow">TRÁCTARO / NOCHE DE PERFORMANCE</p><h1 id="tractaro-ceina-title" tabindex="-1">CEINA</h1><p class="record-date">2023 · Santiago, Chile</p></header>
+<nav class="record-nav" aria-label="Tráctaro documentation"><a href="#tractaro-initiation"><span>Project initiation</span><small>2022</small></a><a href="#tractaro-ceina" aria-current="page"><span>CEINA</span><small>2023</small></a><a href="#tractaro-nave"><span>NAVE</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row" style="--record-columns:minmax(0,1.500366fr) minmax(0,1.500366fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performance space and audience" class="photo-open" data-caption="CEINA, 2023 · Performance space and audience"><img alt="Performance space and audience" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/ceina/ceina-02.webp" width="2048"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Voice and microphone" class="photo-open" data-caption="CEINA, 2023 · Voice and microphone"><img alt="Voice and microphone" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/ceina/ceina-03.webp" width="2048"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.500366fr) minmax(0,1.501466fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performer in amber light" class="photo-open" data-caption="CEINA, 2023 · Performer in amber light"><img alt="Performer in amber light" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/ceina/ceina-04.webp" width="2048"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Collective bodily configuration" class="photo-open" data-caption="CEINA, 2023 · Collective bodily configuration"><img alt="Collective bodily configuration" decoding="async" height="1364" loading="lazy" src="../assets/tractaro/ceina/ceina-05.webp" width="2048"></button></figure></div>
+<div class="record-row" style="--record-columns:minmax(0,1.500366fr) minmax(0,1.500366fr)"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Performers moving through the space" class="photo-open" data-caption="CEINA, 2023 · Performers moving through the space"><img alt="Performers moving through the space" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/ceina/ceina-06.webp" width="2048"></button></figure><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Bodies and silhouettes" class="photo-open" data-caption="CEINA, 2023 · Bodies and silhouettes"><img alt="Bodies and silhouettes" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/ceina/ceina-07.webp" width="2048"></button></figure></div>
+<div class="record-row"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Collective gesture" class="photo-open" data-caption="CEINA, 2023 · Collective gesture"><img alt="Collective gesture" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/ceina/ceina-08.webp" width="2048"></button></figure></div><div class="record-return"><a href="#tractaro-context">← Back to Tráctaro</a></div></div></div></section><section class="view record-view" data-parent-work="tractaro" id="tractaro-nave" aria-labelledby="tractaro-nave-title" hidden><div class="record-layout"><aside class="record-side"><a class="record-back" href="#tractaro-context">← Tráctaro</a>
+<header><p class="eyebrow">TRÁCTARO / OPEN PROCESS</p><h1 id="tractaro-nave-title" tabindex="-1">NAVE</h1><p class="record-date">13 March 2025 · Santiago, Chile</p></header>
+<nav class="record-nav" aria-label="Tráctaro documentation"><a href="#tractaro-initiation"><span>Project initiation</span><small>2022</small></a><a href="#tractaro-ceina"><span>CEINA</span><small>2023</small></a><a href="#tractaro-nave" aria-current="page"><span>NAVE</span><small>2025</small></a></nav></aside><div class="record-content"><div class="record-row"><figure class="photo record-photo"><button aria-haspopup="dialog" aria-label="Enlarge: Collective performance and audience" class="photo-open" data-caption="13 MAR 2025 / NAVE · Collective performance and audience"><img alt="Collective performance and audience" decoding="async" height="1365" loading="lazy" src="../assets/tractaro/nave/nave-01.webp" width="2048"></button></figure></div>
+<div class="record-row portrait-group trio" style="--record-columns:minmax(0,0.666504fr) minmax(0,0.666504fr) minmax(0,0.666504fr);--record-pair-columns:minmax(0,0.666504fr) minmax(0,0.666504fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Voice and written score" class="photo-open" data-caption="13 MAR 2025 / NAVE · Voice and written score"><img alt="Voice and written score" decoding="async" height="2048" loading="lazy" src="../assets/tractaro/nave/nave-02.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Microphone and electric guitar" class="photo-open" data-caption="13 MAR 2025 / NAVE · Microphone and electric guitar"><img alt="Microphone and electric guitar" decoding="async" height="2048" loading="lazy" src="../assets/tractaro/nave/nave-03.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Percussion and movement" class="photo-open" data-caption="13 MAR 2025 / NAVE · Percussion and movement"><img alt="Percussion and movement" decoding="async" height="2048" loading="lazy" src="../assets/tractaro/nave/nave-04.webp" width="1365"></button></figure></div>
+<div class="record-row portrait-group trio" style="--record-columns:minmax(0,0.666504fr) minmax(0,0.666504fr) minmax(0,0.666504fr);--record-pair-columns:minmax(0,0.666504fr) minmax(0,0.666504fr)"><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Body movement and electronic workstation" class="photo-open" data-caption="13 MAR 2025 / NAVE · Body movement and electronic workstation"><img alt="Body movement and electronic workstation" decoding="async" height="2048" loading="lazy" src="../assets/tractaro/nave/nave-05.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Collective movement in the performance space" class="photo-open" data-caption="13 MAR 2025 / NAVE · Collective movement in the performance space"><img alt="Collective movement in the performance space" decoding="async" height="2048" loading="lazy" src="../assets/tractaro/nave/nave-06.webp" width="1365"></button></figure><figure class="photo record-photo portrait"><button aria-haspopup="dialog" aria-label="Enlarge: Movement and audience in close proximity" class="photo-open" data-caption="13 MAR 2025 / NAVE · Movement and audience in close proximity"><img alt="Movement and audience in close proximity" decoding="async" height="2048" loading="lazy" src="../assets/tractaro/nave/nave-07.webp" width="1365"></button></figure></div><div class="record-return"><a href="#tractaro-context">← Back to Tráctaro</a></div></div></div></section><section class="view record-view" data-parent-work="nadan" id="nadan-guanaqueros" aria-labelledby="nadan-guanaqueros-title" hidden>
+    <div class="record-layout">
+        <aside class="record-side">
+            <a class="record-back" href="#nadan-guanaqueros-entry">← NaDaN</a>
+            <header>
+                <p class="eyebrow">NaDaN / FIELDWORK</p>
+                <h1 id="nadan-guanaqueros-title" tabindex="-1">Guanaqueros</h1>
+                <p class="record-date">August 2023 · Guanaqueros, Chile</p>
+            </header>
+            <nav class="record-nav" aria-label="Guanaqueros documentation">
+                <a href="#nadan-process"><span>Process</span></a>
+                <a href="#nadan-encounter"><span>Encounter</span></a>
+            </nav>
+            <p class="small nadan-record-credits">Julia Rhizoma — Visual Art<br>Laika Rei — Sound Art</p>
+        </aside>
+        <div class="record-content">
+            <header class="record-subhead" id="nadan-process" tabindex="-1"><h2>Process</h2></header>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.760456fr) minmax(0,0.562500fr)"><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Root emerging from the sand" class="photo-open" data-caption="GUANAQUEROS · Root emerging from the sand">
+        <img alt="A section of the root protrudes from the sand amid footprints and long shadows." decoding="async" height="2630" loading="lazy" src="../assets/nadan/guanaqueros/root_1.webp" width="2000">
+    </button>
+</figure><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Excavated root and surrounding terrain" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Excavated root and surrounding terrain">
+        <img alt="Excavated root and surrounding terrain" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/IMG_4320.webp" width="1152">
+    </button>
+</figure></div>
+<div class="record-row portrait-group trio" style="--record-columns:minmax(0,0.562500fr) minmax(0,0.553711fr) minmax(0,0.562500fr);--record-pair-columns:minmax(0,0.562500fr) minmax(0,0.553711fr)"><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Contact with a feather" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Contact with a feather">
+        <img alt="Contact with a feather" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/IMG_4181.webp" width="1152">
+    </button>
+</figure><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: At the exposed root" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · At the exposed root">
+        <img alt="At the exposed root" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/Root+J_10_print.webp" width="1134">
+    </button>
+</figure><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Body resting against the root" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Body resting against the root">
+        <img alt="Body resting against the root" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/IMG_4323.webp" width="1152">
+    </button>
+</figure></div>
+            <header class="record-subhead" id="nadan-encounter" tabindex="-1"><h2>Encounter</h2></header>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.573730fr) minmax(0,0.562012fr)"><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Root and coastal horizon" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Root and coastal horizon">
+        <img alt="Root and coastal horizon" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/Root+J_2_print.webp" width="1175">
+    </button>
+</figure><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Close contact with wood" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Close contact with wood">
+        <img alt="Close contact with wood" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/Root+J_print.webp" width="1151">
+    </button>
+</figure></div>
+<div class="record-row portrait-group" style="--record-columns:minmax(0,0.556641fr) minmax(0,0.562500fr)"><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Body within the excavated space" class="photo-open" data-caption="AUG 2023 / GUANAQUEROS · Body within the excavated space">
+        <img alt="Body within the excavated space" decoding="async" height="2048" loading="lazy" src="../assets/nadan/guanaqueros/Root+J_6_print.webp" width="1140">
+    </button>
+</figure><figure class="photo record-photo">
+    <button aria-haspopup="dialog" aria-label="Enlarge: Figure resting against the root" class="photo-open" data-caption="GUANAQUEROS · Figure resting against the root">
+        <img alt="A figure leans against the root in the shadow of the excavation, with one arm hanging down." decoding="async" height="1472" loading="lazy" src="../assets/nadan/guanaqueros/CEA41A72-E339-40D8-ACF4-3F274DE0486E.jpg" width="828">
+    </button>
+</figure></div>
+            <div class="record-return"><a href="#nadan-guanaqueros-entry">← Back to NaDaN</a></div>
+        </div>
+    </div>
+</section>
+<section class="view record-view" data-parent-work="nadan" id="nadan-audiovisual-studies" aria-labelledby="nadan-audiovisual-studies-title" hidden>
+    <div class="record-layout">
+        <aside class="record-side">
+            <a class="record-back" href="#nadan-audiovisual-studies-entry">← NaDaN</a>
+            <header>
+                <p class="eyebrow">NADAN / COMPOSITION</p>
+                <h1 id="nadan-audiovisual-studies-title" tabindex="-1">Audiovisual composition</h1>
+                <p class="record-date">2023–2024</p>
+                <p class="record-intro">Sound and moving-image composition developed from field recordings and visual material gathered in Guanaqueros.</p>
+            </header>
+            <nav class="record-nav" aria-label="NaDaN documentation">
+                <a href="#nadan-guanaqueros"><span>Guanaqueros</span><small>2023</small></a>
+                <a href="#nadan-audiovisual-studies" aria-current="page"><span>Audiovisual composition</span><small>2023–2024</small></a>
+                <a href="#nadan-into-the-wild"><span>Into the Wild</span><small>2024</small></a>
+            </nav>
+            <p class="small nadan-record-credits">Julia Rhizoma — Visual Art<br>Laika Rei — Sound Art</p>
+        </aside>
+        <div class="record-content">
+            <div class="study-videos">
+                <video class="study-video" controls preload="none" playsinline width="720" height="1280" poster="../assets/nadan/audiovisual-studies/audiovisual-study-01.jpg" aria-label="NaDaN — Audiovisual study 1">
+                    <source src="../assets/nadan/audiovisual-studies/audiovisual-study-01.mp4" type="video/mp4">
+                    <a href="../assets/nadan/audiovisual-studies/audiovisual-study-01.mp4">Open audiovisual study (MP4)</a>
+                </video>
+                <video class="study-video" controls preload="none" playsinline width="1080" height="1920" poster="../assets/nadan/audiovisual-studies/audiovisual-study-r25.jpg" aria-label="NaDaN — Audiovisual study 2">
+                    <source src="https://media.laikarei.com/nadan/NaDaN-R25-web.mp4" type="video/mp4">
+                    <a href="https://media.laikarei.com/nadan/NaDaN-R25-web.mp4">Open audiovisual study (MP4)</a>
+                </video>
+            </div>
+            <div class="record-return"><a href="#nadan-audiovisual-studies-entry">← Back to NaDaN</a></div>
+        </div>
+    </div>
+</section>
+<section class="view record-view" data-parent-work="nadan" id="nadan-into-the-wild" aria-labelledby="nadan-into-the-wild-title" hidden>
+    <div class="record-layout">
+        <aside class="record-side">
+            <a class="record-back" href="#nadan-into-the-wild-entry">← NaDaN</a>
+            <header>
+                <h1 id="nadan-into-the-wild-title" tabindex="-1">Into the Wild</h1>
+                <p class="record-date">2024 · Hohenloher Kunstverein, Langenburg, Germany.</p>
+                <p class="record-intro">Installation comprising sculptural elements, suspended threads and a ten-minute silent video. The exhibition included a live sound performance by Laika Rei, developed from recordings made in Guanaqueros.</p>
+                <p class="small record-reference"><a href="https://juliarhizoma.net/portfolio/nadan-into-the-wild/" rel="noopener" target="_blank">Exhibition documentation ↗</a></p>
+            </header>
+            <nav class="record-nav" aria-label="NaDaN documentation">
+                <a href="#nadan-guanaqueros"><span>Guanaqueros</span><small>2023</small></a>
+                <a href="#nadan-audiovisual-studies"><span>Audiovisual composition</span><small>2023–2024</small></a>
+                <a href="#nadan-into-the-wild" aria-current="page"><span>Into the Wild</span><small>2024</small></a>
+            </nav>
+            <p class="small nadan-record-credits">Julia Rhizoma — Visual Art<br>Laika Rei — Sound Art</p>
+        </aside>
+        <div class="record-content">
+            <div class="record-row">
+                <figure class="photo record-photo">
+                    <button class="photo-open" aria-haspopup="dialog" aria-label="Enlarge: Vertical monitor and sculptural elements">
+                        <img src="../assets/nadan/into-the-wild/IMG_8510.webp" width="2268" height="4032" alt="Vertical monitor and sculptural elements" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+                <figure class="photo record-photo">
+                    <button class="photo-open" aria-haspopup="dialog" aria-label="Enlarge: Wood, stone and suspended threads">
+                        <img src="../assets/nadan/into-the-wild/IMG_8518.webp" width="2268" height="4032" alt="Wood, stone and suspended threads" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+            </div>
+            <div class="record-row">
+                <figure class="photo record-photo">
+                    <button class="photo-open" aria-haspopup="dialog" aria-label="Enlarge: Detail of a wooden sculpture among threads">
+                        <img src="../assets/nadan/into-the-wild/IMG_8516.webp" width="2268" height="4032" alt="Detail of a wooden sculpture among threads" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+                <figure class="photo record-photo">
+                    <button class="photo-open" aria-haspopup="dialog" aria-label="Enlarge: Graphic work with overlapping circles">
+                        <img src="../assets/nadan/into-the-wild/IMG_8517.webp" width="2268" height="4032" alt="Graphic work with overlapping circles" loading="lazy" decoding="async">
+                    </button>
+                </figure>
+            </div>
+            <div class="record-return"><a href="#nadan-into-the-wild-entry">← Back to NaDaN</a></div>
+        </div>
+    </div>
+</section>
+</main></div><dialog aria-label="Full-size photograph"><div class="viewer-top"><span>Documentation</span><div><button aria-pressed="false" class="zoom">1:1</button> <button class="close">Close ×</button></div></div><div class="viewer-stage" tabindex="0"><img alt="" class="viewer-image"/></div></dialog><script>
+const views = [...document.querySelectorAll('.view')];
+const dialog = document.querySelector('dialog'), image = dialog.querySelector('img'), stage = dialog.querySelector('.viewer-stage'), zoom = dialog.querySelector('.zoom');
+let opener = null;
+let current = document.getElementById('index');
 
-</body>
-</html>
+function route() {
+    const hash = location.hash;
+    let id;
+    try {
+        id = decodeURIComponent(hash.slice(1));
+    } catch {
+        id = '';
+    }
+    const target = document.getElementById(id);
+    const targetView = target?.closest('.view');
+    const view = targetView || document.getElementById('index');
+    const section = targetView && target !== view ? target : null;
+    const changed = current !== view || view.hidden;
+    const returnLink = current.dataset.parentWork === view.id
+        ? section?.querySelector('a.record-link[href="#' + current.id + '"]')
+        : null;
+
+    current = view;
+    const parentWork = view.dataset.parentWork || view.id;
+    document.body.dataset.work = parentWork;
+    document.body.dataset.view = view.id;
+    views.forEach(item => item.hidden = item !== view);
+    document.querySelectorAll('.global a[data-work]').forEach(link => {
+        if (link.dataset.work === parentWork) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+    });
+    if (dialog.open) dialog.close();
+
+    let focusTarget = changed ? view.querySelector('h1') : null;
+    if (section) {
+        let detail = section.closest('details');
+        while (detail) {
+            detail.open = true;
+            detail = detail.parentElement.closest('details');
+        }
+        focusTarget = returnLink || (section.matches('details') ? section.querySelector('summary') : section);
+    }
+    if (focusTarget) {
+        if (!focusTarget.matches('a, button, summary, [tabindex]')) focusTarget.tabIndex = -1;
+        focusTarget.focus({preventScroll: true});
+    }
+
+    requestAnimationFrame(() => {
+        if (location.hash !== hash) return;
+        if (section) section.scrollIntoView({block: 'start', behavior: 'instant'});
+        else window.scrollTo({top: 0, behavior: 'instant'});
+    });
+    return focusTarget;
+}
+window.addEventListener('hashchange',route);
+const studyRecord = document.getElementById('nadan-audiovisual-studies');
+const studyVideos = studyRecord.querySelectorAll('.study-video');
+studyVideos.forEach(video => {
+    video.addEventListener('play', () => {
+        if (video.paused) return;
+        studyVideos.forEach(other => {
+            if (other !== video && !other.paused) other.pause();
+        });
+    });
+});
+window.addEventListener('hashchange', () => {
+    if (studyRecord.hidden) studyVideos.forEach(video => video.pause());
+});
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}});
+function fit(){if(!dialog.classList.contains('natural')){image.style.width=Math.min(image.naturalWidth||1,Math.max(1,stage.clientWidth-24),Math.max(1,stage.clientHeight-24)*(image.naturalWidth||1)/(image.naturalHeight||1))+'px';image.style.height='auto'}else{image.style.width='auto';image.style.height='auto'}}
+function setNatural(n){dialog.classList.toggle('natural',n);zoom.textContent=n?'Fit to screen':'1:1';zoom.setAttribute('aria-pressed',String(n));stage.scrollTop=stage.scrollLeft=0;fit()}
+document.querySelectorAll('.photo-open').forEach(b=>b.addEventListener('click',()=>{opener=b;image.src=b.querySelector('img').src;image.alt=b.querySelector('img').alt;dialog.showModal();document.body.classList.add('viewing');setNatural(false);dialog.querySelector('.close').focus()}));image.addEventListener('load',fit);window.addEventListener('resize',()=>{if(dialog.open)fit()});zoom.addEventListener('click',()=>setNatural(!dialog.classList.contains('natural')));dialog.querySelector('.close').addEventListener('click',()=>dialog.close());stage.addEventListener('click',e=>{if(e.target===stage)dialog.close()});dialog.addEventListener('close', () => {
+    if (dialog.open) return;
+    document.body.classList.remove('viewing');
+    if (opener && !opener.closest('.view')?.hidden) opener.focus({preventScroll: true});
+    opener = null;
+});
+const initialFocus = route();
+const initialHash = location.hash;
+function restoreInitialFocus() {
+    if (location.hash === initialHash && document.activeElement === document.body) {
+        initialFocus?.focus({preventScroll: true});
+    }
+}
+document.addEventListener('DOMContentLoaded', restoreInitialFocus, {once: true});
+window.addEventListener('pageshow', restoreInitialFocus, {once: true});
+</script>
+<script>document.querySelectorAll('.cover-photo img').forEach(img=>{const missing=()=>{img.parentElement.classList.add('unavailable');img.parentElement.querySelector('.cover-fallback').hidden=false;};img.addEventListener('error',missing);if(img.complete&&!img.naturalWidth)missing();});</script>
+
+<script>
+(()=>{const links=[...document.querySelectorAll('#index [data-preview-work]')], covers=[...document.querySelectorAll('#index [data-cover-work]')];
+function show(work){covers.forEach(f=>{f.hidden=f.dataset.coverWork!==work;});}
+for(const link of links){link.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')show(link.dataset.previewWork)});link.addEventListener('focus',()=>show(link.dataset.previewWork));}
+show('kraken');
+})();
+</script>
+
+<script>
+document.querySelectorAll('.record-video [data-youtube]').forEach(button => {
+    const player = document.getElementById(button.getAttribute('aria-controls'));
+    const view = button.closest('.view');
+
+    function closePlayer() {
+        player.replaceChildren();
+        button.setAttribute('aria-expanded', 'false');
+        button.textContent = 'Load video player';
+    }
+
+    button.addEventListener('click', () => {
+        if (player.firstElementChild) {
+            closePlayer();
+            return;
+        }
+
+        const iframe = document.createElement('iframe');
+        iframe.title = button.dataset.videoTitle;
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + button.dataset.youtube + '?playsinline=1';
+        iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+        iframe.allow = 'encrypted-media; picture-in-picture; fullscreen';
+        iframe.allowFullscreen = true;
+        player.append(iframe);
+        button.setAttribute('aria-expanded', 'true');
+        button.textContent = 'Close video player';
+    });
+
+    window.addEventListener('hashchange', () => {
+        if (view.hidden && player.firstElementChild) closePlayer();
+    });
+    button.hidden = false;
+});
+</script>
+</body></html>

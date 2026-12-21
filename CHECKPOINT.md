@@ -231,6 +231,37 @@ The web development session closed on 2026-12-16. The current local version on `
 - Increased the desktop player width to a 340 px maximum while retaining the existing gutter, 9:16 ratio and mobile stack. Starting either player pauses the other without resetting its position. Verified playback and resumption in both directions in Brave at 320, 850, 851 and 1440 CSS px.
 - Approved for local consolidation on `gestural-01`. The commit scope is the NaDaN record, R2 integration, both JPEG posters and the media ignore rules. Both MP4 files remain outside Git. The original 60-second study still needs its own R2 object before publication.
 
+## A01–A11 · About / Contact
+
+- Applied the supplied biography and Archive introduction, kept the practice subtitle, and removed the redundant location labels and Archive eyebrow. Contact now starts with the existing public email and retains Instagram, Bandcamp and SoundCloud.
+- DLA shows 2007. Selected press lists 2011 and 2014 as separate documented years. The historical entries, reference URLs and portrait remain in place.
+- Verified the section in Brave at 320, 700, 701 and 1440 CSS px, including the layout at the 700 px breakpoint and the contact order.
+- A11 identifies the artist behind Laika Rei in the biographical lead only. The site title, archival names, institutional references and credits retain their original wording. Verified the new lead at 320, 700, 701 and 1440 CSS px in Brave.
+- Refined the About opening to place the identity and practice dates under the title, with the supplied disciplinary statement and three biographical paragraphs in the adjoining column. Archive, Contact and the portrait remain in place. Verified the responsive hierarchy and balanced statement wrapping in Brave at seven widths from 320 to 1440 CSS px.
+
+## NaDaN · Into the Wild
+
+- Added the independent `#nadan-into-the-wild` record with the supplied exhibition description, existing exhibition reference, shared sidebar navigation and return links. The NaDaN chronology and Audiovisual composition sidebar open the record. The project and all three records use the approved Visual Art and Sound Art credits.
+- The Downloads originals were HEIC. Exported WebP derivatives at their original 2268 × 4032 resolution, with no cropping. Verified the visual sequence as IMG_8510 (monitor), IMG_8518 (wood, stone and threads), IMG_8516 (sculptural detail) and IMG_8517 (graphic work). The shared viewer serves the full-size WebPs.
+- Verified direct entry, navigation and return focus, photo viewer and the one- to two-column gallery at 320, 768, 850, 851 and 1440 CSS px in Brave.
+- Before publication, upload the first Audiovisual composition video to Cloudflare R2 and verify all production media URLs. The definitive ten-minute video installation is reserved for a later iteration.
+
+## Prepublication candidate · gestural-01
+
+- Included the four Into the Wild WebPs and the monochrome favicon in the candidate. Updated the public browser title, biography-derived description and Open Graph card. The card uses the existing authorized portrait at `/assets/bio_laika.png`. Recorded the artist’s publication authorization in CURATORIAL.md and added Tommaso Gallina’s credit at the end of the Udine concert gallery.
+- Rehearsed the site from `http://127.0.0.1:8875/` using a local copy with `prototype/index.html` at the root. All 97 candidate files returned HTTP 200. The historical Bio, FUNA and Contact pages and their stylesheet match the existing site. Verified the document routes, heading and return focus, Enter and Escape in the photo viewer, and both MP4s using the production R25 source and the local backup for the first study. The rehearsal contains no MP4 files.
+- Manual prepublication actions: upload `assets/nadan/audiovisual-studies/audiovisual-study-01.mp4` (18,673,735 bytes) to R2 bucket `laikarei-media` with key `nadan/audiovisual-study-01.mp4` and `Content-Type: video/mp4`. Confirm Bandcamp playback and the two Instagram destinations in a regular browser. The Bandcamp release links responded in automated checks; both YouTube embeds reproduced in the root rehearsal.
+- After approval, confirm the GitHub Pages publishing source and preserve the working baseline `7b97348`. Publish the root entry and required assets in one reversible change, retaining the existing `CNAME`, DNS, R2 configuration and historical HTML paths. If the public smoke test fails, revert that release commit on the publishing branch and verify the restored site over HTTPS.
+
+## Release candidate v1.0 · gestural-01
+
+- The approved prototype is now the root `index.html`. The `/prototype/` entry forwards query parameters and fragments to the root. Historical Bio, FUNA and Contact, their stylesheet and `CNAME` match the currently published files. The FUNA release module includes the cover from the matching local PNG, exported as a 768 × 768 lossless WebP (622,546 bytes). The Udine hero, release copy and Bandcamp embed remain in place.
+- The first NaDaN study is served directly from the single versioned MP4 exception in `.gitignore` (18,673,735 bytes). This supersedes its earlier R2 upload requirement. R25 remains on `media.laikarei.com`. No master was added to Git.
+- The definitive local preview is `http://127.0.0.1:8001/`. Checked 99 HTTP routes and assets, 90 internal fragments and 17 views at 320, 768 and 1440 CSS px. Both MP4s played and sought by byte range at 320 and 1440 CSS px. Checked the FUNA module at six widths and verified keyboard opening, Escape, return focus and the compatibility redirect.
+- GitHub Pages run 29651787089 built and deployed `main` at `7b97348` successfully. The commit has its site entry at the repository root and no `docs` source. The live homepage, historical pages and stylesheet match that commit byte for byte. Preserve it as the local rollback tag `rollback-pre-v1.0`. The current Pages settings screen remains to be confirmed with account access before publishing.
+- Prepublication gates: get final approval, confirm the active Pages source settings and confirm Bandcamp playback in a regular browser. If the eventual release fails its public smoke test, revert the release change on the publishing branch and check the restored HTTPS routes against the rollback reference.
+- Second iteration: the definitive Into the Wild video installation, outstanding photographer attributions and responsive image derivatives. Keep the approved publication authorization and existing credits in CURATORIAL.md.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
