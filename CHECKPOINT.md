@@ -292,6 +292,30 @@ The web development session closed on 2026-12-16. The current local version on `
 - Verified navigation, return focus and scroll, browser history and photo-viewer focus across all 18 views at 320, 390, 768 and 1440 px in local browser tests. The Instagram in-app browser on iOS remains to be verified on device.
 - Release tag `v1.0.2` identifies this focus hotfix on the GitHub Pages `main` / root source. `v1.0.1` and `rollback-pre-v1.0` remain available.
 
+## EDITORIAL_REFINEMENT_002 · P1 and P2
+
+- Local baseline is `gestural-01` at `e7c20ac`, the known published v1.0.2. The rollback tag `rollback-pre-v1.0` resolves to `7b97348`. No commit or publication.
+- P1. Unified Instagram in the 18-view site and historical Contact. The artist’s Bandcamp album remains the listening destination, and the H-4 link identifies the label edition in the release chronology. Instagram, the artist’s Bandcamp album and SoundCloud returned HTTP 200. SoundCloud resolves to the FUNA profile. The public mailto matches the curatorial record and historical Contact. Mail delivery was outside the check.
+- Tommaso Gallina’s credit appears only under the Udine live photographs. Confirm the Udine session, Kraken and Tráctaro records, NaDaN’s Guanaqueros and Into the Wild selections, and the About and Press portraits. Keep Felipe Mardones’s general festival credit distinct from attribution of the specific Kraken photographs. The Espacios Resonantes HTML has 11 photographs and a programme poster. The curatorial record’s count of 12 photographs needs reconciliation.
+- P2. Removed 45 oblique arrows from link text and kept the functional return arrows. The comparison at `/prototype/editorial-links.html` uses five real links per surface for each alternative. Global typography awaits approval.
+- Static checks passed for all 18 views, 96 internal links, the link samples and the original press file. The homepage, historical Contact, comparison and press file returned HTTP 200 locally. The six-width browser audit follows approval and integration of the editorial proposals.
+
+## EDITORIAL_REFINEMENT_002 · Integration and consolidated validation
+
+- Applied the approved fine underline to editorial links, including record labels and social links. Navigation retains its existing hover, focus and current-view treatments. The comparison is now in the Git-ignored development file `.development/editorial-links.html`, outside the public candidate.
+- Removed the four numbered work headings, aligned subtitle and metadata order, and named documentary links by content. Applied the approved second sentence in FUNA’s album description and the Development and Early sound research labels. Kept the approved Tráctaro and NaDaN wording. Corrected the Espacios Resonantes inventory and recorded open attribution in CURATORIAL.md.
+- Added the homepage canonical for `https://laikarei.com/`. Work-specific Open Graph pages are deferred to Gesture 02 / v2.0. Press photos retains the original download and contextual return.
+- The consolidated Brave audit passed 108 combinations of 18 views at 320, 390, 768, 850, 851 and 1440 CSS px, without horizontal overflow. Verified 96 internal links, light and dark contrast, native keyboard focus, emulated touch navigation, browser history and contextual returns, 10 gallery viewers, and the original press file through a browser download.
+- Both MP4s played and sought in Brave with HTTP 206. Both YouTube embeds loaded with HTTP 200, tore down on departure and advanced playback when started from the embedded player in automation. Physical touch devices, the Instagram in-app browser and real screen readers remain outside this run.
+- Candidate awaits final approval on `gestural-01`. No commit, push or deployment.
+
+## v1.1.0 · Final candidate
+
+- Guanaqueros now shares the three-record navigation used by the other NaDaN records. Removed the duplicate Process and Encounter navigation. The existing headings still anchor `#nadan-process` and `#nadan-encounter` in the continuous nine-photo sequence, with the original captions, credits, grid and viewer.
+- About / Contact keeps the general address, Instagram, Bandcamp and Press photos, and uses the Mastodon profile already linked from historical Contact. FUNA has its own visible mailto alongside Instagram, Bandcamp and SoundCloud. Historical Contact keeps the general address.
+- Incremental Brave checks at 320, 390 and 1440 CSS px passed for both historical fragments, focus and scroll, navigation between NaDaN records, browser history, the viewer and contextual returns, the two contact lists and horizontal overflow. All nine Guanaqueros photographs matched their local bytes over HTTP. Reviewed the Guanaqueros layout at 390 and 1440 px. Mail delivery, physical devices, Instagram’s in-app browser and real screen readers were outside this check.
+- Review at `http://127.0.0.1:8011/`. The v1.1.0 candidate remains on `gestural-01` pending explicit publication approval.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

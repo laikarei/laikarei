@@ -31,16 +31,16 @@ Gesture 02.9 incorporates the work introduction, the sound design description an
 
 Gesture 02.23 gives NAVE, Espacios Resonantes, CEINA and Mirabilia separate records and places one Espacios Resonantes photograph in the work opening.
 
-- 2018. Project initiation and device development.
+- 2018. Conceptual development and sonic device design.
 - 2022. Technical residency at NAVE, Santiago. The local archive contains eight photographs of devices, scores and the working environment from Gesture 01.12. Gesture 02.9 links directly to the project residency. [Kraken at NAVE](https://nave.io/residencia/kraken/) · [Earlier NAVE archive reference](https://nave.io/artista/pedro-tugas/)
-- 26 November 2022. Site-specific performance in the Quinta Bella underground reservoir in Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation at the first Espacios Resonantes festival. The local archive contains twelve photographs of the performance, site and setup. Programme contains the supplied festival poster for Kraken. The entry includes the official documentary references and has no sound recording. [Festival programme](https://mathiasklenner.com/i-festival-espacios-resonantes/) · [Festival dossier](https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11)
+- 26 November 2022. Site-specific performance in the Quinta Bella underground reservoir in Recoleta, Santiago, as part of the Laboratory for Sonic and Spatial Experimentation at the first Espacios Resonantes festival. The local archive contains 11 photographs of the performance, site and setup, and one festival poster for Kraken under Programme. The entry includes the official documentary references and has no sound recording. [Festival programme](https://mathiasklenner.com/i-festival-espacios-resonantes/) · [Festival dossier](https://images.adsttc.com/submissions/events/pdf_file/8619/dossier_ER.pdf#page=11)
 - 2023–2024. Three public performances at CEINA, Sala Under, Santiago. Individual dates await confirmation. The record retains the eight photographs from Gesture 02.9. The *Junio Inmersivo* poster and the alternate Kraken poster appear together under Programme and advertise the same dates, 30 June and 1 July.
 - 5–6 September 2025. Mirabilia / Focus Chile, Cuneo. Gesture 02.9 adds seven photographs. [Festival documentation](https://www.festivalmirabilia.it/evento/kraken/2025-09-06/)
 
 ## Tráctaro
 2022–2025, Colectivo CKA, Santiago. Laika Rei contributed to conceptual development, sonic device design and sound performance. The work explores language and bodily articulation through phonetic fragmentation and noise. The sound composition section in Gesture 02.23 cites Colectivo CKA’s *Tráctaro / Propuesta de dirección y diseño integral*, pp. 11–15 and 22–26.
 
-- 2022. Project initiation and device development. The separate record includes a diptych labelled as an AI reconstruction based on two archival photographs.
+- 2022. Conceptual development and sonic device design with Colectivo CKA. The Early sound research record includes a diptych labelled as an AI reconstruction based on two archival photographs.
 - 2023. Noche de Performance at CEINA. The approved CEINA image serves as the index preview and work opening. The separate CEINA record has seven photographs.
 - 1 June 2024. Noche de Performance at GAM, Visual Arts Hall.
 - March 2025. NAVE / Artes Vivas creation residency, with a public opening on 13 March. The separate NAVE record has seven photographs. [Residency documentation](https://nave.io/residencia/proyecto-tractaro/)
@@ -69,7 +69,8 @@ Gesture 02.23 includes the supplied cropped monochrome portrait of Laika Rei.
 - FUNA Udine documentation. Confirm photographic credits for the Collective Production Session photographs. The concert credit and authorization for both sides of the session invitation are recorded above.
 - FUNA Udine audio. Select and export the proposed continuous studio render of about ten minutes and identify it as a studio/session render.
 - Kraken. Confirm photographic credits for NAVE, Espacios Resonantes, CEINA and Mirabilia. The Espacios Resonantes programme lists Felipe Mardones for festival photography. Attribution for the specific WebPs remains pending. The 2025 dossier supplies production credits, which remain subject to editorial review. [Festival programme and credits](https://mathiasklenner.com/i-festival-espacios-resonantes/)
-- NaDaN and About. Confirm attribution for the nine photographs in the Guanaqueros record, the shared index and opening cover, and the cropped About portrait.
+- NaDaN. Confirm attribution for the nine Guanaqueros photographs, the shared index and opening cover, and the four photographs in the Into the Wild record.
+- About and Press. Confirm attribution for the cropped About portrait and the original press photograph `IMG_0863.JPG`.
 - Kraken video references. Confirm the editorial status of the NAVE residency video and the CEINA full performance link supplied in Gesture 02.9. [NAVE video](https://youtu.be/yDiQVdObsYo) · [CEINA video](https://www.youtube.com/watch?v=WEg6PlF1Am8)
 - Kraken programme documents. Verify attribution for both CEINA posters and the 2022 Espacios Resonantes festival poster.
-- Tráctaro. Confirm attribution for the CEINA and NAVE photographs and verify the underlying archival photographs for the labelled Project initiation reconstruction. Full credits await review.
+- Tráctaro. Confirm attribution for the CEINA and NAVE photographs and verify the underlying archival photographs for the labelled reconstruction in Early sound research. Full credits await review.
