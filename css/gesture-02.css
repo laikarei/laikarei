@@ -148,7 +148,7 @@ body[data-margins="compact"] :is(.global > .mark, .discrete-toggle, #index-title
     position: relative;
     inset-block-start: calc(var(--nav-block) - var(--cover-inset));
 }
-body[data-margins="compact"] :is(#index-title, #index .discrete-contact > a) {
+body[data-margins="compact"] #index-title {
     position: relative;
     inset-inline-start: calc(var(--nav-inline) - var(--gutter));
 }
@@ -306,6 +306,7 @@ html[data-navigation-input="touch"] .gesture-nav a:focus:not([aria-current]) {
     margin-block-end: clamp(24px, 4vw, 52px);
 }
 .record-view .work-gallery { width: var(--record-photo-width); }
+#about .work-gallery { width: min(var(--reading-width), 34svh); }
 .work-gallery-stage { touch-action: pan-y pinch-zoom; }
 .photo-open { display: block; width: 100%; }
 .photo-open img { width: 100%; }
@@ -490,6 +491,9 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
 .natural .viewer-stage { display: block; }
 .natural .viewer-image { max-width: none; max-height: none; margin: auto; }
 
+@media (min-width: 701px) {
+    .udine-concert-pair { --record-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 700px) {
     :root {
         --gutter: 20px;
@@ -509,11 +513,13 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
         row-gap: 10px;
     }
     #index .discrete-contact { margin-inline: calc(16px - var(--gutter)); }
+    /* Preserve the artwork's centre when the old email row leaves the footer. */
+    #index .gesture-cover { margin-block-end: 42px; }
+    #about .work-gallery { width: min(var(--reading-width), 27svh); }
     .discrete-social {
         justify-content: flex-start;
         margin-inline-start: 0;
     }
-    body[data-margins="compact"] #index .discrete-contact > a { inset-inline-start: auto; }
     body[data-margins="compact"] #index .discrete-social { inset-inline-end: auto; }
     .funa-contact { padding-inline: 16px; }
     .credit-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }

@@ -491,6 +491,23 @@ The web development session closed on 2026-12-16. The current local version on `
 - The 1200 × 630 sRGB Open Graph JPEG centres the entire artwork on `#141B25` under the site's 6% static grain. The Open Graph and Twitter image URLs use HTTPS. The page title, descriptions and canonical are preserved.
 - Release rollback is `v2.0.1` (`b514d35`). `v2.0.0` remains intact. The physical iPhone check in Instagram is still pending. Publication was authorized.
 
+## v2.0.2 · Published
+
+- GitHub Pages deployed `main` at `f389fc2079f3dec301479fb5b3a9e89e2aa9a21d`, tagged `v2.0.2`. The [Pages run](https://github.com/laikarei/laikarei/actions/runs/51704099571) succeeded. Verified the public metadata, favicon and 1200 × 630 Open Graph image. The rollback is `v2.0.1` (`b514d35`).
+
+## Editorial and visual refinement · 25 December 2026
+
+- [Local candidate](http://127.0.0.1:8022/) on `design-v2`, based on public `v2.0.2`. Implemented the four opening captions, FUNA’s radio record and ONE WORLD entry, SEO copy, the two distinct silver portraits, the three-photo Udine concert sequence and the cover/Contact email separation.
+- Brave passed at 320, 390, 768 and 1440 px. Verified image geometry, the three-photo sequence, viewer and download resources, radio and press returns, menu scroll restoration and cover positioning without overflow. The fourth Udine asset remains in the repository. The portrait sources available for the supplied stills were PNG at 941 × 1672, and their bytes were kept.
+- Fango Radio and ONE WORLD metadata were confirmed. The HKCR episode title and upload place it on 2 March 2026. Its supplied track credit was not independently confirmed. Massive Scrolls confirms the mix and Arche; 7 November is the supplied date. The supplied Grey Clay Radio episode URL was not confirmed, and the draft omits the episode date and track title.
+- `git diff --check` passed. No commit, push or deployment for this refinement. The physical iPhone check in Instagram is still pending.
+
+## v2.0.3 · Release candidate
+
+- Consolidates the eight refinements of 25 December. The About / Contact portrait retains its position, dimensions, proportions, viewer and alternative text. Its single-image counter and repeat caption were removed. Brave passed checks at 320, 390, 768 and 1440 px, including navigation, image geometry, the photo viewer, contact links, radio and press returns, and downloads. SEO, Open Graph, favicon and `git diff --check` passed.
+- Radio evidence pending: the supplied *Hypervoid feat. Julia Rhizoma* credit for HKCR's 2 March episode, and the proposed 7 November 2026 air date for Massive Scrolls. The site omits both fields. The supplied Grey Clay Radio episode URL [Anakronism 27](https://www.mixcloud.com/greyclayradio/anakronism-27/) is still unverified, as is the contributor credit. The candidate marks the reference pending and links to the verified [station profile](https://www.mixcloud.com/greyclayradio/).
+- Publication was explicitly authorized. The rollback is `v2.0.2` (`f389fc2`). The physical iPhone check in Instagram remains pending.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

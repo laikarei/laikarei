@@ -4,6 +4,20 @@ Status: Gesture 02.23 is the approved baseline for the editorial close on 31 Dec
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
 `prototype/index.html` uses the approved Gesture 02.23 composition with the Gesture 02.24 date and spelling updates. Earlier design iterations remain recorded below.
 
+## v2.0.3 · Refinement release
+
+The About / Contact portrait retains its established frame, dimensions, keyboard viewer and alternative text. The single-image counter and duplicate caption were removed. Laika Rei remains the bold permanent navigation identity.
+
+This release consolidates the eight editorial and visual refinements below. Pending radio information is tracked separately from confirmed programme metadata.
+
+## Editorial and visual refinement · 25 December 2026
+
+The four project opening captions use their documented date, event and location. The Udine concert sequence shows the performance portrait first, with two audience views paired on desktop and stacked on mobile. The programme, session photographs and concert credit remain separate.
+
+FUNA has a typographic Radio & mixes record and a ONE WORLD compilation entry within its existing release record. About / Contact uses the close silver portrait at its original proportions. Press Photos uses the wider portrait alongside the existing JPG, with independent viewer and download access. The two matching PNG originals supplied for processing retain their bytes. The general contact address lives in About / Contact. The four social links remain in the cover footer and the artwork and header retain their position.
+
+The home page uses the approved Sound Artist title and description in HTML, Open Graph and Twitter metadata. The published v2.0.2 artwork, favicon and canonical remain unchanged.
+
 ## v2.0.1 · Mobile hotfix
 
 The cover and FUNA footers align email and social links to the left on mobile, with 16 px side margins and a 10 px row gap. Links retain their existing type and touch areas and can wrap. Archive has a 32 px gap between its introduction and first entry.
