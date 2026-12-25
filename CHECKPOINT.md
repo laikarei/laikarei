@@ -479,6 +479,18 @@ The web development session closed on 2026-12-16. The current local version on `
 - The favicon uses a square crop of the central luminous fragment of Kwisatz Haderach. The original JPEG is unchanged. Verified the 16 px and 32 px ICO frames, the 32 px PNG and both icon declarations on the main and historical pages. Brave registered the new ICO as the tab icon at both sizes.
 - Includes the four previously validated mobile hotfix changes. The physical iPhone check in Instagram is still pending. The published rollback is `v2.0.0` (`e64845e`). Publication was explicitly authorized.
 
+## v2.0.1 · Published
+
+- GitHub Pages deployed `main` at `b514d35c82ebb060afc74ba9eb741c11aa9ec1fd`, tagged `v2.0.1`. The [Pages run](https://github.com/laikarei/laikarei/actions/runs/51702676078) completed successfully.
+- Verified that [laikarei.com](https://laikarei.com/) served the committed page HTML, hotfix stylesheet and both favicon files byte for byte. Brave registered the public favicon at 16 px and 32 px.
+- `v2.0.0` (`e64845e`) remains available for rollback. The physical iPhone check in Instagram is still pending.
+
+## v2.0.2 · Cover assets
+
+- The favicon uses the full, uncropped Kwisatz Haderach JPEG at full icon height, with `#141B25` side fill. The ICO includes 16, 32 and 48 px frames and the PNG is 32 px. Verified all three sizes against light and dark browser backgrounds and confirmed favicon registration in Brave.
+- The 1200 × 630 sRGB Open Graph JPEG centres the entire artwork on `#141B25` under the site's 6% static grain. The Open Graph and Twitter image URLs use HTTPS. The page title, descriptions and canonical are preserved.
+- Release rollback is `v2.0.1` (`b514d35`). `v2.0.0` remains intact. The physical iPhone check in Instagram is still pending. Publication was authorized.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
