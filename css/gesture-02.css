@@ -188,6 +188,9 @@ body[data-margins="compact"] .discrete-contact {
     text-decoration: underline;
 }
 
+:is(.discrete-toggle, .discrete-close, .menu-launch, .gesture-nav a) {
+    -webkit-tap-highlight-color: transparent;
+}
 :is(.discrete-toggle, .discrete-close) {
     position: relative;
     inline-size: 44px;
@@ -280,7 +283,16 @@ dialog::backdrop { background: var(--cover-surface); }
     padding-inline: .5em;
     text-decoration: none;
 }
-.gesture-nav a:is(:hover, :focus-visible, [aria-current]) { text-decoration: underline; }
+.gesture-nav a:is(:focus-visible, [aria-current]) { text-decoration: underline; }
+html[data-navigation-input="touch"] #discrete-menu :is(.discrete-close, .gesture-nav a):focus {
+    outline: none;
+}
+html[data-navigation-input="touch"] .gesture-nav a:focus:not([aria-current]) {
+    text-decoration: none;
+}
+@media (hover: hover) and (pointer: fine) {
+    html:not([data-navigation-input="touch"]) .gesture-nav a:hover { text-decoration: underline; }
+}
 .menu-launch {
     text-decoration: underline;
     text-decoration-thickness: 1px;
@@ -340,6 +352,7 @@ dialog::backdrop { background: var(--cover-surface); }
 .record-reference, .record-intro, .about-statement, .archive-intro, .sound-study h2, .section-head h2, .about-register h2 {
     margin-bottom: .6rem;
 }
+.about-register .archive-intro { margin-block-end: 32px; }
 .archive-disclosure summary { cursor: pointer; }
 .archive-disclosure:not([open]) > :not(summary) { display: none; }
 .credit-list {
@@ -490,6 +503,19 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
         --nav-inline: 16px;
         --nav-block: 16px;
     }
+    .discrete-contact {
+        flex-direction: column;
+        align-items: flex-start;
+        row-gap: 10px;
+    }
+    #index .discrete-contact { margin-inline: calc(16px - var(--gutter)); }
+    .discrete-social {
+        justify-content: flex-start;
+        margin-inline-start: 0;
+    }
+    body[data-margins="compact"] #index .discrete-contact > a { inset-inline-start: auto; }
+    body[data-margins="compact"] #index .discrete-social { inset-inline-end: auto; }
+    .funa-contact { padding-inline: 16px; }
     .credit-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
     .study-videos { grid-template-columns: minmax(0, 1fr); width: min(100%, 48svh); }
 }
@@ -510,7 +536,6 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
 }
 @media (max-width: 390px) {
     :root { --cover-art-shift: -12px; }
-    .discrete-social { flex-basis: 100%; }
 }
 @media (max-height: 370px) {
     .gesture-nav { padding-block-start: 44px; }

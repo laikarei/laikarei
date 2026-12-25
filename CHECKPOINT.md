@@ -462,6 +462,23 @@ The web development session closed on 2026-12-16. The current local version on `
 - FUNA’s release links the H-4 imprint in the existing metadata and names the artist’s Bandcamp directly. The sleeve opens the photograph viewer. External channel labels use their names, and the Udine concert credit appears once between the 18 September photographs and the Collective Production Session.
 - The targeted release check and `git diff --check` passed. The stable rollback is `v1.1.0` (`13ecb90`); the earlier rollback `v1.0.2` (`e7c20ac`) is also retained. Publication was explicitly authorized.
 
+## v2.0.0 · Published
+
+- GitHub Pages deployed `main` at `e64845e6bb72fd5a71095caf0dcba64bf704d14d`, tagged `v2.0.0`. The [Pages run](https://github.com/laikarei/laikarei/actions/runs/51697499703) completed successfully.
+- Verified that [laikarei.com](https://laikarei.com/) served the release HTML, contact page, styles, gallery script, artwork, grain and press portrait byte for byte. Verified release link labels, both Bandcamp destinations, access to the sleeve viewer and the single Udine concert credit in the published HTML.
+- The previous published release remains available as `v1.1.0` (`13ecb90`) for rollback. `v1.0.2` (`e7c20ac`) is also retained. The Pages source, custom domain, HTTPS and infrastructure settings were preserved.
+
+## v2.0.1 · Hotfix candidate
+
+- Based on published `v2.0.0` (`e64845e`). The cover and FUNA footers align left on mobile at 16 px, with a 10 px vertical gap and unchanged touch targets. Archive has 32 px before its first entry.
+- Verified at 320 and 390 px in Brave touch emulation with a single tap into each work, the dimmed contextual background, no square highlight on the X, and keyboard navigation. At 1440 px, verified the existing footer geometry, pointer and keyboard previews, Escape, focus and scroll return. `git diff --check` passed.
+- [LAN candidate for iPhone](http://192.168.1.29:8022/) on the same Wi‑Fi. Instagram’s physical iPhone browser remains to be checked. No push or deployment.
+
+## v2.0.1 · Release candidate
+
+- The favicon uses a square crop of the central luminous fragment of Kwisatz Haderach. The original JPEG is unchanged. Verified the 16 px and 32 px ICO frames, the 32 px PNG and both icon declarations on the main and historical pages. Brave registered the new ICO as the tab icon at both sizes.
+- Includes the four previously validated mobile hotfix changes. The physical iPhone check in Instagram is still pending. The published rollback is `v2.0.0` (`e64845e`). Publication was explicitly authorized.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

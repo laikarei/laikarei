@@ -4,6 +4,14 @@ Status: Gesture 02.23 is the approved baseline for the editorial close on 31 Dec
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
 `prototype/index.html` uses the approved Gesture 02.23 composition with the Gesture 02.24 date and spelling updates. Earlier design iterations remain recorded below.
 
+## v2.0.1 · Mobile hotfix
+
+The cover and FUNA footers align email and social links to the left on mobile, with 16 px side margins and a 10 px row gap. Links retain their existing type and touch areas and can wrap. Archive has a 32 px gap between its introduction and first entry.
+
+Touch opening keeps the dimmed contextual artwork throughout the menu. A single tap opens the selected view. Hover previews require a fine primary pointer with hover support. The X shares the 44 × 44 px position of the opening control, with visible keyboard focus and no tap highlight. Dismissal restores the opener and reading position.
+
+The favicon uses a 416 × 416 crop of the central luminous form in the original sRGB Kwisatz Haderach JPEG. The ICO includes 16 px and 32 px frames, and the standalone PNG is 32 px. The artwork is cropped and resampled without colour or texture effects. The main and historical pages declare both files.
+
 ## v2.0 · Closing adjustments
 
 The navigation uses its established margins by default. The [compact comparison](http://127.0.0.1:8022/?margins=compact) sets navigation margins to 24 px on desktop and 16 px on mobile. Header, cover contacts and menu controls move within the existing composition. Photographs and reading columns retain their dimensions and position.

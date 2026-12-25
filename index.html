@@ -12,7 +12,8 @@
 <meta property="og:image:height" content="871">
 <meta property="og:image:alt" content="Monochrome photograph of Laika Rei holding a small bell.">
 <link rel="canonical" href="https://laikarei.com/">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32" type="image/x-icon">
+<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
 <link rel="stylesheet" href="css/gesture-02.css">
 </head><body><div class="layout"><header class="global"><a class="mark" href="#index">Laika Rei</a></header><main class="main" id="main"><section aria-labelledby="index-title" class="view" hidden id="index">
     <h1 id="index-title" tabindex="-1">Laika Rei</h1>
@@ -490,12 +491,14 @@ menuArt.alt = '';
 menuDialog.prepend(menuArt);
 
 const recordPhotos = new WeakMap();
+const menuHover = matchMedia('(hover: hover) and (pointer: fine)');
 let hoveredProject = null;
 let focusedProject = null;
 let menuOrigin;
 
 function showMenuPreview() {
-    const link = hoveredProject || focusedProject;
+    const input = document.documentElement.dataset.navigationInput;
+    const link = menuHover.matches && input !== 'touch' && (hoveredProject || focusedProject);
     const projectPhoto = link && document.querySelector(link.hash)?.querySelector('.project-photo img');
     const contextPhoto = recordPhotos.get(current)
         || current.querySelector('.project-photo img, .photo-open img')?.src
@@ -507,9 +510,16 @@ function showMenuPreview() {
     menuDialog.dataset.background = photo ? 'photo' : current === coverView ? 'cover' : 'mineral';
 }
 
+function resetMenuPreview() {
+    hoveredProject = null;
+    focusedProject = null;
+    showMenuPreview();
+}
+menuHover.addEventListener('change', resetMenuPreview);
+
 links.forEach(link => {
     link.addEventListener('pointerenter', event => {
-        if (event.pointerType !== 'mouse') return;
+        if (!menuHover.matches || event.pointerType !== 'mouse') return;
         hoveredProject = link;
         showMenuPreview();
     });
@@ -518,7 +528,7 @@ links.forEach(link => {
         showMenuPreview();
     });
     link.addEventListener('focus', () => {
-        if (!link.matches(':focus-visible')) return;
+        if (!menuHover.matches || document.documentElement.dataset.navigationInput !== 'keyboard' || !link.matches(':focus-visible')) return;
         focusedProject = link;
         showMenuPreview();
     });
@@ -537,7 +547,7 @@ function openProjectMenu(event) {
     const scrollbarWidth = window.innerWidth - document.documentElement.clientWidth;
     menuDialog.style.setProperty('--menu-scrollbar', scrollbarWidth + 'px');
     menuDialog.style.setProperty('--menu-header-scroll', (trigger === menuToggle ? window.scrollY : 0) + 'px');
-    showMenuPreview();
+    resetMenuPreview();
     menuDialog.showModal();
     menuToggle.setAttribute('aria-expanded', 'true');
     trigger.setAttribute('aria-expanded', 'true');
@@ -554,9 +564,7 @@ menuDialog.addEventListener('click', event => {
 menuDialog.addEventListener('close', () => {
     if (menuDialog.open) return;
     menuToggle.setAttribute('aria-expanded', 'false');
-    hoveredProject = null;
-    focusedProject = null;
-    showMenuPreview();
+    resetMenuPreview();
     menuOrigin?.trigger.setAttribute('aria-expanded', 'false');
     if (menuOrigin?.view === current && menuOrigin.hash === location.hash && !menuOrigin.navigating) {
         menuOrigin.trigger.focus({preventScroll: true});
@@ -579,8 +587,10 @@ function syncCommonNavigation(view) {
 }
 
 // A programmatically focused heading can inherit the previous :focus-visible state.
-document.addEventListener('pointerdown', () => {
-    document.documentElement.dataset.navigationInput = 'pointer';
+document.addEventListener('pointerdown', event => {
+    const touch = event.pointerType === 'touch';
+    document.documentElement.dataset.navigationInput = touch ? 'touch' : 'pointer';
+    if (touch && menuDialog.open) resetMenuPreview();
 }, {capture: true, passive: true});
 document.addEventListener('keydown', event => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.key === 'Shift') return;
