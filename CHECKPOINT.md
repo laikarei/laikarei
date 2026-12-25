@@ -316,6 +316,152 @@ The web development session closed on 2026-12-16. The current local version on `
 - Incremental Brave checks at 320, 390 and 1440 CSS px passed for both historical fragments, focus and scroll, navigation between NaDaN records, browser history, the viewer and contextual returns, the two contact lists and horizontal overflow. All nine Guanaqueros photographs matched their local bytes over HTTP. Reviewed the Guanaqueros layout at 390 and 1440 px. Mail delivery, physical devices, Instagram’s in-app browser and real screen readers were outside this check.
 - Review at `http://127.0.0.1:8011/`. The v1.1.0 candidate remains on `gestural-01` pending explicit publication approval.
 
+## G02.001 · Cover study
+
+- The independent branch `design-v2` starts at the published v1.1.0 commit `13ecb90`. Its working tree is isolated from the editorial branch.
+- The artist approved `Kwisatz Haderach.jpeg` as the source. It is 1414 × 2121 pixels, 165,159 bytes, with embedded sRGB IEC61966-2.1. The repository copy matches the source byte for byte. `#141B25` was the most frequent RGB value in each of the four 12-pixel peripheral bands. A near-exact browser WebP test was larger than the JPEG. Smaller encodings altered the grain, so the JPEG is the only stored image.
+- A places the work on a central axis with navigation below. B gives the identity more scale and displaces the work to the right. C uses the largest image and pushes navigation to the edge. The comparison is at `http://127.0.0.1:8022/prototype/g02-001/`.
+- Checked each composition in Brave at 390 × 844 and 1440 × 900. All five links and returns passed by keyboard in each composition at both sizes. All three fit without overflow at 320 × 740. The artwork retained its 2:3 ratio and the 17 inner views match v1.1.0 byte for byte in the HTML. Physical devices and real screen readers were outside this check.
+- Awaiting composition selection. No commit, push or deployment.
+
+## G02.002 · Chromatic continuity
+
+- Measured all four edges and corners in the original JPEG and in Brave’s sRGB canvas. The mode and channel medians in the 12-pixel band are `#141B25` (20, 27, 37). The decoded source varies up to −1/+2 levels in each channel. The JPEG retains its embedded sRGB IEC61966-2.1 profile and its original bytes.
+- Kept the uniform background at `#141B25`. In Brave with sRGB output the surface and almost all rendered boundary pixels agree. With forced Display P3 output on desktop, the surface rendered as `#151B24` and the boundary as `#161B24`. The one-level red offset can appear as a line. Source variation also remains independent of the output profile.
+- The optional browser presentation at `/?cover=a&edge=soft` feathers only the outer eight source pixels. The uniform presentation remains at `/?cover=a`. The same parameter can be used with B or C, with no change to the selected composition. No image derivative is stored.
+- Verified at 390 × 844 and 1440 × 900 in Brave with sRGB and Display P3 output. Under Display P3 the alternative matched the background at 1,488 of 1,494 measured perimeter pixels on mobile and all 1,976 on desktop. Typography, positions, image dimensions and navigation geometry matched across presentations. Physical displays were outside this check.
+- No commit, push or deployment.
+
+### Extended CSS mask comparison
+
+- The dev comparison at `http://127.0.0.1:8022/prototype/g02-002/` holds the reference and the reversible `?edge=8`, `?edge=15` and `?edge=22` presentations. Each percentage is measured inward from each edge along that axis. The CSS keeps the entire luminous form, including its upper tip, in a fully opaque region. The original JPEG, `#141B25` background and cover layout are shared by all three.
+- Checked the complete covers in Brave at 390 × 844 and 1440 × 900 with sRGB and Display P3 output. In the sampled two-dimensional peripheral dark field under P3, the mean absolute RGB deviation from the page background fell by 24%, 44% and 54% on mobile, and 28%, 44% and 60% on desktop. The 22% mask gave the broadest transition. The rendered luminous samples across all three changed by at most one RGB level, with the same compositor rounding at all widths of mask.
+- No overflow or layout change. Perceptual confirmation on a physical display remains with the artist. No push or deployment.
+- The artist selected the 22% mask. It is now the default throughout the cover study. The unmasked reference and the other widths remain available in the G02.002 development comparison.
+
+## G02.003 · Typographic identity
+
+- The development comparison at `http://127.0.0.1:8022/prototype/g02-003/` presents the same composition at 390 × 844 and 1440 × 900. A keeps the control at 27 / 46 px. B scales it by 25% to 33.75 / 57.5 px with the same weight. C scales it by 50% to 40.5 / 69 px, opens tracking from −.065em to −.025em and requests weight 300 with synthesis disabled. Brave uses Arial Regular (effective weight 400) for all three because the installed Arial has no Light face.
+- Compared against the accepted G02.002 geometry. The top-left title anchor, image position and scale, navigation, text color, background and 22% mask matched at both widths in every variant. No horizontal or vertical overflow. The controls switched all six preview combinations.
+- The targeted 320 × 740 check passed for all three. Each title stayed on one line and left the image and navigation in the same position. The existing navigation wraps to two lines at this width.
+- Added D, Editorial abierta, to the existing comparison. It shares B’s 33.75 / 57.5 px scale and weight 400, with Arial and tracking of −.025em. The title occupies 133.11 px at 320 and 390 CSS px and 226.78 px at 1440 CSS px, fitting on one line at each width.
+- D is the provisional identity for G02.004. The four type variants remain available in the G02.003 comparison.
+
+## G02.004 · Navigation rhythm
+
+- The development comparison at `http://127.0.0.1:8022/prototype/g02-004/` presents three distributions at 390 × 844 and 1440 × 900. A retains the existing centred group and remains the default. B distributes the links through a wider centred band. C groups the projects at the left margin and aligns About / Contact to the right, with a second line when required.
+- Kept the link typography, order and focus styles, provisional identity D, and the 22% mask. At 320 × 740 in Brave, all three distributions had five named links in a navigation landmark, visible keyboard focus, 44 px link heights and working routes and returns. There was no page overflow. Physical devices and real screen readers were outside this check.
+- No push or deployment. Awaiting a navigation selection.
+
+## G02.004c · Central identity
+
+- The [local comparison](http://127.0.0.1:8022/prototype/g02-004c/) includes the previous cover as the control. G centres the name on the image and navigation axis, with the original artwork position and scale. H keeps the artwork scale and joins the name and navigation directly below it. I brings all three elements inward and scales the artwork down proportionally, with the navigation in the dark margin below the last luminous form.
+- The new compositions use Arial 400, −.025em tracking and a fluid title size of 27 px at 390 px and 40 px at 1440 and 1920 px. They share the original JPEG, 22% mask, background and link typography. The 17 inner views match the pre-study HTML.
+- Brave checks passed at 390 × 844, 1440 × 900, 1920 × 1080 and 320 × 740. The artwork retained its ratio, G and H retained its scale, and all five links had accessible names, visible keyboard focus and contextual returns. No overflow. Physical devices and real screen readers were outside this check.
+- Awaiting a composition selection for G02.005. No push or deployment.
+
+## G02.004d · Central composition refinement
+
+- I, Núcleo central, is now the default at `http://127.0.0.1:8022/`. The [local comparison](http://127.0.0.1:8022/prototype/g02-004d/) preserves the previous I geometry as a control with the same layer correction.
+- The masked image created its own stacking context and painted over the navigation where I’s negative margin overlaps the image box. Inspection found no pseudo-elements or opacity changes on the text. An isolated grid now places the masked image at layer 0 and the title and navigation at layer 1. The CSS mask remains on the image alone.
+- The name is Arial Regular, −.025em, and interpolates from 27 px on mobile to 34 px on desktop. Added 20 px between the title block and artwork on desktop, with the mobile interval preserved. The image and navigation match the previous I coordinates and dimensions at all four checked sizes. The JPEG and the 22% mask are unchanged.
+- At 320 × 740, 390 × 844, 1440 × 900 and 1920 × 1080 in Brave, all five links had the same peak rendered colour (`#E5E3D7`). Compared with the image hidden, their bright glyph pixels differed by at most one channel level. Verified full pointer targets, keyboard focus, routes, returns and no overflow. The 17 inner views match the pre-refinement HTML.
+- Awaiting approval to freeze the cover before G02.005. No push or deployment.
+
+## G02.004e · Discrete navigation
+
+- The [local comparison](http://127.0.0.1:8022/prototype/g02-004e/) shows I refined as the unchanged default control, the closed cover, and two open states. A is a right-aligned disclosure over the same surface. B uses the full viewport with the same background colour. Both reuse the five existing project links in a native dialog.
+- When closed, the study places Laika Rei and the two-line menu at the top, the original masked JPEG in the centre, and the general email and the v1.1.0 Instagram, Bandcamp and Mastodon links at the bottom. On narrow screens the social links can wrap onto a separate right-aligned line. No social icons or arrows.
+- Brave checks passed at 320 × 740, 390 × 844, 1440 × 900 and 1920 × 1080 for closed and open states, accessible names, the five links, focus order, Escape and focus return. No overflow. The artwork and all 17 inner views are unchanged.
+- G02.005 is paused pending cover selection. The unfinished FUNA files are held outside the worktree at `/tmp/laikarei-g02-preview/funa/paused/`. No push or deployment.
+- Consolidated the discrete cover as the design-v2 default: A above 700 CSS px and B at 700 px and below. I refined remains the control at `/?central=i`. The identity uses Arial Regular at 24 / 30 px and retains `#E5E3D7`. The lower links use Arial Regular at 12 / 13 px and `#A9ADB3` (7.68:1 on `#141B25`), returning to the main colour on hover and keyboard focus.
+- At 320, 390, 1440 and 1920 px in Brave, confirmed the responsive menu, the 44 × 44 px trigger, the 32 px lower link heights, focus, Escape and all five routes and returns, without overflow. The artwork, scale, background, 22% mask and left/right footer alignment are retained.
+
+## Gesture 02 · Cross-project colour study
+
+- The [local comparison](http://127.0.0.1:8022/prototype/g02-chroma/) previews Home, FUNA, Kraken, Tráctaro, NaDaN and About / Contact. The opt-in `?chroma=a`, `?chroma=b` and `?chroma=c` settings persist through fragment navigation and apply through CSS variables. Records inherit their parent work’s surface. The approved cover is the shared reference, and the default site remains outside the study.
+- A uses `#141B25` throughout. B keeps the RGB channel intervals of `#141B25` and changes brightness slightly by project. C keeps similar perceived lightness while shifting subtly towards violet, cool blue, warm umber, cool green and grey violet. All three share `#E5E3D7` and `#A9ADB3` for text.
+- In the six representative views at 390 and 1440 CSS px, Brave measured a minimum text contrast of 7.02:1. The biography and project text kept their line lengths and positions. The photographs use the same source, geometry and rendering properties. All view markup matches the pre-study HTML.
+- A is the provisional Gesture 02 base. The cover, all project and record views, menus and photo viewer share the CSS surface and text variables. B and C remain explicit previews. The separators and viewer control borders use separate shared colours. No image, video or view markup changed.
+- Verified the adopted palette on the six representative views and the Udine gallery at 390 and 1440 CSS px. Default secondary text measured 7.68:1. The viewer used the shared surface and returned keyboard focus to the photograph on Escape. Photo sources and rendering properties matched the previous study. No push or deployment.
+
+## G02.005a · Common Navigation
+
+- The cover presents the five project and contact links in a responsive dialog. Interiors currently use the shared header and work register. Documentary views also retain their local sibling navigation and contextual returns. These three entry points are the baseline for the navigation study. The grid and FUNA composition remain paused.
+- FUNA’s main view now uses the cover’s two-line control, dialog, typography and margins. Laika Rei returns to the cover. The five project links are hidden until opening; FUNA is identified by `aria-current="page"` and a fine underline. The menu opens at the upper right on desktop and fills the viewport on mobile. No header separator.
+- The [local comparison](http://127.0.0.1:8022/prototype/g02-005a/) offers the previous and current header at 390 × 844, 1440 × 900 and 1920 × 1080. The main view’s content, widths, heights and spacing within the composition match the control. Its absolute position follows the new header height. The other views and contextual links retain their markup.
+- Brave checks passed at the three requested sizes for menu semantics, keyboard activation, visible focus, Escape and focus return, navigation to Kraken, browser back and forward, and return home. Awaiting approval before extending the header to other projects. No push or deployment.
+
+## G02.005 · FUNA editorial sequence
+
+- The [local preview](http://127.0.0.1:8022/prototype/g02-funa/) shows one reversible composition at 390 × 844, 1440 × 900 and 1920 × 1080. The sequence opens with the Udine performance photograph and moves to the smaller project title and existing introduction. The sleeve has an independent position next to the listening material. Release, Udine and Vocal research follow in a staggered sequence with space between entries rather than rules.
+- The experiment uses the existing FUNA markup, colour and common navigation. A CSS rule hides the repeated H-4 eyebrow; H-4 remains visible and linked in the release entry. Titles, copy, dates, credits, resources and fragments are intact. The direct Bandcamp album and FUNA contact links remain available. The comparison can be dismissed by removing `?funa=sequence`.
+- At the three requested sizes, verified photo-first geometry, unchanged image proportions and source files, no horizontal overflow, keyboard opening and closing of the photo viewer and Vocal research, Udine documentation and contextual focus return. The historical `#protophony` fragment still opens Vocal research. No push or deployment.
+
+## Gesture 02 · Integrated candidate
+
+- The [local site](http://127.0.0.1:8022/) opens the approved G02.004e cover. The same responsive menu is now used throughout the interiors, with the current project marked in its records. Contextual record links and returns are retained.
+- FUNA’s photo-first sequence is now the default. Kraken brings the existing CEINA video link beside the reservoir photograph and keeps the device diagram and dossier together. Tráctaro adds two existing CEINA photographs to its opening sequence. NaDaN starts with `root_1.webp`, followed by the encounter photograph and the existing access to the audiovisual studies. The project overviews use spacing in place of several rules.
+- Verified the changed openings, About / Contact and the common menu in Brave at 320, 390, 768, 1440 and 1920 CSS px without horizontal overflow or changes in photo proportions. Checked documentary links and focus return, the two newly exposed photo-viewer paths, Vocal research, and the original video references. Video playback was outside this incremental check. The visible copy and link destinations match the pre-integration inventory.
+- The candidate awaits final approval. No push or deployment.
+
+## G02.008 · Structural reduction
+
+- The [local site](http://127.0.0.1:8022/) now uses the same opening sequence for FUNA, Kraken, Tráctaro and NaDaN. An uncropped photograph and its counter precede the moderate title and a single left-aligned text column. The approved cover, common header, background, media, links, credits and documentary views are retained.
+- Checked the four changed views at 320, 390, 768, 1440 and 1920 CSS px in Brave. Verified one photo at a time, original proportions, shared column dimensions, keyboard controls, viewer focus return and no horizontal overflow. A touch-emulated swipe advanced the photograph without opening the viewer. The documentary return preserved the selected photograph and focus. Physical touch devices were outside the check.
+- G02.007 is retained in `/tmp/laikarei-g02-preview/g02.007/`; its original style files are still in the worktree. No push or deployment.
+
+## G02.009 · Editorial consolidation specimen
+
+- The [opt-in preview](http://127.0.0.1:8022/?editorial=1) changes only the cover, its shared menu when on the three trial views, Kraken and the NAVE residency. The three views keep the approved content and routes from v1.1.0. Other views retain their existing styles.
+- The menu uses the cover image initially, keeps its vertical list fixed during pointer and keyboard previews, and follows links directly on touch. Kraken and NAVE share the `#D5D8DB` documentary surface, with one photo, original captions and a 640 px reading column. Event headings link to the same records, and NAVE preserves all eight photos.
+- Checked the candidate at 390 and 1440 px, overflow at 320 px and proportions at 1920 px in Brave. Verified hover, preview on focus, Escape and focus return, direct emulated touch, and the NAVE viewer and contextual return. Contrast on the mineral surface is 12.10:1 for primary text and 6.06:1 for secondary text.
+- The official Authentic Sans 90 Regular OTF rendered in a separate in-memory comparison. Accented Spanish characters are present; the middle dot and arrows are absent. The OTF has a Preview & Print embedding flag and the foundry recommends Pro for web use. Arial remains the candidate font pending a web font licence. No commit, push or deployment. Awaiting approval.
+
+## Gesture 02 · Final consolidation / Intervention 01
+
+- Review the [local candidate](http://127.0.0.1:8022/) on `design-v2`, based on v1.1.0 (`13ecb90`). The primary URL uses the consolidated cover, full-screen menu and mineral document layout without query parameters. Earlier study files remain available in the worktree.
+- Existing text and media are redistributed by record. Kraken’s complete Sound design section is in NAVE. Tráctaro’s sound research and bodily procedures are in Early sound research and NAVE. FUNA’s composition method and vocal research use their existing fragments. NaDaN’s process text is in Guanaqueros and its audiovisual descriptions sit with the videos.
+- Brave viewport checks covered Home, all four projects, About / Contact and NAVE at 390 and 1440 px, overflow at 320 px and proportions at 1920 px. Verified full-screen menu previews, focus and Escape, gallery captions and viewer return, chronology links and the historical Encounter fragment. Compared the IDs, media references and external destinations with v1.1.0. Media playback and physical devices were outside the review.
+- Awaiting visual approval before Intervention 02. Production, publication settings and rollback are intact.
+
+## Gesture 02 · Final consolidation / Intervention 02
+
+- The [local candidate](http://127.0.0.1:8022/) on `design-v2` includes the nine approved refinements. Each project opens with one photograph. The additional NaDaN image is now in Guanaqueros. Udine and the other photographic records use continuous grids. The relocated process texts and source links remain in their corresponding records.
+- Brave checks at 390 and 1440 px covered the changed compositions, contextual menu backgrounds, keyboard and pointer previews, Escape, focus and scroll return, the photograph viewer and Release links. Checked overflow at 320 px and verified that all existing media references and fragment IDs remain present. Playback and physical devices were outside the review.
+- Awaiting approval before Intervention 03. No commit, push or deployment.
+
+## Gesture 02 · Final consolidation / Intervention 03
+
+- The [local candidate](http://127.0.0.1:8022/) on `design-v2` includes the 13 requested corrections. It defaults to slate B with 6% static grain on the interior surface. The [in-place comparison](http://127.0.0.1:8022/?compare=1#tractaro-initiation) exposes A, B, C and the mineral control. The lowest calculated contrast is 4.66:1; B at 6% gives 8.15:1 for primary text and 6.24:1 for secondary text.
+- Brave passed 147 route/width combinations across 21 views at 320, 390, 768, 850, 851, 1440 and 1920 px. Verified image proportions and overflow, contextual menu geometry, pointer and keyboard previews, emulated touch, Escape, focus and scroll return, viewer fit and original size, contextual links and history. Compared the 69 historical IDs, base metadata and 29 existing external destinations with v1.1.0.
+- Both press downloads match the source files. The added portrait is the supplied matching 941 × 1672 PNG, preserved byte for byte. Verified local MP4 metadata, the R2 MP4 response and YouTube player insertion and teardown. Full external playback and physical devices were outside the browser check.
+- HEAD requests confirmed 24 of 28 HTTPS destinations. Four existing references remain unconfirmed: CEINA PDF and Mirabilia timed out, CineChile returned 403 and Instagram returned 429. Their approved destinations remain recorded in the corresponding views.
+- Remote main and `v1.1.0` point to the stable release commit `13ecb90`. Rollback `v1.0.2` resolves to `e7c20ac`. `git diff --check` passed. Awaiting explicit authorization to publish v2.0.
+
+- Removed Mastodon from About / Contact and the historical contact page after the audit. The candidate cover already links to YouTube.
+
+## v2.0 · Final adjustments
+
+- The [local candidate](http://127.0.0.1:8022/) uses `#141B25` and 6% static monochrome grain across all page backgrounds. The 22% cover mask and the Laika Rei home links are intact. The identity has no hover underline or fill.
+- Brave incremental checks passed at 390 and 1440 px for the shared surface and grain, identity hover and focus, identical 44 × 44 px positions for the open and close controls, and All works with contextual previews, focus and scroll return. No repeat of the full audit, commit, push or deployment.
+
+## v2.0 · Editorial close
+
+- The cover uses one continuous layer of 6% static monochrome grain over the background and Kwisatz Haderach, below the identity and navigation. The source JPEG, 22% mask and cover geometry are preserved. The change is scoped to the closed cover.
+- Incremental Brave checks at 390 and 1440 px confirmed the layer order, the visible grain over the artwork and the original image proportions. Reviewed the English copy across the 21 candidate views and historical pages, including documentary captions and credits. Editorial suggestions are pending approval; the HTML copy has not been edited.
+
+## v2.0 · Closing adjustments
+
+- [Default candidate](http://127.0.0.1:8022/) and [compact navigation margins](http://127.0.0.1:8022/?margins=compact). Compact is query-only, with 24 px desktop and 16 px mobile margins. The continuous 6% cover grain and 22% mask were already present.
+- The cover and FUNA use `https://soundcloud.com/funa-188217911`. Tráctaro’s documentary video, player and video link were removed. The official GAM programme, record and contextual return remain available. The editorial inventory differs only by the added SoundCloud label and removed Tráctaro video labels. Editorial proposals still await approval.
+- Incremental Brave checks passed at 390 and 1440 px, with no overflow at 320 px on the checked views. The default and compact modes preserve the tested photograph and reading-column geometry. Open and close controls retain matching 44 × 44 px hit areas. No commit, push or deployment.
+
+## v2.0.0 · Release candidate
+
+- FUNA’s release links the H-4 imprint in the existing metadata and names the artist’s Bandcamp directly. The sleeve opens the photograph viewer. External channel labels use their names, and the Udine concert credit appears once between the 18 September photographs and the Collective Production Session.
+- The targeted release check and `git diff --check` passed. The stable rollback is `v1.1.0` (`13ecb90`); the earlier rollback `v1.0.2` (`e7c20ac`) is also retained. Publication was explicitly authorized.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

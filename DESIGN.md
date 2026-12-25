@@ -4,6 +4,69 @@ Status: Gesture 02.23 is the approved baseline for the editorial close on 31 Dec
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
 `prototype/index.html` uses the approved Gesture 02.23 composition with the Gesture 02.24 date and spelling updates. Earlier design iterations remain recorded below.
 
+## v2.0 · Closing adjustments
+
+The navigation uses its established margins by default. The [compact comparison](http://127.0.0.1:8022/?margins=compact) sets navigation margins to 24 px on desktop and 16 px on mobile. Header, cover contacts and menu controls move within the existing composition. Photographs and reading columns retain their dimensions and position.
+
+The cover and FUNA footer link to the same SoundCloud profile. Tráctaro’s GAM record retains its official programme and return link. The Tráctaro documentary player and video link were removed.
+
+## v2.0 · Final adjustments
+
+The local candidate uses `#141B25` and 6% static monochrome grain across the cover, interiors and historical pages. The grain sits behind the content and the cover retains its 22% mask. Earlier chromatic options remain in the local comparison.
+
+Laika Rei keeps its size, weight, home link and visible keyboard focus. The menu’s open and close buttons share the same 44 × 44 px position. All works opens the contextual menu from the current view and returns focus to the trigger and the reader to the same scroll position on dismissal.
+
+## Gesture 02 · Final consolidation / Intervention 03
+
+The four project titles and the permanent Laika Rei identity use 13 px bold. Chronology headings remain regular, with dates in the secondary colour and context on separate lines. FUNA’s chronology links the EP by name and its release record opens with the original square sleeve. Kraken’s CEINA video and Tráctaro’s GAM video sit in their own records. Early sound research uses a 62vw measure and documentary photo grids use 68vw on desktop. NaDaN opens with the body and root photograph and keeps the previous opening in Guanaqueros.
+
+The local candidate defaults to slate B (`#343D46`) with 6% static monochrome grain on interior backgrounds. The cover remains `#141B25`. The [local comparison](http://127.0.0.1:8022/?compare=1#tractaro-initiation) exposes A (`#242D37`), B, C (`#484F56`) and the mineral control (`#D5D8DB`) at 3%, 6% and 10%. The dark surfaces use `#E5E3D7` and `#C4C8CC`. The lowest calculated contrast across the tested combinations is 4.66:1.
+
+Press photos includes the supplied silver portrait as the matching 941 × 1672 PNG original, with viewer and download beside the previous JPG. The source bytes and original rendering are preserved. No attribution was supplied for the new portrait.
+
+## Gesture 02 · Final consolidation / Intervention 02
+
+The cover links to YouTube in place of Mastodon. Each work opens with its selected photograph at 80vw on desktop. Event records hold the other photographs. The full-screen menu starts with the cover artwork, the active work photograph, a record photograph or the mineral About surface. Project previews fill the viewport and return to the contextual surface after hover or focus.
+
+FUNA opens with three lines of identity and uses the cover’s contact arrangement. Release contains the original description, sleeve and direct listening links. Vocal research shares the project chronology’s date treatment. Udine follows its v1.1.0 photographic sequence through Live performance and Collective Production Session, with programme materials and individual enlargement.
+
+Technical and performative records use continuous grids with the original photographic proportions. The mineral surface and shared type remain in use. The audiovisual studies use their original video proportions in two columns on desktop and a vertical sequence on mobile. The original shared introduction and existing study labels accompany the videos.
+
+## Gesture 02 · Final consolidation / Intervention 01
+
+The primary URL uses one shared stylesheet for the cover, works, About / Contact and records. The G02.004e cover keeps its original JPEG, position and 22% mask. The full-screen menu keeps the list centred and exchanges the cover artwork for existing project photography on pointer hover or keyboard focus. The image-first sequence and restrained navigation take their editorial cue from [Tissues](https://pandaijing.com/tissues-ii/) and [Bent](https://pandaijing.com/bent/).
+
+Cover and menu use `#141B25` and `#E5E3D7`. The documentary surface uses `#D5D8DB`, `#141B25` and `#454C56`. Arial Regular is provisional while web embedding for the selected Authentic Sans face is unconfirmed. The scale is 13 px for reading and identity, 18 px for the open menu and 12 px for captions and credits. Desktop widths are 80vw for photographs, 49vw for reading and 67vw for documentary video. Portrait photographs retain their aspect ratio and continue vertically.
+
+Event titles link directly to their records. Technical and process copy follows its original documented context. The NAVE residency holds Kraken’s full device study, diagram and 2025 dossier source. FUNA’s existing release and research fragments open dedicated records. The research record uses text because it has no assigned photograph. NaDaN’s audiovisual record opens with the two existing video stills.
+
+## Gesture 02 · Integrated local version
+
+The local candidate on `design-v2` keeps the G02.004e cover, the common responsive menu and the blue-black surface. The menu names the current work even in a documentary record. The local record links and contextual returns remain available.
+
+The sequence in [Tissues](https://pandaijing.com/tissues-ii/) places the performance material before extended explanation. [Sudden Places](https://pandaijing.com/sudden-places/) gives different media room to carry different parts of the work. For this site those principles inform the order and scale of existing material.
+
+- FUNA opens with the Udine performance photograph. The sleeve and direct listening link have their own visual interval, followed by Release, Udine and Vocal research.
+- Kraken pairs the action in the reservoir with the existing CEINA video link. The sonic device description, diagram and dossier source stay together beside the documentary chronology.
+- Tráctaro starts with the performance space and follows it with two existing CEINA photographs of the performers. The complete sequence and attributions remain in the CEINA record.
+- NaDaN starts with the root emerging from the sand and moves to the existing photograph of the encounter. The narrative, Guanaqueros photographs and audiovisual studies retain their existing routes and credits.
+
+The four openings share type and colours. Space separates the main editorial blocks. The integrated version awaits approval.
+
+## G02.008 · Structural reduction
+
+FUNA, Kraken, Tráctaro and NaDaN now use one opening geometry: a centred photo sequence with one uncropped image visible, position and controls below it, and a 700 px maximum reading measure for the work title, copy, release, chronology and documentation. The distinct entry materials carry the character of each work. The original documentary records still hold the full resources and credits.
+
+In Brave, both [Tissues](https://pandaijing.com/tissues-ii/) and [Sudden Places](https://pandaijing.com/sudden-places/) showed one centred photograph at a time and advanced when clicking the right side of the image. Gesture 02 keeps the separation between image sequence and text, with explicit previous and next controls so that opening the photograph remains the viewer gesture.
+
+## G02.009 · Editorial consolidation specimen
+
+The opt-in specimen keeps the G02.004e cover and opens the project menu over the same artwork at every width. Hover or keyboard focus exchanges that background for an existing project photograph without moving the links. A touch opens the selected work directly.
+
+Kraken and NAVE use a continuous mineral surface, a single-image gallery, a counter and original captions, and a 640 px reading measure. The Kraken chronology links its event names to the existing records. NAVE keeps all eight photographs, its metadata and contextual return. The other views retain G02.008.
+
+The [foundry](https://authentic.website/) recommends Authentic Sans Pro for web use. The official 90 Regular OTF was tested in a private browser specimen. It covers the Spanish accented characters checked and lacks the middle dot and arrows. Its embedding flag is Preview & Print. Arial is the local candidate control at 13 px, with the menu at 18 px and captions and credits at 12 px.
+
 ## WEB_008 · Gesture 02.24 / Temporal refinement
 
 The index and openings show FUNA (2026–), Kraken (2018–2025), Tráctaro (2022–2025) and NaDaN (2023–). The work chronologies retain their event dates. Gesture 02.23 remains the visual baseline.

@@ -1,0 +1,5 @@
+:root {
+    --site-surface: #141b25;
+    --grain-image: url("../assets/gesture-02/grain.png");
+    --grain-opacity: .06;
+}

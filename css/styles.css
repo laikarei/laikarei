@@ -1,3 +1,5 @@
+@import url("surface.css");
+
 /* ---------------------------------------------------------
    RESET
 --------------------------------------------------------- */
@@ -118,8 +120,18 @@ header {
 body.bio-page,
 body.funa-page,
 body.contact-page {
-    background-color: #151517;
-    background-image: none;
+    background-color: var(--site-surface);
+    isolation: isolate;
+}
+
+body:is(.bio-page, .funa-page, .contact-page)::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background-image: var(--grain-image);
+    opacity: var(--grain-opacity);
+    pointer-events: none;
 }
 
 
