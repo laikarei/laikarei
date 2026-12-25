@@ -530,6 +530,17 @@ The web development session closed on 2026-12-16. The current local version on `
 - Consolidates the approved link-free cover and the separation between FUNA platforms and professional contact. The final validation passed at 320, 390, 768 and 1440 px, including mobile touch navigation, contextual menu and focus return, both mailto addresses, Press Photos links and downloads, SEO, Open Graph and favicon. The changed site files match the approved local candidate.
 - `git diff --check` passed. The previous stable release is `v2.0.3` (`3187c62`). Publication was explicitly authorized.
 
+## v2.0.4 · Production verification
+
+- GitHub Pages deployed `ce85cf303752215d58e8aa9dbc7662d33c8b10fa` from `main`, tagged `v2.0.4`. The [Pages run](https://github.com/laikarei/laikarei/actions/runs/51847599523) succeeded.
+- Production checks passed at 390 and 1440 px, including cover layout, contextual navigation, FUNA and professional contact links, Press Photos, SEO, Open Graph and favicon. Eleven public resources matched the release files.
+- Instagram returned HTTP 429 during external verification. The existing FUNA destination is preserved. Rollback remains `v2.0.3` (`3187c62`).
+
+## v2.0.5 · Circular favicon
+
+- The full Kwisatz Haderach JPEG is centred within a circular favicon on `#141B25`, with transparent corners. Checked the 16, 32 and 48 px ICO frames and the 32 px PNG in Brave against light and dark backgrounds. The luminous detail is subtle at 16 px on dark tabs.
+- All existing favicon declarations use `?v=2.0.5` to refresh cached icons. The public copy omits the pending notices for the Grey Clay Radio entry, CEINA performance dates and Kraken photography credits. The source JPEG and Open Graph asset match `v2.0.4`. `git diff --check` passed. Rollback is `v2.0.4` (`ce85cf3`).
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
