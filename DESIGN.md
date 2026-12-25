@@ -4,6 +4,10 @@ Status: Gesture 02.23 is the approved baseline for the editorial close on 31 Dec
 Reference: https://oliveira.work/?width=1920 (structural/editorial inspiration, not a reproduction).
 `prototype/index.html` uses the approved Gesture 02.23 composition with the Gesture 02.24 date and spelling updates. Earlier design iterations remain recorded below.
 
+## v2.0.4 · Author, project and professional contact
+
+The cover contains only the artwork, the permanent Laika Rei identity and the project menu. Its lower spacing preserves the artwork’s established centre. FUNA groups Instagram, Bandcamp, SoundCloud and YouTube in that order, with the project email 8 px below. The existing contextual All works control is available from the FUNA footer. About / Contact holds the general email and Press Photos. Individual recordings and documentary references stay in their corresponding records.
+
 ## v2.0.3 · Refinement release
 
 The About / Contact portrait retains its established frame, dimensions, keyboard viewer and alternative text. The single-image counter and duplicate caption were removed. Laika Rei remains the bold permanent navigation identity.

@@ -116,10 +116,11 @@ img, video { display: block; max-width: 100%; height: auto; }
 }
 #index {
     position: relative;
-    grid-template-areas: "identity toggle" "art art" "contact contact";
-    grid-template-rows: auto 1fr auto;
+    grid-template-areas: "identity toggle" "art art";
+    grid-template-rows: auto 1fr;
     min-height: 100svh;
-    padding-block: var(--cover-inset);
+    /* Keep the artwork centred in its original field after removing the footer. */
+    padding-block: var(--cover-inset) calc(var(--cover-inset) + 32px + 12px);
     row-gap: 12px;
     isolation: isolate;
 }
@@ -139,7 +140,7 @@ img, video { display: block; max-width: 100%; height: auto; }
     position: absolute;
     z-index: 1;
 }
-#index :is(#index-title, .discrete-toggle, .discrete-contact) {
+#index :is(#index-title, .discrete-toggle) {
     position: relative;
     z-index: 2;
 }
@@ -152,7 +153,7 @@ body[data-margins="compact"] #index-title {
     position: relative;
     inset-inline-start: calc(var(--nav-inline) - var(--gutter));
 }
-body[data-margins="compact"] #index :is(.discrete-toggle, .discrete-social) {
+body[data-margins="compact"] #index .discrete-toggle {
     position: relative;
     inset-inline-end: calc(var(--nav-inline) - var(--gutter));
 }
@@ -385,6 +386,14 @@ html[data-navigation-input="touch"] .gesture-nav a:focus:not([aria-current]) {
     margin-top: auto;
     padding: 28px var(--nav-inline) 0;
 }
+.funa-contact .menu-launch { min-height: 32px; }
+.funa-platforms {
+    display: grid;
+    justify-items: end;
+    gap: 8px;
+    min-width: 0;
+}
+.funa-platforms .discrete-social { margin-inline-start: 0; }
 
 .record-video {
     margin-block-start: 20px;
@@ -512,7 +521,6 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
         align-items: flex-start;
         row-gap: 10px;
     }
-    #index .discrete-contact { margin-inline: calc(16px - var(--gutter)); }
     /* Preserve the artwork's centre when the old email row leaves the footer. */
     #index .gesture-cover { margin-block-end: 42px; }
     #about .work-gallery { width: min(var(--reading-width), 27svh); }
@@ -520,8 +528,8 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
         justify-content: flex-start;
         margin-inline-start: 0;
     }
-    body[data-margins="compact"] #index .discrete-social { inset-inline-end: auto; }
     .funa-contact { padding-inline: 16px; }
+    .funa-platforms { justify-items: start; }
     .credit-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
     .study-videos { grid-template-columns: minmax(0, 1fr); width: min(100%, 48svh); }
 }

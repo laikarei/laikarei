@@ -508,6 +508,28 @@ The web development session closed on 2026-12-16. The current local version on `
 - Radio evidence pending: the supplied *Hypervoid feat. Julia Rhizoma* credit for HKCR's 2 March episode, and the proposed 7 November 2026 air date for Massive Scrolls. The site omits both fields. The supplied Grey Clay Radio episode URL [Anakronism 27](https://www.mixcloud.com/greyclayradio/anakronism-27/) is still unverified, as is the contributor credit. The candidate marks the reference pending and links to the verified [station profile](https://www.mixcloud.com/greyclayradio/).
 - Publication was explicitly authorized. The rollback is `v2.0.2` (`f389fc2`). The physical iPhone check in Instagram remains pending.
 
+## v2.0.3 · Published
+
+- GitHub Pages deployed `main` at `3187c6243216a9adc9b992fae91ed19028b89dc8`, tagged `v2.0.3`. The [Pages run](https://github.com/laikarei/laikarei/actions/runs/51841830939) completed successfully.
+- Verified the public HTML, stylesheet, portraits and original downloads against the release. Brave confirmed the captionless About / Contact portrait, the permanent identity, the mail link and the active favicon. The SEO and 1200 × 630 Open Graph image also match the release.
+- `v2.0.2` (`f389fc2`) is the rollback. Radio references still pending confirmation remain documented above.
+
+## Author, project and professional contact · Local candidate
+
+- Based on published `v2.0.3` (`3187c62`). The cover retains Instagram at its established position. FUNA groups Instagram, Bandcamp, SoundCloud and YouTube above its project email and restores the standard contextual All works button. About / Contact keeps the professional email and Press Photos. Historical Contact keeps the same professional email.
+- Bandcamp, SoundCloud and YouTube returned public FUNA page titles. Both site views retain the existing `@fffuuunnnaaa` Instagram destination; Instagram returned HTTP 429 during external verification. Verified both mailto addresses and the unchanged destinations of the documentary and discographic records.
+- Brave passed at 320, 390, 768 and 1440 px, including mobile wrapping, unchanged cover geometry, the 8 px email gap, contextual photo, focus and scroll return, and Press Photos navigation. `git diff --check` passed. No commit, push or deployment.
+
+## Cover without external links · Final local candidate
+
+- Removed the cover's Instagram link and its footer container. Cover padding retains the previous artwork position and scale. The 6% grain, 22% mask, identity and menu are preserved. FUNA retains its four platforms and project email, and About / Contact retains the professional email and Press Photos.
+- Brave matched the preceding candidate's cover, artwork, title, hamburger and open-menu geometry at 320, 390, 768 and 1440 px, with default and compact margins. Verified the retained contact links and menu dismissal. `git diff --check` passed. No commit, push or deployment.
+
+## v2.0.4 · Release candidate
+
+- Consolidates the approved link-free cover and the separation between FUNA platforms and professional contact. The final validation passed at 320, 390, 768 and 1440 px, including mobile touch navigation, contextual menu and focus return, both mailto addresses, Press Photos links and downloads, SEO, Open Graph and favicon. The changed site files match the approved local candidate.
+- `git diff --check` passed. The previous stable release is `v2.0.3` (`3187c62`). Publication was explicitly authorized.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
