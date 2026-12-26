@@ -381,7 +381,6 @@ html[data-navigation-input="touch"] .gesture-nav a:focus:not([aria-current]) {
     padding-bottom: var(--cover-inset);
 }
 #funa .project-overview { margin-top: 32px; }
-#funa .project-chronology { margin-top: 0; }
 .funa-contact {
     margin-top: auto;
     padding: 28px var(--nav-inline) 0;

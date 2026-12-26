@@ -12,13 +12,19 @@ Gesture 02.23 is the approved site baseline. Final review matched all 70 embedde
 
 WEB_008 / Gesture 02.24 sets the public project spans to FUNA (2026–), Kraken (2018–2025), Tráctaro (2022–2025) and NaDaN (2023–). Closed spans indicate the period documented on the site. Research may continue beyond that period. Individual chronology entries retain their dates.
 
+## Approved editorial copy · v2.0.6
+
+The approved openings describe what persists after collapse and the turn towards vocality in FUNA, exhaustion and acoustic conditions in Kraken, ecosemantics in Tráctaro, and the encounter with the buried root in NaDaN. About / Contact uses the approved three-paragraph biography. Archive retains the collective-work history from 2018 and the 2026 FUNA references.
+
+The opening photograph captions identify Udine, Italy (18 September 2026), Espacios Resonantes in Santiago, Chile (26 November 2022), CEINA in Santiago, Chile (2023), and Guanaqueros, Chile (August 2023). The dates identify the photographs and their documented contexts. The captions leave the separate attribution records intact.
+
 ## FUNA
 Solo electronic composition and performance by Laika Rei. Recorded and performed work includes field recordings, granular/spectral processing and feedback. Do not describe the 2027 research as a completed release.
 
 Three temporal states:
 1. January 27, 2026. FUNA EP, H-4 / HIDE031. The prototype presents the compact album player for FUNA I, with the direct release link and Hypervoid (feat. Julia Rhizoma) as listening alternatives. The separate track selection remains open. [Bandcamp release](https://hide.bandcamp.com/album/funa)
 2. September 18–19, 2026. European live debut on 18 September at Parco Sant’Osvaldo #3, La Stagione di Cas’Aupa, Udine, on a shared bill with Lorem. On 19 September, FUNA joined SY/N, SEALN, Millacu and Stuwe for the first H-4/HIDE Collective Production Session. The local archive uses the 12 documents supplied in Gesture 01.9, grouped as Performance (4), Session (5) and Programme (3). Programme contains the public concert programme and the front and reverse of the private session invitation.
-3. 2026–2027: ongoing study of vocal transformation, phonetic fragmentation and melodic articulation through cuts, silence and repetition. It appears within FUNA under the descriptive heading Research. Protophony and Postballad are earlier working titles. The notes on melodic persistence, xenovoice, lalangue and discontinuity remain part of the working record. metacuma, mediocre and un.1 remain internal ideation.
+3. 2026–2027: ongoing study of vocal transformation, phonetic fragmentation and melodic articulation through cuts, silence and repetition. It appears in FUNA’s Vocal research record. Protophony and Postballad are earlier working titles. The notes on melodic persistence, xenovoice, lalangue and discontinuity remain part of the working record. metacuma, mediocre and un.1 remain internal ideation.
 
 Gesture 02.23 places the Udine documentation in its own record. The photograph that opens FUNA remains separate from the record, which includes one additional live-performance photograph supplied in the approved reference.
 

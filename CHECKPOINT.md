@@ -541,6 +541,13 @@ The web development session closed on 2026-12-16. The current local version on `
 - The full Kwisatz Haderach JPEG is centred within a circular favicon on `#141B25`, with transparent corners. Checked the 16, 32 and 48 px ICO frames and the 32 px PNG in Brave against light and dark backgrounds. The luminous detail is subtle at 16 px on dark tabs.
 - All existing favicon declarations use `?v=2.0.5` to refresh cached icons. The public copy omits the pending notices for the Grey Clay Radio entry, CEINA performance dates and Kraken photography credits. The source JPEG and Open Graph asset match `v2.0.4`. `git diff --check` passed. Rollback is `v2.0.4` (`ce85cf3`).
 
+## v2.0.6 · Editorial refinements and favicon
+
+- Applied the approved FUNA, Kraken, Tráctaro, NaDaN and About / Contact copy. Removed the overlapping Santiago introduction from Archive and retained its collective-work and release references. The four opening captions include the country. Documentary captions, alternative text and credits retain their existing content.
+- Added a circular favicon with SVG, PNG and ICO fallbacks. Checked the 16, 32, 48 and 64 px raster sizes on light and dark backgrounds. The cover and Open Graph artwork match the previous release.
+- Brave passed layout checks for 22 views at 320, 390, 768 and 1440 CSS px. Checked the contextual menu, keyboard and emulated touch navigation, viewer zoom and focus return, history and both original Press photos downloads. Verified 39 fragment references, 99 local HTTP resources, the SEO declarations and versioned icon URLs. Some existing third-party links limited automated HTTP verification.
+- Publication was authorized. The previous stable release and rollback reference is `v2.0.5` (`c5c78bf`).
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/

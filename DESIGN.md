@@ -201,3 +201,9 @@ The prototype uses system sans-serif, strong negative space, slight hover displa
 2. Critique one variable at a time: scale/spacing, gesture, work surfaces, listening, then editorial content.
 3. Prefer HTML/CSS/vanilla JS. Refactor only after baseline verification and authorization; no frameworks.
 4. Check for broken links, clipping, horizontal overflow, focus loss and excessive motion. Do not promise actual tactile feedback: this is perceptual/visual interaction.
+
+## v2.0.6 · Editorial openings
+
+FUNA uses the same narrative-to-chronology spacing as the other works. The four opening photographs use sentence-case location and date captions with country names.
+
+The site uses a circular vector favicon with raster fallbacks. The ICO includes 16, 32, 48 and 64 px frames.
