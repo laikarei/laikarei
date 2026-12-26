@@ -207,3 +207,9 @@ The prototype uses system sans-serif, strong negative space, slight hover displa
 FUNA uses the same narrative-to-chronology spacing as the other works. The four opening photographs use sentence-case location and date captions with country names.
 
 The site uses a circular vector favicon with raster fallbacks. The ICO includes 16, 32, 48 and 64 px frames.
+
+## Technical documentation 001 · TRANSDUCTION 001
+
+The local candidate based on v2.0.6 places the Max/MSP screenshot in Kraken’s NAVE Sound design section, after the original device diagram and its dossier citation and before the residency links. The caption dates the technical study to 2022, the year of the residency.
+
+The figure is centred at 85% of the reading column and fills that column at 700 CSS px and below. The lossless crop removes the four outer Max toolbars. The figure uses the existing viewer for 1:1 inspection and the standard caption style at regular weight.

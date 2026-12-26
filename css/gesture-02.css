@@ -370,6 +370,12 @@ html[data-navigation-input="touch"] .gesture-nav a:focus:not([aria-current]) {
     margin-block: .75rem;
 }
 .signal :is(span, strong, small) { display: block; }
+.technical-study {
+    width: 85%;
+    margin: 28px auto 0;
+}
+.technical-study > p { margin-bottom: 6px; }
+.technical-study figcaption { margin-top: 6px; }
 .record-sources p + p { margin-top: 4px; }
 .photo-credit { margin-block-start: 12px; }
 .project-credits { width: var(--reading-width); margin: 24px auto 0; }
@@ -530,6 +536,7 @@ dialog[aria-label="Full-size photograph"][open] { display: flex; flex-direction:
     .funa-contact { padding-inline: 16px; }
     .funa-platforms { justify-items: start; }
     .credit-list { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); }
+    .technical-study { width: 100%; }
     .study-videos { grid-template-columns: minmax(0, 1fr); width: min(100%, 48svh); }
 }
 @media (max-width: 520px) {

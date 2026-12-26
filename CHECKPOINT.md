@@ -548,6 +548,13 @@ The web development session closed on 2026-12-16. The current local version on `
 - Brave passed layout checks for 22 views at 320, 390, 768 and 1440 CSS px. Checked the contextual menu, keyboard and emulated touch navigation, viewer zoom and focus return, history and both original Press photos downloads. Verified 39 fragment references, 99 local HTTP resources, the SEO declarations and versioned icon URLs. Some existing third-party links limited automated HTTP verification.
 - Publication was authorized. The previous stable release and rollback reference is `v2.0.5` (`c5c78bf`).
 
+## Technical documentation 001 · TRANSDUCTION 001
+
+- Local candidate on `design-v2` at stable `v2.0.6` (`730f675`). The server is running on port 8022. Review [NAVE](http://127.0.0.1:8022/#kraken-process) and [Sound design](http://127.0.0.1:8022/#kraken-sound).
+- Added the supplied Max/MSP screenshot. The artist corrected the date of the study to 2022, the year of the residency. Its 859 × 769 PNG preserves the patch pixel for pixel after removal of the four outer toolbars. The figure follows the original device diagram and dossier citation and precedes the residency links. The original HTML outside the insertion matches v2.0.6.
+- Brave passed the two fragment routes, centring, proportions, caption weight, viewer at 1:1 and focus restoration at 320, 390, 700, 701, 768 and 1440 CSS px. Reviewed desktop and emulated mobile screenshots at 1440 and 390 px and verified horizontal scrolling in the mobile viewer. Fine patch labels require the 1:1 viewer on mobile. `git diff --check` passed.
+- Changed `index.html`, `css/gesture-02.css`, `assets/kraken/nave/transduction-001.png`, `DESIGN.md` and this checkpoint. The artist authorized a local commit on `design-v2`. Publication remains pending.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
