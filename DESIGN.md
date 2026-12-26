@@ -213,3 +213,13 @@ The site uses a circular vector favicon with raster fallbacks. The ICO includes 
 The local candidate based on v2.0.6 places the Max/MSP screenshot in Kraken’s NAVE Sound design section, after the original device diagram and its dossier citation and before the residency links. The caption dates the technical study to 2022, the year of the residency.
 
 The figure is centred at 85% of the reading column and fills that column at 700 CSS px and below. The lossless crop removes the four outer Max toolbars. The figure uses the existing viewer for 1:1 inspection and the standard caption style at regular weight.
+
+## v2.0.7 · Editorial spacing and responsive continuity
+
+At 700–701 CSS px the reading column holds at 660 px, and the opening photo, documentary gallery, Tráctaro diptych and embedded video fields hold at 676 px. Above that range each field resumes its existing desktop proportion as soon as it reaches the held width. The mobile reading and photo margins remain 20 and 12 px. The NaDaN studies retain their stacked mobile and paired desktop arrangement with their existing height-based limits.
+
+Opening captions sit 8 px below their photos. Work descriptions and record introductions sit 24 px below their headers or datelines. The photo-to-title interval remains 24–52 px, the chronology starts 32 px after the narrative, and entries retain 16 px between them. Records share a 16–36 px opening interval. Text following a documentary gallery starts at 40 px, external source groups use 32 px, and a return alone uses 28 px. Page endings retain 48 px.
+
+FUNA aligns All works to the left of the reading column and the platforms and email to the right on desktop. On mobile the entire footer aligns left. About uses 40 px before Archive and Contact and retains 32 px between the Archive introduction and the first entry.
+
+TRANSDUCTION 001 fills the reading column, with 40 px from the dossier text, 12 px before its existing 2022 caption and 32 px before the residency links. The label was removed. The 859 × 714 derivative removes 55 blank pixel rows from the bottom and retains the original PNG and the existing viewer.

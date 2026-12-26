@@ -555,6 +555,14 @@ The web development session closed on 2026-12-16. The current local version on `
 - Brave passed the two fragment routes, centring, proportions, caption weight, viewer at 1:1 and focus restoration at 320, 390, 700, 701, 768 and 1440 CSS px. Reviewed desktop and emulated mobile screenshots at 1440 and 390 px and verified horizontal scrolling in the mobile viewer. Fine patch labels require the 1:1 viewer on mobile. `git diff --check` passed.
 - Changed `index.html`, `css/gesture-02.css`, `assets/kraken/nave/transduction-001.png`, `DESIGN.md` and this checkpoint. The artist authorized a local commit on `design-v2`. Publication remains pending.
 
+## v2.0.7 · Spatial refinement 001
+
+- Initial production was verified against `dd5693b`. The `design-v2`, `main` and `origin/main` refs agreed at that commit before work. Rollback is the previous public commit `dd5693b`. The earlier `v2.0.6` tag remains at `730f675`.
+- At 701 CSS px the reading measure goes from 343.48 to 660 px. The main photo, gallery, diptych and embedded video fields go from 560.80, 476.67, 434.61 and 469.66 px respectively to 676 px. These equal their values at 700 px. The fields retain their original measures at 320, 390, 1440 and 1920 px.
+- Measured changes include 6 → 8 px from opening photo to caption, 22 px (32 px in FUNA) → 24 px from work header to description, and 0–36 → 16–36 px above record openings. NAVE measures 28 → 40 px from the last gallery row to Sound design, 53.5 → 40 px from dossier text to the patch, 6 → 12 px from the patch to its caption, and 28 → 32 px from the caption to links. The study fills 100% of the column, up from 85% on desktop. Archive and Contact measure 22 → 40 px. FUNA uses the reading-column edges in both navigation margin variants.
+- Brave measured all 22 views at 320, 390, 520, 600, 700, 701, 768, 1024, 1440 and 1920 CSS px without horizontal overflow. Compared renders at 390, 701, 768 and 1440 px, with byte-identical cover screenshots. Tested keyboard and emulated touch navigation, compact margins, contextual return, focus, the viewer at 1:1 and the geometry of the embedded CEINA player. All 16 record URLs opened directly at 390 and 1440 px, and both Press Photos downloads matched their originals. Fine patch labels on mobile use the viewer. The approved stacking changes still reflow individual media at their existing breakpoints.
+- The HTML changes are limited to the study label and the derivative reference and dimensions. Pixel comparison verified the derivative removes only 55 rows of uniform background. The original, approved gallery grids, texts, links, scripts, metadata, favicon and curatorial record remain intact. `git diff --check` passed. Direct publication of the single commit and new tag was authorized.
+
 ## Suggested local preview
 From repository root: `python3 -m http.server 8000 --bind 127.0.0.1`
 Original: http://127.0.0.1:8000/
